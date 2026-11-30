@@ -1166,54 +1166,30 @@
     ],
     "icecreams": [
       {
-        "name": "بسكوت ٥&٥ صوابع",
-        "calories": 382,
-        "protein": 8,
-        "fat": 26.3,
-        "carbs": 54.9,
-        "notes": "وزن الواحده ٧ جرام",
-        "unitWeight": 37,
-        "unitCalories": 141.34
+        "name": "wonderfit icecream",
+        "calories": 80,
+        "protein": 6,
+        "fat": 2.4,
+        "carbs": 8.24,
+        "notes": "القيم ل 180 مل العبوة و السكر المضاف 0 جرام"
       },
       {
-        "name": "بسكوت فريسكا صوابع",
-        "calories": 501,
-        "protein": 7.6,
-        "fat": 24,
-        "carbs": 64,
-        "notes": "وزن الواحده ٩ جرام",
-        "unitWeight": 37,
-        "unitCalories": 185.37
+        "name": "kimo cono icecream",
+        "calories": 187,
+        "protein": 2.4,
+        "fat": 8.5,
+        "carbs": 25.2,
+        "notes": "القيم ل 105 مل العبوة و السكر المضاف 13.65 جرام"
       },
       {
-        "name": "بسكوت water rolls ويفر رولز صوابع",
-        "calories": 500,
-        "protein": 10,
-        "fat": 25,
-        "carbs": 60,
-        "notes": "وزن الواحده 6 جرام و 20 جرام من السكريات المضافة",
-        "unitWeight": 64,
-        "unitCalories": 320
-      },
-      {
-        "name": "ساندويتش فريسكا بالشكولاته",
-        "calories": 511,
-        "protein": 8.7,
-        "fat": 26,
-        "carbs": 61,
-        "notes": "",
-        "unitWeight": 20,
-        "unitCalories": 102.2
-      },
-      {
-        "name": "بسكوت كفاءة بالشكولاته مكعبات",
-        "calories": 492,
-        "protein": 4.8,
-        "fat": 26,
-        "carbs": 62,
-        "notes": "وزن البار 7 جرام و السكر المضاف 32 جرام",
-        "unitWeight": 34,
-        "unitCalories": 167.28
+        "name": "icecream mega",
+        "calories": 244,
+        "protein": 2.3,
+        "fat": 15.8,
+        "carbs": 23.2,
+        "notes": "القيم ل 95 مل العبوة و السكريات المضافة: 16.8 جرام",
+        "unitWeight": null,
+        "unitCalories": null
       }
     ],
     "شباسى": [
@@ -1396,6 +1372,16 @@
         "unitCalories": 186.19
       },
       {
+        "name": "فشار funday بالكراميل",
+        "calories": 390,
+        "protein": 3.3,
+        "fat": 20,
+        "carbs": 66.7,
+        "notes": "",
+        "unitWeight": 50,
+        "unitCalories": 195
+      },
+      {
         "name": "balance",
         "calories": 400,
         "protein": 23.3,
@@ -1414,16 +1400,6 @@
         "notes": "",
         "unitWeight": 100,
         "unitCalories": 442
-      },
-      {
-        "name": "فشار funday بالكراميل",
-        "calories": 390,
-        "protein": 3.3,
-        "fat": 20,
-        "carbs": 66.7,
-        "notes": "",
-        "unitWeight": 50,
-        "unitCalories": 195
       }
     ],
     "بسكوت": [
