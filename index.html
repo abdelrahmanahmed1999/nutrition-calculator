@@ -311,7 +311,7 @@
 
                 <div class="row g-3">
 
-                    <div class="col-6 col-lg-3">
+                    <div class="col-6 col-lg-2">
                         <div class="card result-card p-3 text-center">
                             <div class="result-label">السعرات</div>
                             <div id="caloriesResult" class="result-number">0</div>
@@ -319,7 +319,7 @@
                         </div>
                     </div>
 
-                    <div class="col-6 col-lg-3">
+                    <div class="col-6 col-lg-2">
                         <div class="card result-card p-3 text-center">
                             <div class="result-label">البروتين</div>
                             <div id="proteinResult" class="result-number">0</div>
@@ -327,7 +327,7 @@
                         </div>
                     </div>
 
-                    <div class="col-6 col-lg-3">
+                    <div class="col-6 col-lg-2">
                         <div class="card result-card p-3 text-center">
                             <div class="result-label">الدهون</div>
                             <div id="fatResult" class="result-number">0</div>
@@ -335,11 +335,27 @@
                         </div>
                     </div>
 
-                    <div class="col-6 col-lg-3">
+                    <div class="col-6 col-lg-2">
                         <div class="card result-card p-3 text-center">
                             <div class="result-label">الكارب</div>
                             <div id="carbsResult" class="result-number">0</div>
                             <small>جرام</small>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-lg-2">
+                        <div class="card result-card p-3 text-center">
+                            <div class="result-label">وزن الوحدة (جم)</div>
+                            <div id="unitWeightResult" class="result-number">0</div>
+                            <small>جرام</small>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-lg-2">
+                        <div class="card result-card p-3 text-center">
+                            <div class="result-label">سعرات الوحدة</div>
+                            <div id="unitCaloriesResult" class="result-number">0</div>
+                            <small>سعر حراري</small>
                         </div>
                     </div>
 
@@ -697,6 +713,8 @@ const caloriesResult = document.getElementById('caloriesResult');
 const proteinResult = document.getElementById('proteinResult');
 const fatResult = document.getElementById('fatResult');
 const carbsResult = document.getElementById('carbsResult');
+const unitWeightResult = document.getElementById('unitWeightResult');
+const unitCaloriesResult = document.getElementById('unitCaloriesResult');
 
 const nutritionNote = document.getElementById('nutritionNote');
 const nutritionsTables = document.getElementById('nutritionsTables');
@@ -1469,6 +1487,8 @@ function resetResults() {
     proteinResult.innerHTML = '0';
     fatResult.innerHTML = '0';
     carbsResult.innerHTML = '0';
+    unitWeightResult.innerHTML = '0';
+    unitCaloriesResult.innerHTML = '0';
 
     nutritionNote.classList.add('d-none');
     nutritionNote.innerHTML = '';
@@ -1577,7 +1597,16 @@ function calculate() {
 
     resetResults();
 
-    if (!nutrition || !grams || grams <= 0) {
+    if (!nutrition) {
+        return;
+    }
+
+    unitWeightResult.innerHTML = formatNumber(nutrition.unitWeight);
+    unitCaloriesResult.innerHTML = formatNumber(
+        calculateUnitCalories(nutrition.calories ?? null, nutrition.unitWeight ?? null)
+    );
+
+    if (!grams || grams <= 0) {
         return;
     }
 
@@ -1599,7 +1628,6 @@ function calculate() {
     proteinResult.innerHTML = formatNumber(protein);
     fatResult.innerHTML = formatNumber(fat);
     carbsResult.innerHTML = formatNumber(carbs);
-
     if (nutrition.notes) {
 
         nutritionNote.classList.remove('d-none');
@@ -1822,6 +1850,8 @@ nutritionSelect.addEventListener('change', function () {
         gramsInput.disabled = true;
 
     }
+
+    calculate();
 
 });
 
