@@ -1404,57 +1404,7 @@
     ],
     "بسكوت": [
       {
-        "name": "بسكوت وان مور شاى",
-        "calories": 433.9,
-        "protein": 5.3,
-        "fat": 11.4,
-        "carbs": 79.6,
-        "notes": "وزن الواحده 5 جرام و السكر المضاف لل١٠٠ هو 24 جرام",
-        "unitWeight": 110,
-        "unitCalories": 477.29
-      },
-      {
-        "name": "بسكوت بيكيز شاى",
-        "calories": 433,
-        "protein": 8,
-        "fat": 9,
-        "carbs": 80,
-        "notes": "وزن الواحده جرام و السكر المضاف لل١٠٠ هو ٢٠ جرام",
-        "unitWeight": 70,
-        "unitCalories": 303.1
-      },
-      {
-        "name": "بسكوت شورتى شاى",
-        "calories": 455,
-        "protein": 7,
-        "fat": 24.95,
-        "carbs": 73.55,
-        "notes": "وزن الواحده ٥ جرام و السكر المضاف لل١٠٠ هو  ٢٧.٨ جرام",
-        "unitWeight": 50,
-        "unitCalories": 227.5
-      },
-      {
-        "name": "بسكوت دايجستف شاى",
-        "calories": 481,
-        "protein": 7.2,
-        "fat": 21,
-        "carbs": 63,
-        "notes": "وزن الواحده ٤ جرام و السكر المضاف لل١٠٠ هو ١٤جرام",
-        "unitWeight": 60,
-        "unitCalories": 288.6
-      },
-      {
-        "name": "بسكوت نواعم شاى",
-        "calories": 492,
-        "protein": 7,
-        "fat": 21,
-        "carbs": 69,
-        "notes": "السكر المضاف ل١٠٠ هو ٢١",
-        "unitWeight": 45,
-        "unitCalories": 221.4
-      },
-      {
-        "name": "بسكويت أولكر شاى",
+        "name": "بسكويت أولكر ساده للشاى",
         "calories": 452,
         "protein": 6.8,
         "fat": 14.4,
@@ -1464,14 +1414,54 @@
         "unitCalories": 162.72
       },
       {
-        "name": "بسكويت ريتش بيك شاى",
-        "calories": 480,
-        "protein": 8,
-        "fat": 18,
-        "carbs": 71,
-        "notes": "وزن الواحده 7 جرام و السكريات المضافة 23 جرام",
-        "unitWeight": 62,
-        "unitCalories": 297.6
+        "name": "بسكوت اهلاوى ساده  للشاى",
+        "calories": 440,
+        "protein": 9.3,
+        "fat": 10.4,
+        "carbs": 77.2,
+        "notes": "وزن الواحده 3 جرام و السكر المضاف 33.7",
+        "unitWeight": 48,
+        "unitCalories": 211.2
+      },
+      {
+        "name": "بسكوت again ساده للشاى",
+        "calories": 432,
+        "protein": 5.3,
+        "fat": 11,
+        "carbs": 80,
+        "notes": "وزن الواحده 6 جرام و السكر المضاف 24 جرام",
+        "unitWeight": 50,
+        "unitCalories": 216
+      },
+      {
+        "name": "بسكوت نواعم ساده للشاى",
+        "calories": 492,
+        "protein": 7,
+        "fat": 21,
+        "carbs": 69,
+        "notes": "السكر المضاف ل١٠٠ هو ٢١",
+        "unitWeight": 45,
+        "unitCalories": 221.4
+      },
+      {
+        "name": "بسكوت شورتى ساده للشاى",
+        "calories": 455,
+        "protein": 7,
+        "fat": 24.95,
+        "carbs": 73.55,
+        "notes": "وزن الواحده ٥ جرام و السكر المضاف لل١٠٠ هو  ٢٧.٨ جرام",
+        "unitWeight": 50,
+        "unitCalories": 227.5
+      },
+      {
+        "name": "بسكوت four holes ساده للشاى",
+        "calories": 408,
+        "protein": 7.4,
+        "fat": 8.8,
+        "carbs": 72.3,
+        "notes": "وزن الواحده 11 جرام",
+        "unitWeight": 63,
+        "unitCalories": 257.04
       },
       {
         "name": "بسكوت السعاده ساده للشاى",
@@ -1484,17 +1474,37 @@
         "unitCalories": 264.6
       },
       {
-        "name": "بسكوت اهلاوى للشاى",
-        "calories": 440,
-        "protein": 9.3,
-        "fat": 10.4,
-        "carbs": 77.2,
-        "notes": "وزن الواحده 3 جرام و السكر المضاف 33.7",
-        "unitWeight": 48,
-        "unitCalories": 211.2
+        "name": "بسكوت دايجستف ساده للشاى",
+        "calories": 481,
+        "protein": 7.2,
+        "fat": 21,
+        "carbs": 63,
+        "notes": "وزن الواحده ٤ جرام و السكر المضاف لل١٠٠ هو ١٤جرام",
+        "unitWeight": 60,
+        "unitCalories": 288.6
       },
       {
-        "name": "بسكوت بلياتشو ساده شاى",
+        "name": "بسكويت ريتش بيك ساده للشاى",
+        "calories": 480,
+        "protein": 8,
+        "fat": 18,
+        "carbs": 71,
+        "notes": "وزن الواحده 7 جرام و السكريات المضافة 23 جرام",
+        "unitWeight": 62,
+        "unitCalories": 297.6
+      },
+      {
+        "name": "بسكوت بيكيز ساده للشاى",
+        "calories": 433,
+        "protein": 8,
+        "fat": 9,
+        "carbs": 80,
+        "notes": "وزن الواحده جرام و السكر المضاف لل١٠٠ هو ٢٠ جرام",
+        "unitWeight": 70,
+        "unitCalories": 303.1
+      },
+      {
+        "name": "بسكوت بلياتشو ساده للشاى",
         "calories": 441,
         "protein": 9.3,
         "fat": 10.6,
@@ -1504,27 +1514,17 @@
         "unitCalories": 317.52
       },
       {
-        "name": "بسكوت again ساده شاى",
-        "calories": 432,
+        "name": "بسكوت وان مور  ساده للشاى",
+        "calories": 433.9,
         "protein": 5.3,
-        "fat": 11,
-        "carbs": 80,
-        "notes": "وزن الواحده 6 جرام و السكر المضاف 24 جرام",
-        "unitWeight": 50,
-        "unitCalories": 216
+        "fat": 11.4,
+        "carbs": 79.6,
+        "notes": "وزن الواحده 5 جرام و السكر المضاف لل١٠٠ هو 24 جرام",
+        "unitWeight": 110,
+        "unitCalories": 477.29
       },
       {
-        "name": "بسكوت four holes ساده شاى",
-        "calories": 408,
-        "protein": 7.4,
-        "fat": 8.8,
-        "carbs": 72.3,
-        "notes": "وزن الواحده 11 جرام",
-        "unitWeight": 63,
-        "unitCalories": 257.04
-      },
-      {
-        "name": "بسكويت bisko ساده شاى",
+        "name": "بسكويت bisko ساده للشاى",
         "calories": 464,
         "protein": 8.8,
         "fat": 17.2,
@@ -1564,16 +1564,6 @@
         "unitCalories": 168.8
       },
       {
-        "name": "بسكوت اوريو",
-        "calories": 483,
-        "protein": 4.6,
-        "fat": 18.8,
-        "carbs": 75,
-        "notes": "وزن الواحده ٨ جرام و السكر المضاف لل١٠٠ هو ٤٠ جرام",
-        "unitWeight": 48,
-        "unitCalories": 231.84
-      },
-      {
         "name": "بسكوت بوريو",
         "calories": 487,
         "protein": 4.6,
@@ -1584,54 +1574,34 @@
         "unitCalories": 146.1
       },
       {
-        "name": "بسكوت ديما بالفراولة",
-        "calories": 482,
-        "protein": 8,
-        "fat": 18,
-        "carbs": 72,
-        "notes": "وزن الواحده 7 جرام و السكر المضاف لل١٠٠ هو 24 جرام",
-        "unitWeight": 53,
-        "unitCalories": 255.46
-      },
-      {
-        "name": "بسكوت دايجستف بالتوت",
-        "calories": 494,
-        "protein": 8,
-        "fat": 25,
-        "carbs": 54,
-        "notes": "وزن الواحده جرام و السكر المضاف لل١٠٠ هو ٣٢ جرام",
-        "unitWeight": 43,
-        "unitCalories": 212.42
-      },
-      {
-        "name": "بسكوت  تاتاو بالفراولة",
-        "calories": 488,
-        "protein": 4.65,
-        "fat": 22,
-        "carbs": 71,
-        "notes": "وزن الواحده  ٦ جرام و السكر المضاف لل١٠٠ هو ٢٢ جرام",
-        "unitWeight": 40,
-        "unitCalories": 195.2
-      },
-      {
-        "name": "بسكوت ويفرز بالكريمة",
-        "calories": 550,
-        "protein": 4.5,
-        "fat": 32,
-        "carbs": 61,
-        "notes": "وزن الواحده  ٦ جرام و السكر المضاف لل١٠٠ هو ٢٠ جرام",
-        "unitWeight": 40,
-        "unitCalories": 220
-      },
-      {
-        "name": "بسكويت lutsi basic caramel",
-        "calories": 433.9,
-        "protein": 5.3,
-        "fat": 11.4,
-        "carbs": 79.6,
-        "notes": "وزن الواحده 8 جرام",
+        "name": "بسكوت اوريو",
+        "calories": 483,
+        "protein": 4.6,
+        "fat": 18.8,
+        "carbs": 75,
+        "notes": "وزن الواحده ٨ جرام و السكر المضاف لل١٠٠ هو ٤٠ جرام",
         "unitWeight": 48,
-        "unitCalories": 208.27
+        "unitCalories": 231.84
+      },
+      {
+        "name": "بسكوت bisko taw بالشكولاته",
+        "calories": 460,
+        "protein": 5.4,
+        "fat": 18.2,
+        "carbs": 68.5,
+        "notes": "الواحده 9 جرام",
+        "unitWeight": 65,
+        "unitCalories": 299
+      },      
+      {
+        "name": "بسكوت Nice",
+        "calories": 463,
+        "protein": 6.4,
+        "fat": 17,
+        "carbs": 71,
+        "notes": "وزن الواحده 6 جرام و السكر المضاف 23 جرام",
+        "unitWeight": 36,
+        "unitCalories": 166.68
       },
       {
         "name": "بسكوت لوكس باللوتس",
@@ -1644,14 +1614,74 @@
         "unitCalories": 190.68
       },
       {
-        "name": "بسكوت Nice",
-        "calories": 463,
-        "protein": 6.4,
-        "fat": 17,
+        "name": "بسكوت  تاتاو بالفراولة",
+        "calories": 488,
+        "protein": 4.65,
+        "fat": 22,
         "carbs": 71,
-        "notes": "وزن الواحده 6 جرام و السكر المضاف 23 جرام",
-        "unitWeight": 36,
-        "unitCalories": 166.68
+        "notes": "وزن الواحده  ٦ جرام و السكر المضاف لل١٠٠ هو ٢٢ جرام",
+        "unitWeight": 40,
+        "unitCalories": 195.2
+      },
+      {
+        "name": "بسكويت lutsi basic caramel",
+        "calories": 433.9,
+        "protein": 5.3,
+        "fat": 11.4,
+        "carbs": 79.6,
+        "notes": "وزن الواحده 8 جرام",
+        "unitWeight": 48,
+        "unitCalories": 208.27
+      },
+      {
+        "name": "بسكوت دايجستف بالتوت",
+        "calories": 494,
+        "protein": 8,
+        "fat": 25,
+        "carbs": 54,
+        "notes": "وزن الواحده جرام و السكر المضاف لل١٠٠ هو ٣٢ جرام",
+        "unitWeight": 43,
+        "unitCalories": 212.42
+      },
+      {
+        "name": "بسكوت ويفرز بالكريمة",
+        "calories": 550,
+        "protein": 4.5,
+        "fat": 32,
+        "carbs": 61,
+        "notes": "وزن الواحده  ٦ جرام و السكر المضاف لل١٠٠ هو ٢٠ جرام",
+        "unitWeight": 40,
+        "unitCalories": 220
+      },
+      {
+        "name": "بسكوت ديما بالفراولة",
+        "calories": 482,
+        "protein": 8,
+        "fat": 18,
+        "carbs": 72,
+        "notes": "وزن الواحده 7 جرام و السكر المضاف لل١٠٠ هو 24 جرام",
+        "unitWeight": 53,
+        "unitCalories": 255.46
+      },
+      {
+        "name": "بسكوت مانشى بالشكولاته",
+        "calories": 471.8,
+        "protein": 4.8,
+        "fat": 23,
+        "carbs": 64,
+        "notes": "السكر المضاف 29 جرام و وزن الواحده 7 جرام",
+        "unitWeight": 25,
+        "unitCalories": 117.95
+      },
+      {
+        "name": "بسكوت بلوكس بالشكولاته",
+        "calories": 510,
+        "protein": 4.7,
+        "fat": 257,
+        "carbs": 63.9,
+        "notes": "وزن الواحده 4 جرام و السكر المضاف 31 جرام",
+        "unitWeight": 28,
+        "unitCalories": 142.8
       },
       {
         "name": "بسكوت فريسكا بالشكولاته",
@@ -1662,6 +1692,47 @@
         "notes": "وزن الواحده  ٣ جرام و السكر المضاف لل١٠٠ هو  جرام",
         "unitWeight": 30,
         "unitCalories": 145.8
+      },
+      {
+        "name": "بسكوت إيلاتElite بالشكولاته",
+        "calories": 455.7,
+        "protein": 8.31,
+        "fat": 20.68,
+        "carbs": 63,
+        "notes": "السكر المضاف 27.5 جرام و وزن الواحده 5 جرام",
+        "unitWeight": 40,
+        "unitCalories": 182.28
+      },
+      {
+        "name": "بسكويت لمبادا بالشكولاته",
+        "calories": 494.4,
+        "protein": 8.58,
+        "fat": 26,
+        "carbs": 56.5,
+        "notes": "وزن الواحده 5 جرام",
+        "unitWeight": 43,
+        "unitCalories": 212.59
+      },
+
+      {
+        "name": "بسكوت لواكرز بالشكولاته",
+        "calories": 511,
+        "protein": 8.7,
+        "fat": 27,
+        "carbs": 56,
+        "notes": "السكر المضاف لل١٠٠ هو  ١٧ جرام",
+        "unitWeight": 45,
+        "unitCalories": 229.95
+      },
+      {
+        "name": "بسكوت love بالشكولاته",
+        "calories": 509,
+        "protein": 4.88,
+        "fat": 24.25,
+        "carbs": 67.7,
+        "notes": "وزن الواحده 9 جرام",
+        "unitWeight": 48,
+        "unitCalories": 244.32
       },
       {
         "name": "بسكوت شمعدان بالشكولاته",
@@ -1680,76 +1751,6 @@
         "fat": 26.7,
         "carbs": 53,
         "notes": "وزن الواحده 7.5جرام"
-      },
-      {
-        "name": "بسكوت لواكرز بالشكولاته",
-        "calories": 511,
-        "protein": 8.7,
-        "fat": 27,
-        "carbs": 56,
-        "notes": "السكر المضاف لل١٠٠ هو  ١٧ جرام",
-        "unitWeight": 45,
-        "unitCalories": 229.95
-      },
-      {
-        "name": "بسكويت لمبادا بالشكولاته",
-        "calories": 494.4,
-        "protein": 8.58,
-        "fat": 26,
-        "carbs": 56.5,
-        "notes": "وزن الواحده 5 جرام",
-        "unitWeight": 43,
-        "unitCalories": 212.59
-      },
-      {
-        "name": "بسكوت مانشى بالشكولاته",
-        "calories": 471.8,
-        "protein": 4.8,
-        "fat": 23,
-        "carbs": 64,
-        "notes": "السكر المضاف 29 جرام و وزن الواحده 7 جرام",
-        "unitWeight": 25,
-        "unitCalories": 117.95
-      },
-      {
-        "name": "بسكوت إيلاتElite بالشكولاته",
-        "calories": 455.7,
-        "protein": 8.31,
-        "fat": 20.68,
-        "carbs": 63,
-        "notes": "السكر المضاف 27.5 جرام و وزن الواحده 5 جرام",
-        "unitWeight": 40,
-        "unitCalories": 182.28
-      },
-      {
-        "name": "بسكوت love بالشكولاته",
-        "calories": 509,
-        "protein": 4.88,
-        "fat": 24.25,
-        "carbs": 67.7,
-        "notes": "وزن الواحده 9 جرام",
-        "unitWeight": 48,
-        "unitCalories": 244.32
-      },
-      {
-        "name": "بسكوت بلوكس بالشكولاته",
-        "calories": 510,
-        "protein": 4.7,
-        "fat": 257,
-        "carbs": 63.9,
-        "notes": "وزن الواحده 4 جرام و السكر المضاف 31 جرام",
-        "unitWeight": 28,
-        "unitCalories": 142.8
-      },
-      {
-        "name": "بسكوت biskao taw بالشكولاته",
-        "calories": 460,
-        "protein": 5.4,
-        "fat": 18.2,
-        "carbs": 68.5,
-        "notes": "الواحده 9 جرام",
-        "unitWeight": 65,
-        "unitCalories": 299
       },
       {
         "name": "بسكوت شاتو بالشكولاته",
@@ -1784,54 +1785,14 @@
     ],
     "ساندويتش": [
       {
-        "name": "ساندويتش بيمبو بالشكولاته",
-        "calories": 470,
-        "protein": 5.4,
-        "fat": 24,
-        "carbs": 63,
-        "notes": "السكر المضاف ٣٠ جرام",
-        "unitWeight": 45,
-        "unitCalories": 211.5
-      },
-      {
-        "name": "ساندويتش بيمبو الصحى",
-        "calories": 394,
-        "protein": 6.25,
-        "fat": 18.75,
-        "carbs": 59.4,
-        "notes": "السكر المضاف ٠ جرام",
-        "unitWeight": 32,
-        "unitCalories": 126.08
-      },
-      {
-        "name": "ساندويتش كوكا لوفرز",
-        "calories": 494,
-        "protein": 5.6,
-        "fat": 23.5,
-        "carbs": 65,
-        "notes": "السكر المضاف 33 جرام",
-        "unitWeight": 34,
-        "unitCalories": 167.96
-      },
-      {
-        "name": "ساندوتش دايجستف بالشكولاته",
-        "calories": 495,
-        "protein": 6,
-        "fat": 24.2,
-        "carbs": 60.8,
-        "notes": "",
-        "unitWeight": 28,
-        "unitCalories": 138.6
-      },
-      {
-        "name": "ساندويتش أونيرو بالشكولاته ",
-        "calories": 546,
-        "protein": 5,
-        "fat": 34,
-        "carbs": 56,
-        "notes": "وزن الواحده 18 جرام",
-        "unitWeight": 36,
-        "unitCalories": 196.56
+        "name": "ساندويتش BeHappy",
+        "calories": 306,
+        "protein": 5.88,
+        "fat": 13,
+        "carbs": 41.1,
+        "notes": "الواحده 11 جرام",
+        "unitWeight": 22,
+        "unitCalories": 67.32
       },
       {
         "name": "ساندويتش Eppo Gold",
@@ -1844,14 +1805,14 @@
         "unitCalories": 126
       },
       {
-        "name": "ساندويتش BeHappy",
-        "calories": 306,
-        "protein": 5.88,
-        "fat": 13,
-        "carbs": 41.1,
-        "notes": "الواحده 11 جرام",
-        "unitWeight": 22,
-        "unitCalories": 67.32
+        "name": "ساندويتش بيمبو الصحى",
+        "calories": 394,
+        "protein": 6.25,
+        "fat": 18.75,
+        "carbs": 59.4,
+        "notes": "السكر المضاف ٠ جرام",
+        "unitWeight": 32,
+        "unitCalories": 126.08
       },
       {
         "name": "ساندويتش تاو تاو بالشكولاته",
@@ -1862,28 +1823,79 @@
         "notes": "وزن الواحده 16 جرام",
         "unitWeight": 30,
         "unitCalories": 135.6
+      },
+      {
+        "name": "ساندوتش دايجستف بالشكولاته",
+        "calories": 495,
+        "protein": 6,
+        "fat": 24.2,
+        "carbs": 60.8,
+        "notes": "",
+        "unitWeight": 28,
+        "unitCalories": 138.6
+      },
+      {
+        "name": "ساندويتش كوكا لوفرز",
+        "calories": 494,
+        "protein": 5.6,
+        "fat": 23.5,
+        "carbs": 65,
+        "notes": "السكر المضاف 33 جرام",
+        "unitWeight": 34,
+        "unitCalories": 167.96
+      },
+      {
+        "name": "ساندويتش أونيرو بالشكولاته ",
+        "calories": 546,
+        "protein": 5,
+        "fat": 34,
+        "carbs": 56,
+        "notes": "وزن الواحده 18 جرام",
+        "unitWeight": 36,
+        "unitCalories": 196.56
+      },
+      {
+        "name": "ساندويتش بيمبو بالشكولاته",
+        "calories": 470,
+        "protein": 5.4,
+        "fat": 24,
+        "carbs": 63,
+        "notes": "السكر المضاف ٣٠ جرام",
+        "unitWeight": 45,
+        "unitCalories": 211.5
       }
+
     ],
     "كيكات": [
       {
-        "name": "كيكة توداى بالشكولاته",
-        "calories": 339,
-        "protein": 5,
-        "fat": 8.3,
-        "carbs": 61,
-        "notes": "السكر المضاف لل١٠٠ هو 43.3 جرام",
-        "unitWeight": 50,
-        "unitCalories": 169.5
+        "name": "كيكة تورتا رولز",
+        "calories": 409,
+        "protein": 3.6,
+        "fat": 18.45,
+        "carbs": 57.33,
+        "notes": "38.25 جرام سكريات مضافة",
+        "unitWeight": 24,
+        "unitCalories": 98.16
       },
       {
-        "name": "كيكة كمارا بالفراولة",
-        "calories": 337.8,
-        "protein": 4.37,
-        "fat": 8.6,
-        "carbs": 60.5,
-        "notes": "الواحده 16 جرام",
-        "unitWeight": 50,
-        "unitCalories": 168.9
+        "name": "كيكة توداي جولديز",
+        "calories": 427.5,
+        "protein": 21.9,
+        "fat": 21.9,
+        "carbs": 54.2,
+        "notes": "",
+        "unitWeight": 24,
+        "unitCalories": 102.6
+      },
+      {
+        "name": "كيكة دروو",
+        "calories": 441,
+        "protein": 4.57,
+        "fat": 19.6,
+        "carbs": 68.9,
+        "notes": "",
+        "unitWeight": 24,
+        "unitCalories": 105.84
       },
       {
         "name": "كيكة تاو تاو بالفراولة",
@@ -1894,6 +1906,16 @@
         "notes": "",
         "unitWeight": 31,
         "unitCalories": 107.57
+      },
+      {
+        "name": "كيكة هوهز",
+        "calories": 432,
+        "protein": 4,
+        "fat": 16,
+        "carbs": 68,
+        "notes": "",
+        "unitWeight": 25,
+        "unitCalories": 108
       },
       {
         "name": "كيكة تونكيز بالكريمة",
@@ -1916,24 +1938,34 @@
         "unitCalories": 145.6
       },
       {
-        "name": "كيكة هوهز",
-        "calories": 432,
+        "name": "كيكة Razz بالفانيليا",
+        "calories": 438,
         "protein": 4,
-        "fat": 16,
-        "carbs": 68,
-        "notes": "",
-        "unitWeight": 25,
-        "unitCalories": 108
+        "fat": 22,
+        "carbs": 56,
+        "notes": "السكر المضاف 24 جرام",
+        "unitWeight": 34,
+        "unitCalories": 148.92
+      },
+       {
+        "name": "كيكة كمارا بالفراولة",
+        "calories": 337.8,
+        "protein": 4.37,
+        "fat": 8.6,
+        "carbs": 60.5,
+        "notes": "الواحده 16 جرام",
+        "unitWeight": 50,
+        "unitCalories": 168.9
       },
       {
-        "name": "كيكة دروو",
-        "calories": 441,
-        "protein": 4.57,
-        "fat": 19.6,
-        "carbs": 68.9,
-        "notes": "",
-        "unitWeight": 24,
-        "unitCalories": 105.84
+        "name": "كيكة توداى بالشكولاته",
+        "calories": 339,
+        "protein": 5,
+        "fat": 8.3,
+        "carbs": 61,
+        "notes": "السكر المضاف لل١٠٠ هو 43.3 جرام",
+        "unitWeight": 50,
+        "unitCalories": 169.5
       },
       {
         "name": "كيكة delights بالشكولاته",
@@ -1954,36 +1986,6 @@
         "notes": "",
         "unitWeight": 53,
         "unitCalories": 253.87
-      },
-      {
-        "name": "كيكة توداي جولديز",
-        "calories": 427.5,
-        "protein": 21.9,
-        "fat": 21.9,
-        "carbs": 54.2,
-        "notes": "",
-        "unitWeight": 24,
-        "unitCalories": 102.6
-      },
-      {
-        "name": "كيكة تورتا رولز",
-        "calories": 409,
-        "protein": 3.6,
-        "fat": 18.45,
-        "carbs": 57.33,
-        "notes": "38.25 جرام سكريات مضافة",
-        "unitWeight": 24,
-        "unitCalories": 98.16
-      },
-      {
-        "name": "كيكة Razz بالفانيليا",
-        "calories": 438,
-        "protein": 4,
-        "fat": 22,
-        "carbs": 56,
-        "notes": "السكر المضاف 24 جرام",
-        "unitWeight": 34,
-        "unitCalories": 148.92
       }
     ],
     "كوكيز": [
