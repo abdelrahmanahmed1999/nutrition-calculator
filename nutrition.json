@@ -572,6 +572,76 @@
         "fat": 28,
         "carbs": 38,
         "notes": "السكر المضاف 0 جرام و الحصة الواحدة 30 جرام لعمل كوب 200 مل = 150 سعرة"
+      },
+      {
+        "name": "كريمة طبيعى لايت دمتى",
+        "calories": 154,
+        "protein": 10,
+        "fat": 10,
+        "carbs": 6,
+        "notes": "السكر المضاف 0 جرام",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "كريمة بالبرجر دمتي",
+        "calories": 274,
+        "protein": 6.5,
+        "fat": 28,
+        "carbs": 5.7,
+        "notes": "السكر المضاف 0 جرام",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "جبنة طبيعي لايت دمتي",
+        "calories": 165,
+        "protein": 11,
+        "fat": 9,
+        "carbs": 10,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "جبنة طبيعي بالزيتون أفانتي",
+        "calories": 228,
+        "protein": 8,
+        "fat": 20,
+        "carbs": 4,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "جبنة أبيض فيتا طبيعي / اسطنبولي أفانتي",
+        "calories": 235,
+        "protein": 6,
+        "fat": 21.5,
+        "carbs": 4.3,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "جبنة رومي بيور قتيلو",
+        "calories": 374,
+        "protein": 25,
+        "fat": 30,
+        "carbs": 1,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "حلاوة طحينية الرشيدي الميزان",
+        "calories": 505,
+        "protein": 15,
+        "fat": 25,
+        "carbs": 55,
+        "notes": "السكر المضاف 40 جرام",
+        "unitWeight": null,
+        "unitCalories": null
       }
     ],
     "بقوليات": [
