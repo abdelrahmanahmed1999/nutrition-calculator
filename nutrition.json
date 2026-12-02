@@ -486,14 +486,6 @@
         "notes": "السكر المضاف 0 جرام"
       },
       {
-        "name": "طحينة البوادى",
-        "calories": 652,
-        "protein": 18.9,
-        "fat": 54,
-        "carbs": 22.7,
-        "notes": ""
-      },
-      {
         "name": "عسل اسود البوادى",
         "calories": 288,
         "protein": 0.2,
@@ -502,6 +494,14 @@
         "notes": "",
         "unitWeight": null,
         "unitCalories": null
+      },
+      {
+        "name": "طحينة البوادى",
+        "calories": 652,
+        "protein": 18.9,
+        "fat": 54,
+        "carbs": 22.7,
+        "notes": ""
       },
       {
         "name": "بسطرمة",
@@ -2276,8 +2276,8 @@
         "fat": 36,
         "carbs": 43,
         "notes": "السكر المضاف0 جرام",
-        "unitWeight": null,
-        "unitCalories": null
+        "unitWeight": 45,
+        "unitCalories": 205.2
       },
       {
         "name": "شكولاته كورونا دارك استيفيا",
