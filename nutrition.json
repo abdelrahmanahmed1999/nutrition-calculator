@@ -784,6 +784,16 @@
         "fat": 1,
         "carbs": 28,
         "notes": ""
+      },
+      {
+        "name": "عدس اصفر",
+        "calories": 120,
+        "protein": 9,
+        "fat": 1,
+        "carbs": 20,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       }
     ],
     "لحوم": [
