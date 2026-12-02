@@ -495,11 +495,13 @@
       },
       {
         "name": "عسل اسود البوادى",
-        "calories": 268,
-        "protein": 0.1,
+        "calories": 288,
+        "protein": 0.2,
         "fat": 0.2,
-        "carbs": 88,
-        "notes": ""
+        "carbs": 72,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "بسطرمة",
