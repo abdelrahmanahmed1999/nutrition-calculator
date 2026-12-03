@@ -9,6 +9,21 @@
           "protein": 138.865,
           "fat": 40.105000000000004,
           "carbs": 197.18
+        },
+        "targets": {
+          "bmr": 1585,
+          "calories": 2139.75,
+          "proteinMin": 102.4,
+          "proteinMax": 140.8,
+          "fat": 51.2,
+          "carbsMin": 128,
+          "carbsMax": 160
+        },
+        "differences": {
+          "calories": -428.2,
+          "protein": 0,
+          "fat": -11.09,
+          "carbs": 37.18
         }
       },
       {
@@ -20,10 +35,21 @@
           "fat": 50.105000000000004,
           "carbs": 251.18
         },
-        "caloriesIncrease": 342.45,
-        "proteinIncrease": 8.94,
-        "fatIncrease": 10,
-        "carbsIncrease": 54
+        "targets": {
+          "bmr": 1585,
+          "calories": 2139.75,
+          "proteinMin": 102.4,
+          "proteinMax": 140.8,
+          "fat": 51.2,
+          "carbsMin": 128,
+          "carbsMax": 160
+        },
+        "differences": {
+          "calories": -85.75,
+          "protein": 7.01,
+          "fat": -1.09,
+          "carbs": 91.18
+        }
       }
     ]
   }

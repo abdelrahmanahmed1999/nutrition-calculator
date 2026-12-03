@@ -428,7 +428,7 @@
                 <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
                     <div>
                         <h5 class="mb-1">إجمالي اليوم والإضافات</h5>
-                        <div class="text-muted">يُحفظ الإجمالي الأساسي عند استيراد النظام الغذائي، ثم سجّل الإجمالي بعد إضافة أطعمة أخرى لمقارنة التغير.</div>
+                        <div class="text-muted">تُقارن السعرات والدهون بهدفك اليومي، والبروتين والكارب بنطاق احتياجهما. داخل النطاق يُعرض الفرق 0.</div>
                     </div>
                     <div class="d-flex gap-2 flex-wrap">
                         <button type="button" id="recordDailyStatsButton" class="btn btn-outline-primary">
@@ -449,14 +449,18 @@
                             <tr>
                                 <th>التاريخ</th>
                                 <th>الحالة</th>
-                                <th>السعرات</th>
-                                <th>البروتين</th>
-                                <th>الدهون</th>
-                                <th>الكارب</th>
-                                <th>التغير في السعرات</th>
-                                <th>التغير في البروتين</th>
-                                <th>التغير في الدهون</th>
-                                <th>التغير في الكارب</th>
+                                <th>السعرات الحالية</th>
+                                <th>البروتين الحالي</th>
+                                <th>الدهون الحالية</th>
+                                <th>الكارب الحالي</th>
+                                <th>السعرات حسب مستوى النشاط</th>
+                                <th>احتياج البروتين</th>
+                                <th>احتياج الدهون</th>
+                                <th>احتياج الكارب (متوسط)</th>
+                                <th>فرق السعرات عن الاحتياج</th>
+                                <th>فرق البروتين عن الاحتياج</th>
+                                <th>فرق الدهون عن الاحتياج</th>
+                                <th>فرق الكارب عن الاحتياج</th>
                             </tr>
                         </thead>
                         <tbody id="dailyHistoryRows"></tbody>
@@ -987,13 +991,38 @@ function saveMyDataJson() {
     alert('تم تنزيل mydata.json.');
 }
 
-function calculateNeeds() {
-
+function getDailyNeedTargets() {
     const weight = Number(needsWeight.value);
     const height = Number(needsHeight.value);
     const age = Number(needsAge.value);
+    const activityFactor = Number(needsActivity.value);
 
-    if (!weight || !height || !age || weight <= 0 || height <= 0 || age <= 0) {
+    if (
+        !weight || !height || !age ||
+        weight <= 0 || height <= 0 || age <= 0 ||
+        !Number.isFinite(activityFactor) || activityFactor <= 0
+    ) {
+        return null;
+    }
+
+    const bmr = (10 * weight) + (6.25 * height) - (5 * age) + 5;
+
+    return {
+        bmr,
+        calories: bmr * activityFactor,
+        proteinMin: weight * 1.6,
+        proteinMax: weight * 2.2,
+        fat: weight * 0.8,
+        carbsMin: weight * 2,
+        carbsMax: weight * 2.5
+    };
+}
+
+function calculateNeeds() {
+    const weight = Number(needsWeight.value);
+    const targets = getDailyNeedTargets();
+
+    if (!targets) {
         [needsBmr, needsCalories, needsProtein, needsFat].forEach(result => result.textContent = '0');
         [needsCarbsVeryLow, needsCarbsLow, needsCarbsModerate, needsCarbsHigh]
             .forEach(result => result.textContent = '-');
@@ -1001,15 +1030,12 @@ function calculateNeeds() {
         return;
     }
 
-    const bmr = (10 * weight) + (6.25 * height) - (5 * age) + 5;
-    const activityCalories = bmr * Number(needsActivity.value);
-
-    needsBmr.textContent = formatNumber(bmr);
-    needsCalories.textContent = formatNumber(activityCalories);
-    needsProtein.textContent = `${formatNumber(weight * 1.6)}–${formatNumber(weight * 2.2)}`;
-    needsFat.textContent = formatNumber(weight * 0.8);
+    needsBmr.textContent = formatNumber(targets.bmr);
+    needsCalories.textContent = formatNumber(targets.calories);
+    needsProtein.textContent = `${formatNumber(targets.proteinMin)}–${formatNumber(targets.proteinMax)}`;
+    needsFat.textContent = formatNumber(targets.fat);
     Object.entries(needsActivityCalories).forEach(([factor, result]) => {
-        result.textContent = formatNumber(bmr * Number(factor));
+        result.textContent = formatNumber(targets.bmr * Number(factor));
     });
     needsCarbsVeryLow.textContent = `${formatNumber(weight * 0.5)}–${formatNumber(weight * 1)} جم`;
     needsCarbsLow.textContent = `${formatNumber(weight * 1.5)} جم`;
@@ -1021,16 +1047,19 @@ function calculateNeeds() {
     input.addEventListener('input', function () {
         saveMyDataDraft();
         calculateNeeds();
+        refreshTodayHistoryNeeds();
     });
     input.addEventListener('change', function () {
         saveMyDataDraft();
         calculateNeeds();
+        refreshTodayHistoryNeeds();
     });
 });
 
 needsActivity.addEventListener('change', function () {
     saveMyDataDraft();
     calculateNeeds();
+    refreshTodayHistoryNeeds();
 });
 
 saveMyDataButton.addEventListener('click', function () {
@@ -1100,6 +1129,10 @@ function saveDailyHistory(history) {
     }
 }
 
+function getDailyHistoryRecordKey(entry) {
+    return JSON.stringify([entry.date, entry.kind, entry.totals]);
+}
+
 function loadDailyHistoryJson() {
     return fetch('daily-history.json', { cache: 'no-store' })
         .then(response => {
@@ -1133,12 +1166,18 @@ function loadDailyHistoryJson() {
             });
 
             const history = loadDailyHistory();
-            const knownRecords = new Set(history.map(entry => JSON.stringify(entry)));
+            const localRecordCounts = new Map();
+            history.forEach(entry => {
+                const key = getDailyHistoryRecordKey(entry);
+                localRecordCounts.set(key, (localRecordCounts.get(key) || 0) + 1);
+            });
+            const importedRecordCounts = new Map();
             const mergedHistory = [...history];
             fileHistory.forEach(entry => {
-                const serialized = JSON.stringify(entry);
-                if (!knownRecords.has(serialized)) {
-                    knownRecords.add(serialized);
+                const key = getDailyHistoryRecordKey(entry);
+                const importedCount = importedRecordCounts.get(key) || 0;
+                importedRecordCounts.set(key, importedCount + 1);
+                if (importedCount >= (localRecordCounts.get(key) || 0)) {
                     mergedHistory.push(entry);
                 }
             });
@@ -1947,15 +1986,24 @@ function renderDailyHistory() {
         ? savedHistory
         : savedHistory.filter(entry => entry.date === getTodayDate());
     const nutrients = ['calories', 'protein', 'fat', 'carbs'];
-    const changeFields = {
-        calories: 'caloriesIncrease',
-        protein: 'proteinIncrease',
-        fat: 'fatIncrease',
-        carbs: 'carbsIncrease'
-    };
     const formatChange = value => {
         const formattedValue = formatNumber(value);
         return Number(value) > 0 ? `+${formattedValue}` : formattedValue;
+    };
+    const formatNeed = (targets, nutrient) => {
+        if (!targets) {
+            return '-';
+        }
+        if (nutrient === 'protein') {
+            return `${formatNumber(targets.proteinMin)}–${formatNumber(targets.proteinMax)} جم`;
+        }
+        if (nutrient === 'carbs') {
+            return `${formatNumber(targets.carbsMin)}–${formatNumber(targets.carbsMax)} جم`;
+        }
+        const target = targets[nutrient];
+        return target === null || target === undefined
+            ? '-'
+            : `${formatNumber(target)}${nutrient === 'calories' ? '' : ' جم'}`;
     };
 
     toggleDailyHistoryButton.textContent = dailyHistoryVisible ? 'عرض سجلات اليوم' : 'عرض السجل';
@@ -1966,9 +2014,63 @@ function renderDailyHistory() {
             <td>${escapeHtml(entry.date)}</td>
             <td>${entry.kind === 'baseline' ? 'قبل الإضافات' : 'بعد الإضافات'}</td>
             ${nutrients.map(key => `<td>${formatNumber(entry.totals?.[key])}</td>`).join('')}
-            ${nutrients.map(key => `<td>${entry.kind === 'baseline' ? '-' : formatChange(entry[changeFields[key]])}</td>`).join('')}
+            ${nutrients.map(key => `<td>${formatNeed(entry.targets, key)}</td>`).join('')}
+            ${nutrients.map(key => `<td>${entry.differences ? formatChange(entry.differences[key]) : '-'}</td>`).join('')}
         </tr>
-    `).join('') : '<tr><td colspan="10" class="text-center text-muted">لا توجد سجلات لهذا اليوم</td></tr>';
+    `).join('') : '<tr><td colspan="14" class="text-center text-muted">لا توجد سجلات لهذا اليوم</td></tr>';
+}
+
+function calculateDailyNeedDifferences(totals, targets) {
+    if (!targets) {
+        return null;
+    }
+
+    const round = value => Number(value.toFixed(2));
+    const rangeDifference = (value, min, max) => {
+        if (value < min) {
+            return round(value - min);
+        }
+        if (value > max) {
+            return round(value - max);
+        }
+        return 0;
+    };
+
+    return {
+        calories: round(totals.calories - targets.calories),
+        protein: rangeDifference(totals.protein, targets.proteinMin, targets.proteinMax),
+        fat: round(totals.fat - targets.fat),
+        carbs: rangeDifference(totals.carbs, targets.carbsMin, targets.carbsMax)
+    };
+}
+
+function refreshTodayHistoryNeeds() {
+    const targets = getDailyNeedTargets();
+    if (!targets) {
+        return;
+    }
+
+    const date = getTodayDate();
+    const history = loadDailyHistory();
+    let changed = false;
+    history.forEach(entry => {
+        if (entry.date === date) {
+            const differences = calculateDailyNeedDifferences(entry.totals, targets);
+            if (
+                JSON.stringify(entry.targets) === JSON.stringify(targets) &&
+                JSON.stringify(entry.differences) === JSON.stringify(differences)
+            ) {
+                return;
+            }
+            entry.targets = targets;
+            entry.differences = differences;
+            changed = true;
+        }
+    });
+
+    if (changed && saveDailyHistory(history)) {
+        renderDailyHistory();
+    }
 }
 
 function downloadDailyHistoryJson() {
@@ -1992,8 +2094,15 @@ function downloadDailyHistoryJson() {
 
 function saveDailyHistoryBaseline(totals) {
     const date = getTodayDate();
+    const targets = getDailyNeedTargets();
     const history = loadDailyHistory();
-    history.push({ date, kind: 'baseline', totals });
+    history.push({
+        date,
+        kind: 'baseline',
+        totals,
+        targets,
+        differences: calculateDailyNeedDifferences(totals, targets)
+    });
 
     if (saveDailyHistory(history)) {
         renderDailyHistory();
@@ -2057,15 +2166,19 @@ function recordDailyStats() {
         return;
     }
 
+    const targets = getDailyNeedTargets();
+    if (!targets) {
+        alert('أكمل الوزن والطول والعمر في قسم حساب الاحتياجات أولاً.');
+        return;
+    }
+
     const totals = updateDailyRows();
     const entry = {
         date,
         kind: 'snapshot',
         totals,
-        caloriesIncrease: Number((totals.calories - baseline.totals.calories).toFixed(2)),
-        proteinIncrease: Number((totals.protein - baseline.totals.protein).toFixed(2)),
-        fatIncrease: Number((totals.fat - baseline.totals.fat).toFixed(2)),
-        carbsIncrease: Number((totals.carbs - baseline.totals.carbs).toFixed(2))
+        targets,
+        differences: calculateDailyNeedDifferences(totals, targets)
     };
 
     if (saveDailyHistory([...history, entry])) {
@@ -2563,10 +2676,12 @@ fetch('nutrition.json')
         if (data) {
             applyMyData(data);
             saveMyDataDraft();
-            return;
+        } else {
+            applyMyData(loadSavedMyData());
         }
 
-        applyMyData(loadSavedMyData());
+        refreshTodayHistoryNeeds();
+        renderDailyHistory();
 
     })
 
