@@ -428,7 +428,7 @@
                 <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
                     <div>
                         <h5 class="mb-1">إجمالي اليوم والإضافات</h5>
-                        <div class="text-muted">يُحفظ الإجمالي الأساسي عند استيراد النظام الغذائي، ثم سجّل الإجمالي بعد إضافة أطعمة أخرى لمقارنة الزيادة.</div>
+                        <div class="text-muted">يُحفظ الإجمالي الأساسي عند استيراد النظام الغذائي، ثم سجّل الإجمالي بعد إضافة أطعمة أخرى لمقارنة التغير.</div>
                     </div>
                     <button type="button" id="recordDailyStatsButton" class="btn btn-outline-primary">
                         تسجيل الإجمالي بعد الإضافات
@@ -445,10 +445,10 @@
                                 <th>البروتين</th>
                                 <th>الدهون</th>
                                 <th>الكارب</th>
-                                <th>زيادة السعرات</th>
-                                <th>زيادة البروتين</th>
-                                <th>زيادة الدهون</th>
-                                <th>زيادة الكارب</th>
+                                <th>التغير في السعرات</th>
+                                <th>التغير في البروتين</th>
+                                <th>التغير في الدهون</th>
+                                <th>التغير في الكارب</th>
                             </tr>
                         </thead>
                         <tbody id="dailyHistoryRows"></tbody>
@@ -1881,11 +1881,15 @@ function updateDailyRows() {
 function renderDailyHistory() {
     const history = loadDailyHistory();
     const nutrients = ['calories', 'protein', 'fat', 'carbs'];
-    const increaseLabels = {
+    const changeFields = {
         calories: 'caloriesIncrease',
         protein: 'proteinIncrease',
         fat: 'fatIncrease',
         carbs: 'carbsIncrease'
+    };
+    const formatChange = value => {
+        const formattedValue = formatNumber(value);
+        return Number(value) > 0 ? `+${formattedValue}` : formattedValue;
     };
 
     dailyHistoryRows.innerHTML = history.map(entry => `
@@ -1893,7 +1897,7 @@ function renderDailyHistory() {
             <td>${escapeHtml(entry.date)}</td>
             <td>${entry.kind === 'baseline' ? 'قبل الإضافات' : 'بعد الإضافات'}</td>
             ${nutrients.map(key => `<td>${formatNumber(entry.totals?.[key])}</td>`).join('')}
-            ${nutrients.map(key => `<td>${entry.kind === 'baseline' ? '-' : formatNumber(entry[increaseLabels[key]])}</td>`).join('')}
+            ${nutrients.map(key => `<td>${entry.kind === 'baseline' ? '-' : formatChange(entry[changeFields[key]])}</td>`).join('')}
         </tr>
     `).join('');
 }
