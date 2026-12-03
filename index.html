@@ -1421,6 +1421,7 @@ function readFoodRow(row) {
         protein: readNumber('.food-protein'),
         fat: readNumber('.food-fat'),
         carbs: readNumber('.food-carbs'),
+        addedSugar: readNumber('.food-added-sugar'),
         notes: row.querySelector('.food-notes').value.trim()
     };
 
@@ -1428,6 +1429,20 @@ function readFoodRow(row) {
     food.unitCalories = calculateUnitCalories(food.calories, food.unitWeight);
 
     return food;
+}
+
+function getAddedSugar(nutrition) {
+
+    if (nutrition.addedSugar !== undefined && nutrition.addedSugar !== null && nutrition.addedSugar !== '') {
+        const addedSugar = Number(nutrition.addedSugar);
+        if (Number.isFinite(addedSugar)) {
+            return addedSugar;
+        }
+    }
+
+    const notes = String(nutrition.notes ?? '').replace(/[٠-٩]/g, digit => String('٠١٢٣٤٥٦٧٨٩'.indexOf(digit)));
+    const match = notes.match(/السكر\s*المضاف\s*(?:(?:ل\s*){1,2}100\s*(?:هو\s*)?)?(\d+(?:[.,]\d+)?)/);
+    return match ? Number(match[1].replace(',', '.')) : null;
 }
 
 function renderFoodRow(category, nutrition, index, editing = false) {
@@ -1445,6 +1460,7 @@ function renderFoodRow(category, nutrition, index, editing = false) {
             <td><input class="form-control food-protein" type="number" min="0" step="0.01" value="${nutrition.protein ?? ''}" placeholder="البروتين"></td>
             <td><input class="form-control food-fat" type="number" min="0" step="0.01" value="${nutrition.fat ?? ''}" placeholder="الدهون"></td>
             <td><input class="form-control food-carbs" type="number" min="0" step="0.01" value="${nutrition.carbs ?? ''}" placeholder="الكارب"></td>
+            <td><input class="form-control food-added-sugar" type="number" min="0" step="0.01" value="${getAddedSugar(nutrition) ?? ''}" placeholder="السكر المضاف"></td>
             ${unitColumns}
             <td><input class="form-control food-notes" value="${escapeHtml(nutrition.notes)}" placeholder="ملاحظات"></td>
             <td class="text-nowrap">
@@ -1462,6 +1478,7 @@ function renderFoodRow(category, nutrition, index, editing = false) {
         <td>${formatNumber(nutrition.protein)}</td>
         <td>${formatNumber(nutrition.fat)}</td>
         <td>${formatNumber(nutrition.carbs)}</td>
+        <td>${formatNumber(getAddedSugar(nutrition))}</td>
         <td>${formatNumber(nutrition.unitWeight)}</td>
         <td>${formatNumber(calculateUnitCalories(nutrition.calories ?? null, nutrition.unitWeight ?? null))}</td>
         <td>${nutrition.notes ? `<span class="note">${escapeHtml(nutrition.notes)}</span>` : '-'}</td>
@@ -1923,6 +1940,8 @@ function renderNutritionsTable(search = '') {
                             <th>الدهون / 100 جم</th>
 
                             <th>الكارب / 100 جم</th>
+
+                            <th>السكر المضاف</th>
 
                             <th>وزن الوحدة (جم)</th><th>سعرات الوحدة</th>
 

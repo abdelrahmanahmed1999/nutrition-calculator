@@ -17,6 +17,7 @@
         "protein": 13,
         "fat": 34,
         "carbs": 2.9,
+        "addedSugar": 0,
         "notes": "السكر المضاف 0 جرام",
         "unitWeight": 70,
         "unitCalories": 280
@@ -1467,6 +1468,7 @@
         "protein": 8,
         "fat": 30,
         "carbs": 70,
+        "addedSugar": 1,
         "notes": "السكريات المضافة 1 جرام",
         "unitWeight": 62,
         "unitCalories": 360.84
@@ -1599,6 +1601,7 @@
         "protein": 6.8,
         "fat": 14.4,
         "carbs": 72.8,
+        "addedSugar": 20.4,
         "notes": "وزن الواحده 3 جرام و السكريات المضافة 20.4 جرام",
         "unitWeight": 36,
         "unitCalories": 162.72
@@ -1709,6 +1712,7 @@
         "protein": 8,
         "fat": 18,
         "carbs": 71,
+        "addedSugar": 23,
         "notes": "وزن الواحده 7 جرام و السكريات المضافة 23 جرام",
         "unitWeight": 62,
         "unitCalories": 297.6
@@ -2079,6 +2083,7 @@
         "protein": 10,
         "fat": 25,
         "carbs": 60,
+        "addedSugar": 20,
         "notes": "وزن الواحده 6 جرام و 20 جرام من السكريات المضافة",
         "unitWeight": 64,
         "unitCalories": 320
@@ -2193,6 +2198,7 @@
         "protein": 3.6,
         "fat": 18.45,
         "carbs": 57.33,
+        "addedSugar": 38.25,
         "notes": "38.25 جرام سكريات مضافة",
         "unitWeight": 24,
         "unitCalories": 98.16
@@ -2345,6 +2351,7 @@
         "protein": 6.14,
         "fat": 23.14,
         "carbs": 66.4,
+        "addedSugar": 28.17,
         "notes": "وزن الواحده 15 جرام وتتضمن 28.17 جرام سكريات مضافة",
         "unitWeight": 28,
         "unitCalories": 139.44
@@ -2397,6 +2404,7 @@
         "protein": 5.6,
         "fat": 25.8,
         "carbs": 58.6,
+        "addedSugar": 40,
         "notes": "وزن الواحده 11 جرام و 40.0 جرام سكريات مضافة",
         "unitWeight": 42,
         "unitCalories": 210
@@ -2480,6 +2488,7 @@
         "protein": 8,
         "fat": 22.4,
         "carbs": 46.2,
+        "addedSugar": 14,
         "notes": "14 جرام سكريات مضافة",
         "unitWeight": null,
         "unitCalories": null
