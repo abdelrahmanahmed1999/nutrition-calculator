@@ -12,6 +12,16 @@
         "unitCalories": 159.25
       },
       {
+        "name": "عيش بلدي فلورنتين بالمكسرات - كيتو",
+        "calories": 280,
+        "protein": 10,
+        "fat": 24,
+        "carbs": 2,
+        "notes": "السكر المضاف 0 جرام",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
         "name": "عيش شامي",
         "calories": 275,
         "protein": 9,
@@ -208,12 +218,24 @@
         "unitCalories": 26.4
       },
       {
-        "name": "فطير مشلتت سادة",
+        "name": "فطير ساده",
         "calories": 420,
+        "protein": null,
+        "fat": null,
+        "carbs": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "فطير مشلتت سادة",
+        "calories": 495,
         "protein": 7,
-        "fat": 22,
-        "carbs": 47,
-        "notes": ""
+        "fat": 30,
+        "carbs": 50,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "عيش YJF best",
@@ -222,6 +244,16 @@
         "fat": 10,
         "carbs": 150,
         "notes": "وزن الكيس 150 جرام"
+      },
+      {
+        "name": "عيش توست مونجينى",
+        "calories": 238,
+        "protein": 9.3,
+        "fat": 2,
+        "carbs": 45,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       }
     ],
     "بقالة ألبان وجبن": [
@@ -232,6 +264,26 @@
         "fat": 4.3,
         "carbs": 3.4,
         "notes": ""
+      },
+      {
+        "name": "جبنة قريش أفانتي",
+        "calories": 88,
+        "protein": 13.5,
+        "fat": 2,
+        "carbs": 4,
+        "notes": "السكر المضاف 0 جرام",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "جبنه قريش ريماس لاند",
+        "calories": 114,
+        "protein": 18,
+        "fat": 2,
+        "carbs": 6,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "جبنه طبيعى رودس جولد",
@@ -1667,7 +1719,7 @@
         "protein": 9,
         "fat": 15,
         "carbs": 73,
-        "notes": "السكر المضاف 21.8 جرام",
+        "notes": "وزن الواحده 5 جرام و السكر المضاف 21.8 جرام",
         "unitWeight": 106,
         "unitCalories": 487.6
       },
@@ -1948,6 +2000,46 @@
         "notes": "السكر المضاف ل ١٠٠ هو ٣٧ جرام",
         "unitWeight": 18,
         "unitCalories": 91.8
+      },
+      {
+        "name": "بسكوت baskha ساده للشاى",
+        "calories": 417,
+        "protein": 7.5,
+        "fat": 9,
+        "carbs": 76,
+        "notes": "وزن الواحده 3 جرام",
+        "unitWeight": 60,
+        "unitCalories": 250.2
+      },
+      {
+        "name": "بسكوت Again ساده للشاى",
+        "calories": 432,
+        "protein": 7,
+        "fat": 9.3,
+        "carbs": 80,
+        "notes": "وزن الواحده 6 جرام و السكر المضاف 24.1 جرام",
+        "unitWeight": 50,
+        "unitCalories": 216
+      },
+      {
+        "name": "بسكوت نباتى أولكر ساده للشاى",
+        "calories": 468,
+        "protein": 7,
+        "fat": 17,
+        "carbs": 71,
+        "notes": "السكر المضاف 15 جرام",
+        "unitWeight": 44,
+        "unitCalories": 205.92
+      },
+      {
+        "name": "بسكوت ليفيرا ساده للشاى",
+        "calories": 466,
+        "protein": 6,
+        "fat": 16,
+        "carbs": 73,
+        "notes": "وزن الواحده 5 جرام",
+        "unitWeight": 60,
+        "unitCalories": 279.6
       }
     ],
     "صوابع": [
