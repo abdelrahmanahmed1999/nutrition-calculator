@@ -386,7 +386,12 @@
                         <h4 class="mb-1">أكلت النهارده</h4>
                         <div class="text-muted">اختار كل منتج واكتب الكمية التي أكلتها بالجرام</div>
                     </div>
-                    <button type="button" id="addDailyRow" class="btn btn-primary">إضافة صنف</button>
+                    <div class="d-flex gap-2 flex-wrap">
+                        <button type="button" id="importLastDietButton" class="btn btn-outline-success" title="سيتم استبدال الأصناف الحالية">
+                            استيراد آخر نظام غذائي
+                        </button>
+                        <button type="button" id="addDailyRow" class="btn btn-primary">إضافة صنف</button>
+                    </div>
                 </div>
 
                 <div class="table-responsive">
@@ -733,6 +738,7 @@ const searchNutrition = document.getElementById('searchNutrition');
 const saveJsonButton = document.getElementById('saveJsonButton');
 const dailyRows = document.getElementById('dailyRows');
 const addDailyRowButton = document.getElementById('addDailyRow');
+const importLastDietButton = document.getElementById('importLastDietButton');
 const needsWeight = document.getElementById('needsWeight');
 const needsHeight = document.getElementById('needsHeight');
 const needsAge = document.getElementById('needsAge');
@@ -1798,6 +1804,52 @@ function updateDailyRows() {
     });
 }
 
+function importLastDietToDailyRows() {
+    if (!dietPlans.length) {
+        alert('لا يوجد نظام غذائي لاستيراده.');
+        return;
+    }
+
+    saveActiveDietPlan();
+    const lastPlan = dietPlans[dietPlans.length - 1];
+    const foods = (Array.isArray(lastPlan.meals) ? lastPlan.meals : [])
+        .flatMap(meal => Array.isArray(meal.foods) ? meal.foods : [])
+        .filter(food => food && (food.category || food.nutritionName));
+
+    if (!foods.length) {
+        alert('لا توجد أصناف في آخر نظام غذائي لاستيرادها.');
+        return;
+    }
+
+    const importedFoods = foods.map(food => {
+        const categoryFoods = nutritionsData[food.category];
+        const nutritionIndex = categoryFoods
+            ? categoryFoods.findIndex(nutrition => nutrition.name === food.nutritionName)
+            : -1;
+
+        return { food, nutritionIndex };
+    });
+
+    if (importedFoods.some(({ food, nutritionIndex }) => !food.category || !food.nutritionName || nutritionIndex < 0)) {
+        alert('تعذر الاستيراد: يوجد صنف في آخر نظام غذائي غير موجود في قائمة الأطعمة.');
+        return;
+    }
+
+    dailyRows.innerHTML = '';
+    importedFoods.forEach(({ food, nutritionIndex }) => {
+        const row = createDailyRow();
+        dailyRows.appendChild(row);
+        row.querySelector('.daily-category').value = food.category;
+        updateDailyProductSelect(row);
+        row.querySelector('.daily-nutrition').value = nutritionIndex;
+        row.querySelector('.daily-grams').value = food.grams ?? '';
+        row.querySelector('.daily-grams').disabled = false;
+    });
+
+    updateDailyRows();
+    saveDailyRows();
+}
+
 dailyRows.addEventListener('change', function (event) {
 
     const row = event.target.closest('tr');
@@ -1833,6 +1885,8 @@ addDailyRowButton.addEventListener('click', function () {
     updateDailyRows();
     saveDailyRows();
 });
+
+importLastDietButton.addEventListener('click', importLastDietToDailyRows);
 
 dailyRows.addEventListener('click', function (event) {
 
