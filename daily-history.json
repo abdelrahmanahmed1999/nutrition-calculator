@@ -1,0 +1,30 @@
+{
+  "days": {
+    "2026-12-03": [
+      {
+        "date": "2026-12-03",
+        "kind": "baseline",
+        "totals": {
+          "calories": 1711.55,
+          "protein": 138.865,
+          "fat": 40.105000000000004,
+          "carbs": 197.18
+        }
+      },
+      {
+        "date": "2026-12-03",
+        "kind": "snapshot",
+        "totals": {
+          "calories": 2054,
+          "protein": 147.81,
+          "fat": 50.105000000000004,
+          "carbs": 251.18
+        },
+        "caloriesIncrease": 342.45,
+        "proteinIncrease": 8.94,
+        "fatIncrease": 10,
+        "carbsIncrease": 54
+      }
+    ]
+  }
+}

@@ -430,9 +430,17 @@
                         <h5 class="mb-1">إجمالي اليوم والإضافات</h5>
                         <div class="text-muted">يُحفظ الإجمالي الأساسي عند استيراد النظام الغذائي، ثم سجّل الإجمالي بعد إضافة أطعمة أخرى لمقارنة التغير.</div>
                     </div>
-                    <button type="button" id="recordDailyStatsButton" class="btn btn-outline-primary">
-                        تسجيل الإجمالي بعد الإضافات
-                    </button>
+                    <div class="d-flex gap-2 flex-wrap">
+                        <button type="button" id="recordDailyStatsButton" class="btn btn-outline-primary">
+                            تسجيل الإجمالي بعد الإضافات
+                        </button>
+                        <button type="button" id="toggleDailyHistoryButton" class="btn btn-outline-secondary" aria-expanded="false">
+                            عرض السجل
+                        </button>
+                        <button type="button" id="downloadDailyHistoryButton" class="btn btn-outline-success">
+                            تنزيل كل السجل JSON
+                        </button>
+                    </div>
                 </div>
 
                 <div class="table-responsive">
@@ -773,6 +781,9 @@ const addDailyRowButton = document.getElementById('addDailyRow');
 const importLastDietButton = document.getElementById('importLastDietButton');
 const dailyHistoryRows = document.getElementById('dailyHistoryRows');
 const recordDailyStatsButton = document.getElementById('recordDailyStatsButton');
+const toggleDailyHistoryButton = document.getElementById('toggleDailyHistoryButton');
+const downloadDailyHistoryButton = document.getElementById('downloadDailyHistoryButton');
+let dailyHistoryVisible = false;
 const needsWeight = document.getElementById('needsWeight');
 const needsHeight = document.getElementById('needsHeight');
 const needsAge = document.getElementById('needsAge');
@@ -1879,7 +1890,10 @@ function updateDailyRows() {
 }
 
 function renderDailyHistory() {
-    const history = loadDailyHistory();
+    const savedHistory = loadDailyHistory();
+    const history = dailyHistoryVisible
+        ? savedHistory
+        : savedHistory.filter(entry => entry.date === getTodayDate());
     const nutrients = ['calories', 'protein', 'fat', 'carbs'];
     const changeFields = {
         calories: 'caloriesIncrease',
@@ -1892,14 +1906,36 @@ function renderDailyHistory() {
         return Number(value) > 0 ? `+${formattedValue}` : formattedValue;
     };
 
-    dailyHistoryRows.innerHTML = history.map(entry => `
+    toggleDailyHistoryButton.textContent = dailyHistoryVisible ? 'عرض سجلات اليوم' : 'عرض السجل';
+    toggleDailyHistoryButton.setAttribute('aria-expanded', String(dailyHistoryVisible));
+
+    dailyHistoryRows.innerHTML = history.length ? history.map(entry => `
         <tr>
             <td>${escapeHtml(entry.date)}</td>
             <td>${entry.kind === 'baseline' ? 'قبل الإضافات' : 'بعد الإضافات'}</td>
             ${nutrients.map(key => `<td>${formatNumber(entry.totals?.[key])}</td>`).join('')}
             ${nutrients.map(key => `<td>${entry.kind === 'baseline' ? '-' : formatChange(entry[changeFields[key]])}</td>`).join('')}
         </tr>
-    `).join('');
+    `).join('') : '<tr><td colspan="10" class="text-center text-muted">لا توجد سجلات لهذا اليوم</td></tr>';
+}
+
+function downloadDailyHistoryJson() {
+    const historyByDate = loadDailyHistory().reduce((days, entry) => {
+        if (!days[entry.date]) {
+            days[entry.date] = [];
+        }
+        days[entry.date].push(entry);
+        return days;
+    }, {});
+    const json = JSON.stringify({ days: historyByDate }, null, 2);
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
+    link.download = 'daily-history.json';
+    link.style.display = 'none';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(link.href), 1000);
 }
 
 function saveDailyHistoryBaseline(totals) {
@@ -2023,6 +2059,11 @@ addDailyRowButton.addEventListener('click', function () {
 
 importLastDietButton.addEventListener('click', importLastDietToDailyRows);
 recordDailyStatsButton.addEventListener('click', recordDailyStats);
+toggleDailyHistoryButton.addEventListener('click', function () {
+    dailyHistoryVisible = !dailyHistoryVisible;
+    renderDailyHistory();
+});
+downloadDailyHistoryButton.addEventListener('click', downloadDailyHistoryJson);
 
 dailyRows.addEventListener('click', function (event) {
 
