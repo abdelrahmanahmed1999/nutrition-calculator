@@ -1411,7 +1411,10 @@
         "protein": 6,
         "fat": 2.4,
         "carbs": 8.24,
-        "notes": "القيم ل 180 مل العبوة و السكر المضاف 0 جرام"
+        "addedSugar": 0,
+        "notes": "القيم ل 180 مل العبوة",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "kimo cono icecream",
@@ -1419,7 +1422,10 @@
         "protein": 2.4,
         "fat": 8.5,
         "carbs": 25.2,
-        "notes": "القيم ل 105 مل العبوة و السكر المضاف 13.65 جرام"
+        "addedSugar": 13.65,
+        "notes": "القيم ل 105 مل العبوة",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "icecream mega",
@@ -1427,7 +1433,8 @@
         "protein": 2.3,
         "fat": 15.8,
         "carbs": 23.2,
-        "notes": "القيم ل 95 مل العبوة و السكريات المضافة: 16.8 جرام",
+        "addedSugar": null,
+        "notes": "القيم ل 95 مل العبوة",
         "unitWeight": null,
         "unitCalories": null
       }
@@ -1469,7 +1476,8 @@
         "protein": 7.7,
         "fat": 31.1,
         "carbs": 55.3,
-        "notes": "السكر المضاف 3.5جرام",
+        "addedSugar": 3.5,
+        "notes": "",
         "unitWeight": 55,
         "unitCalories": 292.6
       },
@@ -1479,7 +1487,8 @@
         "protein": 8.8,
         "fat": 23,
         "carbs": 61.8,
-        "notes": "السكر المضاف 0 جرام",
+        "addedSugar": 0,
+        "notes": "",
         "unitWeight": 59,
         "unitCalories": 290.87
       },
@@ -1509,7 +1518,8 @@
         "protein": 7.6,
         "fat": 31,
         "carbs": 53,
-        "notes": "السكر المضاف 0 جرام",
+        "addedSugar": 0,
+        "notes": "",
         "unitWeight": 60,
         "unitCalories": 303
       },
@@ -1537,7 +1547,8 @@
         "protein": 0,
         "fat": 10.7,
         "carbs": 71.4,
-        "notes": "السكر المضاف 10.7جرام",
+        "addedSugar": 10.7,
+        "notes": "",
         "unitWeight": 60,
         "unitCalories": 256.8
       },
@@ -1548,7 +1559,7 @@
         "fat": 30,
         "carbs": 70,
         "addedSugar": 1,
-        "notes": "السكريات المضافة 1 جرام",
+        "notes": "",
         "unitWeight": 62,
         "unitCalories": 360.84
       },
@@ -1568,7 +1579,8 @@
         "protein": 7,
         "fat": 26,
         "carbs": 62,
-        "notes": "السكر المضاف 12.3 جرام",
+        "addedSugar": 12.3,
+        "notes": "",
         "unitWeight": 60,
         "unitCalories": 306
       },
@@ -1598,7 +1610,8 @@
         "protein": 5.7,
         "fat": 25,
         "carbs": 58,
-        "notes": "السكر المضاف 0 جرام",
+        "addedSugar": 0,
+        "notes": "",
         "unitWeight": 58,
         "unitCalories": 287.1
       },
@@ -1658,7 +1671,8 @@
         "protein": 23.3,
         "fat": 12.7,
         "carbs": 54.4,
-        "notes": "السكر المضاف 3.7جرام",
+        "addedSugar": 3.7,
+        "notes": "",
         "unitWeight": 75,
         "unitCalories": 300
       },
@@ -1681,7 +1695,7 @@
         "fat": 14.4,
         "carbs": 72.8,
         "addedSugar": 20.4,
-        "notes": "وزن الواحده 3 جرام و السكريات المضافة 20.4 جرام",
+        "notes": "وزن الواحده 3 جرام",
         "unitWeight": 36,
         "unitCalories": 162.72
       },
@@ -1691,7 +1705,8 @@
         "protein": 7,
         "fat": 17,
         "carbs": 71,
-        "notes": "السكر المضاف 15 جرام",
+        "addedSugar": 15,
+        "notes": "",
         "unitWeight": 44,
         "unitCalories": 205.92
       },
@@ -1701,7 +1716,8 @@
         "protein": 9.3,
         "fat": 10.4,
         "carbs": 77.2,
-        "notes": "وزن الواحده 3 جرام و السكر المضاف 33.7",
+        "addedSugar": 33.7,
+        "notes": "وزن الواحده 3 جرام",
         "unitWeight": 48,
         "unitCalories": 211.2
       },
@@ -1711,7 +1727,8 @@
         "protein": 5.3,
         "fat": 11,
         "carbs": 80,
-        "notes": "وزن الواحده 6 جرام و السكر المضاف 24 جرام",
+        "addedSugar": 24,
+        "notes": "وزن الواحده 6 جرام",
         "unitWeight": 50,
         "unitCalories": 216
       },
@@ -1721,7 +1738,8 @@
         "protein": 7,
         "fat": 21,
         "carbs": 69,
-        "notes": "السكر المضاف ل١٠٠ هو ٢١",
+        "addedSugar": 21,
+        "notes": "",
         "unitWeight": 45,
         "unitCalories": 221.4
       },
@@ -1731,7 +1749,8 @@
         "protein": 7,
         "fat": 24.95,
         "carbs": 73.55,
-        "notes": "وزن الواحده ٥ جرام و السكر المضاف لل١٠٠ هو  ٢٧.٨ جرام",
+        "addedSugar": 27.8,
+        "notes": "وزن الواحده ٥ جرام",
         "unitWeight": 50,
         "unitCalories": 227.5
       },
@@ -1761,7 +1780,8 @@
         "protein": 9.3,
         "fat": 10.8,
         "carbs": 77.2,
-        "notes": "وزن الواحده 7 جرام و السكر المضاف 33.7",
+        "addedSugar": 33.7,
+        "notes": "وزن الواحده 7 جرام",
         "unitWeight": 60,
         "unitCalories": 264.6
       },
@@ -1781,7 +1801,8 @@
         "protein": 7.2,
         "fat": 21,
         "carbs": 63,
-        "notes": "وزن الواحده ٤ جرام و السكر المضاف لل١٠٠ هو ١٤جرام",
+        "addedSugar": 14,
+        "notes": "وزن الواحده ٤ جرام",
         "unitWeight": 60,
         "unitCalories": 288.6
       },
@@ -1792,7 +1813,7 @@
         "fat": 18,
         "carbs": 71,
         "addedSugar": 23,
-        "notes": "وزن الواحده 7 جرام و السكريات المضافة 23 جرام",
+        "notes": "وزن الواحده 7 جرام",
         "unitWeight": 62,
         "unitCalories": 297.6
       },
@@ -1802,7 +1823,8 @@
         "protein": 8,
         "fat": 9,
         "carbs": 80,
-        "notes": "وزن الواحده جرام و السكر المضاف لل١٠٠ هو ٢٠ جرام",
+        "addedSugar": 20,
+        "notes": "وزن الواحده جرام",
         "unitWeight": 70,
         "unitCalories": 303.1
       },
@@ -1812,7 +1834,8 @@
         "protein": 9.3,
         "fat": 10.6,
         "carbs": 77,
-        "notes": "وزن الواحده 6 جرام و السكر المضاف 33.7",
+        "addedSugar": 33.7,
+        "notes": "وزن الواحده 6 جرام",
         "unitWeight": 72,
         "unitCalories": 317.52
       },
@@ -1832,7 +1855,8 @@
         "protein": 5.3,
         "fat": 11.4,
         "carbs": 79.6,
-        "notes": "وزن الواحده 5 جرام و السكر المضاف لل١٠٠ هو 24 جرام",
+        "addedSugar": 24,
+        "notes": "وزن الواحده 5 جرام",
         "unitWeight": 110,
         "unitCalories": 477.29
       },
@@ -1842,7 +1866,8 @@
         "protein": 9,
         "fat": 15,
         "carbs": 73,
-        "notes": "وزن الواحده 5 جرام و السكر المضاف 21.8 جرام",
+        "addedSugar": 21.8,
+        "notes": "وزن الواحده 5 جرام",
         "unitWeight": 106,
         "unitCalories": 487.6
       },
@@ -1862,7 +1887,8 @@
         "protein": 8,
         "fat": 26,
         "carbs": 62,
-        "notes": "وزن الواحده 8 جرام و السكر المضاف ٢٥ جرام",
+        "addedSugar": 25,
+        "notes": "وزن الواحده 8 جرام",
         "unitWeight": 32,
         "unitCalories": 160.64
       },
@@ -1872,7 +1898,8 @@
         "protein": 3.8,
         "fat": 10.5,
         "carbs": 74,
-        "notes": "وزن الواحده جرام و السكر المضاف لل١٠٠ هو ٢٢ جرام",
+        "addedSugar": 22,
+        "notes": "وزن الواحده جرام",
         "unitWeight": 40,
         "unitCalories": 162.4
       },
@@ -1882,7 +1909,8 @@
         "protein": 4.4,
         "fat": 11,
         "carbs": 76,
-        "notes": "وزن الواحده 10جرام و السكر المضاف ١٦.٧ جرام",
+        "addedSugar": 16.7,
+        "notes": "وزن الواحده 10جرام",
         "unitWeight": 40,
         "unitCalories": 168.8
       },
@@ -1892,7 +1920,8 @@
         "protein": 4.6,
         "fat": 18.7,
         "carbs": 73.3,
-        "notes": "وزن الواحده ٥ جرام و السكر المضاف لل١٠٠ هو ٣٦.٧جرام",
+        "addedSugar": 36.7,
+        "notes": "وزن الواحده ٥ جرام",
         "unitWeight": 30,
         "unitCalories": 146.1
       },
@@ -1902,7 +1931,8 @@
         "protein": 4.6,
         "fat": 18.8,
         "carbs": 75,
-        "notes": "وزن الواحده ٨ جرام و السكر المضاف لل١٠٠ هو ٤٠ جرام",
+        "addedSugar": 40,
+        "notes": "وزن الواحده ٨ جرام",
         "unitWeight": 48,
         "unitCalories": 231.84
       },
@@ -1922,7 +1952,8 @@
         "protein": 5.6,
         "fat": 25,
         "carbs": 66,
-        "notes": "وزن الواحده 4 جرام و السكر المضاف 13 جرام",
+        "addedSugar": 13,
+        "notes": "وزن الواحده 4 جرام",
         "unitWeight": 21,
         "unitCalories": 107.1
       },
@@ -1932,7 +1963,8 @@
         "protein": 6.4,
         "fat": 17,
         "carbs": 71,
-        "notes": "وزن الواحده 6 جرام و السكر المضاف 23 جرام",
+        "addedSugar": 23,
+        "notes": "وزن الواحده 6 جرام",
         "unitWeight": 36,
         "unitCalories": 166.68
       },
@@ -1942,7 +1974,8 @@
         "protein": 6.8,
         "fat": 15,
         "carbs": 73,
-        "notes": "السكر المضاف لل ١٠٠ هو ١٨ جرام",
+        "addedSugar": 18,
+        "notes": "",
         "unitWeight": 42,
         "unitCalories": 190.68
       },
@@ -1952,7 +1985,8 @@
         "protein": 4.65,
         "fat": 22,
         "carbs": 71,
-        "notes": "وزن الواحده  ٦ جرام و السكر المضاف لل١٠٠ هو ٢٢ جرام",
+        "addedSugar": 22,
+        "notes": "وزن الواحده  ٦ جرام",
         "unitWeight": 40,
         "unitCalories": 195.2
       },
@@ -1972,7 +2006,8 @@
         "protein": 8,
         "fat": 25,
         "carbs": 54,
-        "notes": "وزن الواحده جرام و السكر المضاف لل١٠٠ هو ٣٢ جرام",
+        "addedSugar": 32,
+        "notes": "وزن الواحده جرام",
         "unitWeight": 43,
         "unitCalories": 212.42
       },
@@ -1982,7 +2017,8 @@
         "protein": 4.5,
         "fat": 32,
         "carbs": 61,
-        "notes": "وزن الواحده  ٦ جرام و السكر المضاف لل١٠٠ هو ٢٠ جرام",
+        "addedSugar": 20,
+        "notes": "وزن الواحده  ٦ جرام",
         "unitWeight": 40,
         "unitCalories": 220
       },
@@ -1992,7 +2028,8 @@
         "protein": 8,
         "fat": 18,
         "carbs": 72,
-        "notes": "وزن الواحده 7 جرام و السكر المضاف لل١٠٠ هو 24 جرام",
+        "addedSugar": 24,
+        "notes": "وزن الواحده 7 جرام",
         "unitWeight": 53,
         "unitCalories": 255.46
       },
@@ -2012,7 +2049,8 @@
         "protein": 4.8,
         "fat": 23,
         "carbs": 64,
-        "notes": "السكر المضاف 29 جرام و وزن الواحده 7 جرام",
+        "addedSugar": 29,
+        "notes": "وزن الواحده 7 جرام",
         "unitWeight": 25,
         "unitCalories": 117.95
       },
@@ -2022,7 +2060,8 @@
         "protein": 4.7,
         "fat": 257,
         "carbs": 63.9,
-        "notes": "وزن الواحده 4 جرام و السكر المضاف 31 جرام",
+        "addedSugar": 31,
+        "notes": "وزن الواحده 4 جرام",
         "unitWeight": 28,
         "unitCalories": 142.8
       },
@@ -2032,7 +2071,8 @@
         "protein": 4.1,
         "fat": 27,
         "carbs": 57,
-        "notes": "وزن الواحده  ٣ جرام و السكر المضاف لل١٠٠ هو  جرام",
+        "addedSugar": null,
+        "notes": "وزن الواحده  ٣ جرام",
         "unitWeight": 30,
         "unitCalories": 145.8
       },
@@ -2042,7 +2082,8 @@
         "protein": 8.31,
         "fat": 20.68,
         "carbs": 63,
-        "notes": "السكر المضاف 27.5 جرام و وزن الواحده 5 جرام",
+        "addedSugar": 27.5,
+        "notes": "وزن الواحده 5 جرام",
         "unitWeight": 40,
         "unitCalories": 182.28
       },
@@ -2062,7 +2103,8 @@
         "protein": 8.7,
         "fat": 27,
         "carbs": 56,
-        "notes": "السكر المضاف لل١٠٠ هو  ١٧ جرام",
+        "addedSugar": 17,
+        "notes": "",
         "unitWeight": 45,
         "unitCalories": 229.95
       },
@@ -2082,7 +2124,8 @@
         "protein": 4.1,
         "fat": 26,
         "carbs": 65,
-        "notes": "السكر المضاف ل ١٠٠ هو ٣٧ جرام و وزن الواحده 7 جرام",
+        "addedSugar": 37,
+        "notes": "وزن الواحده 7 جرام",
         "unitWeight": 53,
         "unitCalories": 270.3
       },
@@ -2100,7 +2143,8 @@
         "protein": 7.4,
         "fat": 25,
         "carbs": 64,
-        "notes": "وزن الواحده 12 جرام و السكر المضاف 27 جرام",
+        "addedSugar": 27,
+        "notes": "وزن الواحده 12 جرام",
         "unitWeight": 155,
         "unitCalories": 806
       },
@@ -2120,7 +2164,8 @@
         "protein": 4.1,
         "fat": 26,
         "carbs": 65,
-        "notes": "السكر المضاف ل ١٠٠ هو ٣٧ جرام",
+        "addedSugar": 37,
+        "notes": "",
         "unitWeight": 18,
         "unitCalories": 91.8
       }
@@ -2163,7 +2208,7 @@
         "fat": 25,
         "carbs": 60,
         "addedSugar": 20,
-        "notes": "وزن الواحده 6 جرام و 20 جرام من السكريات المضافة",
+        "notes": "وزن الواحده 6 جرام",
         "unitWeight": 64,
         "unitCalories": 320
       },
@@ -2173,7 +2218,8 @@
         "protein": 4.8,
         "fat": 26,
         "carbs": 62,
-        "notes": "وزن البار 7 جرام و السكر المضاف 32 جرام",
+        "addedSugar": 32,
+        "notes": "وزن البار 7 جرام",
         "unitWeight": 34,
         "unitCalories": 167.28
       }
@@ -2215,7 +2261,8 @@
         "protein": 6.25,
         "fat": 18.75,
         "carbs": 59.4,
-        "notes": "السكر المضاف ٠ جرام",
+        "addedSugar": 0,
+        "notes": "",
         "unitWeight": 32,
         "unitCalories": 126.08
       },
@@ -2245,7 +2292,8 @@
         "protein": 5.6,
         "fat": 23.5,
         "carbs": 65,
-        "notes": "السكر المضاف 33 جرام",
+        "addedSugar": 33,
+        "notes": "",
         "unitWeight": 34,
         "unitCalories": 167.96
       },
@@ -2265,7 +2313,8 @@
         "protein": 5.4,
         "fat": 24,
         "carbs": 63,
-        "notes": "السكر المضاف ٣٠ جرام",
+        "addedSugar": 30,
+        "notes": "",
         "unitWeight": 45,
         "unitCalories": 211.5
       }
@@ -2278,7 +2327,7 @@
         "fat": 18.45,
         "carbs": 57.33,
         "addedSugar": 38.25,
-        "notes": "38.25 جرام سكريات مضافة",
+        "notes": "",
         "unitWeight": 24,
         "unitCalories": 98.16
       },
@@ -2348,7 +2397,8 @@
         "protein": 4,
         "fat": 22,
         "carbs": 56,
-        "notes": "السكر المضاف 24 جرام",
+        "addedSugar": 24,
+        "notes": "",
         "unitWeight": 34,
         "unitCalories": 148.92
       },
@@ -2368,7 +2418,8 @@
         "protein": 4.5,
         "fat": 14.8,
         "carbs": 67.3,
-        "notes": "السكر المضاف 45.5 جرام",
+        "addedSugar": 45.5,
+        "notes": "",
         "unitWeight": 40,
         "unitCalories": 168
       },
@@ -2378,7 +2429,8 @@
         "protein": 5,
         "fat": 8.3,
         "carbs": 61,
-        "notes": "السكر المضاف لل١٠٠ هو 43.3 جرام",
+        "addedSugar": 43.3,
+        "notes": "",
         "unitWeight": 50,
         "unitCalories": 169.5
       },
@@ -2388,7 +2440,8 @@
         "protein": 4.2,
         "fat": 21.9,
         "carbs": 62.8,
-        "notes": "السكر المضاف 45 جرام",
+        "addedSugar": 45,
+        "notes": "",
         "unitWeight": 45,
         "unitCalories": 209.25
       },
@@ -2410,7 +2463,8 @@
         "protein": 4.8,
         "fat": 23,
         "carbs": 64,
-        "notes": "وزن الواحده 13 جرام و السكر المضاف 19 جرام",
+        "addedSugar": 19,
+        "notes": "وزن الواحده 13 جرام",
         "unitWeight": 25,
         "unitCalories": 117.75
       },
@@ -2431,7 +2485,7 @@
         "fat": 23.14,
         "carbs": 66.4,
         "addedSugar": 28.17,
-        "notes": "وزن الواحده 15 جرام وتتضمن 28.17 جرام سكريات مضافة",
+        "notes": "وزن الواحده 15 جرام",
         "unitWeight": 28,
         "unitCalories": 139.44
       },
@@ -2453,7 +2507,8 @@
         "protein": 3.5,
         "fat": 25,
         "carbs": 70.6,
-        "notes": "السكر المضاف34.1 جرام",
+        "addedSugar": 34.1,
+        "notes": "",
         "unitWeight": 17,
         "unitCalories": 86.87
       },
@@ -2463,7 +2518,8 @@
         "protein": 7.6,
         "fat": 36,
         "carbs": 43,
-        "notes": "السكر المضاف0 جرام",
+        "addedSugar": 0,
+        "notes": "",
         "unitWeight": 45,
         "unitCalories": 205.2
       },
@@ -2473,7 +2529,8 @@
         "protein": 5.5,
         "fat": 35,
         "carbs": 42,
-        "notes": "السكر المضاف0 جرام",
+        "addedSugar": 0,
+        "notes": "",
         "unitWeight": 48,
         "unitCalories": 252.96
       },
@@ -2484,7 +2541,7 @@
         "fat": 25.8,
         "carbs": 58.6,
         "addedSugar": 40,
-        "notes": "وزن الواحده 11 جرام و 40.0 جرام سكريات مضافة",
+        "notes": "وزن الواحده 11 جرام",
         "unitWeight": 42,
         "unitCalories": 210
       },
@@ -2514,7 +2571,8 @@
         "protein": 7.4,
         "fat": 25,
         "carbs": 63,
-        "notes": "السكر المضاف 44 جرام",
+        "addedSugar": 44,
+        "notes": "",
         "unitWeight": 11.25,
         "unitCalories": 57.04
       },
@@ -2524,7 +2582,8 @@
         "protein": 6.84,
         "fat": 23.9,
         "carbs": 68.3,
-        "notes": "السكر المضاف 42 جرام",
+        "addedSugar": 42,
+        "notes": "",
         "unitWeight": 11.7,
         "unitCalories": 58.97
       },
@@ -2534,7 +2593,8 @@
         "protein": 7.1,
         "fat": 26.6,
         "carbs": 71.1,
-        "notes": "السكر المضاف 44 جرام",
+        "addedSugar": 44,
+        "notes": "",
         "unitWeight": 11.25,
         "unitCalories": 56.92
       },
@@ -2544,7 +2604,8 @@
         "protein": 8.3,
         "fat": 30,
         "carbs": 58.3,
-        "notes": "السكر المضاف  ٤٣.٣ جرام",
+        "addedSugar": 43.3,
+        "notes": "",
         "unitWeight": 6,
         "unitCalories": 31.98
       },
@@ -2568,7 +2629,7 @@
         "fat": 22.4,
         "carbs": 46.2,
         "addedSugar": 14,
-        "notes": "14 جرام سكريات مضافة",
+        "notes": "",
         "unitWeight": null,
         "unitCalories": null
       },
@@ -2600,7 +2661,8 @@
         "protein": 0,
         "fat": 0.2,
         "carbs": 98.8,
-        "notes": "السكر المضاف  95 جرام و وزن الواحده 3 جرام",
+        "addedSugar": 95,
+        "notes": "وزن الواحده 3 جرام",
         "unitWeight": 15,
         "unitCalories": 59.4
       },
