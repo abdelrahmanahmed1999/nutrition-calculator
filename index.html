@@ -345,6 +345,16 @@
 
                     <div class="col-6 col-lg-2">
                         <div class="card result-card p-3 text-center">
+                            <div class="result-label">السكر المضاف</div>
+                            <div id="addedSugarResult" class="result-number">0</div>
+                            <small>جرام</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-3 my-3">
+
+                    <div class="col-6 col-lg-2">
+                        <div class="card result-card p-3 text-center">
                             <div class="result-label">وزن الوحدة (جم)</div>
                             <div id="unitWeightResult" class="result-number">0</div>
                             <small>جرام</small>
@@ -713,6 +723,7 @@ const caloriesResult = document.getElementById('caloriesResult');
 const proteinResult = document.getElementById('proteinResult');
 const fatResult = document.getElementById('fatResult');
 const carbsResult = document.getElementById('carbsResult');
+const addedSugarResult = document.getElementById('addedSugarResult');
 const unitWeightResult = document.getElementById('unitWeightResult');
 const unitCaloriesResult = document.getElementById('unitCaloriesResult');
 
@@ -1504,6 +1515,7 @@ function resetResults() {
     proteinResult.innerHTML = '0';
     fatResult.innerHTML = '0';
     carbsResult.innerHTML = '0';
+    addedSugarResult.innerHTML = '0';
     unitWeightResult.innerHTML = '0';
     unitCaloriesResult.innerHTML = '0';
 
@@ -1640,11 +1652,13 @@ function calculate() {
     const protein = calculateValue(nutrition.protein);
     const fat = calculateValue(nutrition.fat);
     const carbs = calculateValue(nutrition.carbs);
+    const addedSugar = calculateValue(getAddedSugar(nutrition));
 
     caloriesResult.innerHTML = formatNumber(calories);
     proteinResult.innerHTML = formatNumber(protein);
     fatResult.innerHTML = formatNumber(fat);
     carbsResult.innerHTML = formatNumber(carbs);
+    addedSugarResult.innerHTML = formatNumber(addedSugar);
     if (nutrition.notes) {
 
         nutritionNote.classList.remove('d-none');
