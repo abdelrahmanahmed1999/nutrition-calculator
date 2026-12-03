@@ -423,6 +423,38 @@
                     </table>
                 </div>
 
+                <hr class="my-4">
+
+                <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+                    <div>
+                        <h5 class="mb-1">إجمالي اليوم والإضافات</h5>
+                        <div class="text-muted">يُحفظ الإجمالي الأساسي عند استيراد النظام الغذائي، ثم سجّل الإجمالي بعد إضافة أطعمة أخرى لمقارنة الزيادة.</div>
+                    </div>
+                    <button type="button" id="recordDailyStatsButton" class="btn btn-outline-primary">
+                        تسجيل الإجمالي بعد الإضافات
+                    </button>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table table-bordered nutrition-table align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>التاريخ</th>
+                                <th>الحالة</th>
+                                <th>السعرات</th>
+                                <th>البروتين</th>
+                                <th>الدهون</th>
+                                <th>الكارب</th>
+                                <th>زيادة السعرات</th>
+                                <th>زيادة البروتين</th>
+                                <th>زيادة الدهون</th>
+                                <th>زيادة الكارب</th>
+                            </tr>
+                        </thead>
+                        <tbody id="dailyHistoryRows"></tbody>
+                    </table>
+                </div>
+
             </div>
 
         </div>
@@ -739,6 +771,8 @@ const saveJsonButton = document.getElementById('saveJsonButton');
 const dailyRows = document.getElementById('dailyRows');
 const addDailyRowButton = document.getElementById('addDailyRow');
 const importLastDietButton = document.getElementById('importLastDietButton');
+const dailyHistoryRows = document.getElementById('dailyHistoryRows');
+const recordDailyStatsButton = document.getElementById('recordDailyStatsButton');
 const needsWeight = document.getElementById('needsWeight');
 const needsHeight = document.getElementById('needsHeight');
 const needsAge = document.getElementById('needsAge');
@@ -998,13 +1032,16 @@ calculateDietExpectationButton.addEventListener('click', function () {
     calculateDietExpectation();
 });
 
-function getDailyStorageKey() {
+function getTodayDate() {
     const date = new Date();
     const year = date.getFullYear();
     const month = String(date.getMonth() + 1).padStart(2, '0');
     const day = String(date.getDate()).padStart(2, '0');
-    const today = `${year}-${month}-${day}`;
-    return `nutrition-daily-${today}`;
+    return `${year}-${month}-${day}`;
+}
+
+function getDailyStorageKey() {
+    return `nutrition-daily-${getTodayDate()}`;
 }
 
 function loadSavedDailyRows() {
@@ -1014,6 +1051,41 @@ function loadSavedDailyRows() {
         return Array.isArray(savedRows) ? savedRows : [];
     } catch (error) {
         return [];
+    }
+}
+
+function loadDailyHistory() {
+    try {
+        const savedHistory = localStorage.getItem('nutrition-daily-history');
+        if (!savedHistory) {
+            return [];
+        }
+
+        const history = JSON.parse(savedHistory);
+        if (!Array.isArray(history) || history.some(entry =>
+            !entry ||
+            typeof entry.date !== 'string' ||
+            !entry.totals ||
+            !['baseline', 'snapshot'].includes(entry.kind)
+        )) {
+            throw new Error('Invalid daily history data');
+        }
+
+        return history;
+    } catch (error) {
+        console.error('تعذر تحميل سجل إجمالي اليوم', error);
+        return [];
+    }
+}
+
+function saveDailyHistory(history) {
+    try {
+        localStorage.setItem('nutrition-daily-history', JSON.stringify(history));
+        return true;
+    } catch (error) {
+        console.error('تعذر حفظ سجل إجمالي اليوم', error);
+        alert('تعذر حفظ سجل إجمالي اليوم في هذا المتصفح.');
+        return false;
     }
 }
 
@@ -1802,6 +1874,38 @@ function updateDailyRows() {
     Object.keys(dailyTotals).forEach(key => {
         dailyTotals[key].textContent = formatNumber(totals[key]);
     });
+
+    return totals;
+}
+
+function renderDailyHistory() {
+    const history = loadDailyHistory();
+    const nutrients = ['calories', 'protein', 'fat', 'carbs'];
+    const increaseLabels = {
+        calories: 'caloriesIncrease',
+        protein: 'proteinIncrease',
+        fat: 'fatIncrease',
+        carbs: 'carbsIncrease'
+    };
+
+    dailyHistoryRows.innerHTML = history.map(entry => `
+        <tr>
+            <td>${escapeHtml(entry.date)}</td>
+            <td>${entry.kind === 'baseline' ? 'قبل الإضافات' : 'بعد الإضافات'}</td>
+            ${nutrients.map(key => `<td>${formatNumber(entry.totals?.[key])}</td>`).join('')}
+            ${nutrients.map(key => `<td>${entry.kind === 'baseline' ? '-' : formatNumber(entry[increaseLabels[key]])}</td>`).join('')}
+        </tr>
+    `).join('');
+}
+
+function saveDailyHistoryBaseline(totals) {
+    const date = getTodayDate();
+    const history = loadDailyHistory();
+    history.push({ date, kind: 'baseline', totals });
+
+    if (saveDailyHistory(history)) {
+        renderDailyHistory();
+    }
 }
 
 function importLastDietToDailyRows() {
@@ -1846,8 +1950,35 @@ function importLastDietToDailyRows() {
         row.querySelector('.daily-grams').disabled = false;
     });
 
-    updateDailyRows();
+    const baselineTotals = updateDailyRows();
     saveDailyRows();
+    saveDailyHistoryBaseline(baselineTotals);
+}
+
+function recordDailyStats() {
+    const date = getTodayDate();
+    const history = loadDailyHistory();
+    const baseline = [...history].reverse().find(entry => entry.date === date && entry.kind === 'baseline');
+
+    if (!baseline) {
+        alert('استورد النظام الغذائي أولاً لحفظ الإجمالي الأساسي قبل الإضافات.');
+        return;
+    }
+
+    const totals = updateDailyRows();
+    const entry = {
+        date,
+        kind: 'snapshot',
+        totals,
+        caloriesIncrease: Number((totals.calories - baseline.totals.calories).toFixed(2)),
+        proteinIncrease: Number((totals.protein - baseline.totals.protein).toFixed(2)),
+        fatIncrease: Number((totals.fat - baseline.totals.fat).toFixed(2)),
+        carbsIncrease: Number((totals.carbs - baseline.totals.carbs).toFixed(2))
+    };
+
+    if (saveDailyHistory([...history, entry])) {
+        renderDailyHistory();
+    }
 }
 
 dailyRows.addEventListener('change', function (event) {
@@ -1887,6 +2018,7 @@ addDailyRowButton.addEventListener('click', function () {
 });
 
 importLastDietButton.addEventListener('click', importLastDietToDailyRows);
+recordDailyStatsButton.addEventListener('click', recordDailyStats);
 
 dailyRows.addEventListener('click', function (event) {
 
@@ -2250,6 +2382,7 @@ fetch('nutrition.json')
 
         loadCategories();
         renderDailyRows();
+        renderDailyHistory();
         renderDietMeals();
 
         renderNutritionsTable();
