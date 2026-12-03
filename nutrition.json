@@ -18,7 +18,7 @@
         "fat": 34,
         "carbs": 2.9,
         "addedSugar": 0,
-        "notes": "السكر المضاف 0 جرام",
+        "notes": "",
         "unitWeight": 70,
         "unitCalories": 280
       },
@@ -84,7 +84,8 @@
         "protein": 11,
         "fat": 3,
         "carbs": 59,
-        "notes": "السكر المضاف 0 جرام",
+        "addedSugar": 0,
+        "notes": "",
         "unitWeight": 45,
         "unitCalories": 138.15
       },
@@ -94,7 +95,8 @@
         "protein": 10,
         "fat": 1,
         "carbs": 55,
-        "notes": "السكر المضاف 0 جرام",
+        "addedSugar": 0,
+        "notes": "",
         "unitWeight": 40,
         "unitCalories": 100
       },
@@ -120,7 +122,8 @@
         "protein": 16.7,
         "fat": 6.7,
         "carbs": 26.7,
-        "notes": "السكر المضاف 0 جرام",
+        "addedSugar": 0,
+        "notes": "",
         "unitWeight": 30,
         "unitCalories": 69.9
       },
@@ -158,7 +161,10 @@
         "protein": 6,
         "fat": 0.5,
         "carbs": 60,
-        "notes": "السكر المضاف 4 جرام"
+        "addedSugar": 4,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "ريتش باك كيزر ساده",
@@ -166,7 +172,8 @@
         "protein": 12,
         "fat": 3,
         "carbs": 53,
-        "notes": "السكر المضاف 6 جرام",
+        "addedSugar": 6,
+        "notes": "",
         "unitWeight": 70,
         "unitCalories": 203
       },
@@ -186,7 +193,10 @@
         "protein": 8,
         "fat": 1.5,
         "carbs": 57,
-        "notes": "السكر المضاف 0 جرام"
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "ريتش بيك فينو بالرده",
@@ -194,7 +204,8 @@
         "protein": 10,
         "fat": 4.2,
         "carbs": 53,
-        "notes": "السكر المضاف 0 جرام",
+        "addedSugar": 0,
+        "notes": "",
         "unitWeight": 60,
         "unitCalories": 169.8
       },
@@ -204,7 +215,8 @@
         "protein": 6.7,
         "fat": 5.6,
         "carbs": 54.4,
-        "notes": "السكر المضاف 1 جرام",
+        "addedSugar": 1,
+        "notes": "",
         "unitWeight": 90,
         "unitCalories": 250.02
       },
@@ -244,7 +256,10 @@
         "protein": 10,
         "fat": 10,
         "carbs": 150,
-        "notes": "وزن الكيس 150 جرام"
+        "addedSugar": null,
+        "notes": "وزن الكيس 150 جرام",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "عيش توست مونجينى",
@@ -272,7 +287,8 @@
         "protein": 13.5,
         "fat": 2,
         "carbs": 4,
-        "notes": "السكر المضاف 0 جرام",
+        "addedSugar": 0,
+        "notes": "",
         "unitWeight": null,
         "unitCalories": null
       },
@@ -292,7 +308,10 @@
         "protein": 6,
         "fat": 21,
         "carbs": 5,
-        "notes": "السكر المضاف 0 جرام"
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "جبنه طبيعى دمتى جولد",
@@ -354,7 +373,8 @@
         "protein": 10,
         "fat": 10,
         "carbs": 6,
-        "notes": "السكر المضاف 0 جرام",
+        "addedSugar": 0,
+        "notes": "",
         "unitWeight": null,
         "unitCalories": null
       },
@@ -364,7 +384,8 @@
         "protein": 6.5,
         "fat": 28,
         "carbs": 5.7,
-        "notes": "السكر المضاف 0 جرام",
+        "addedSugar": 0,
+        "notes": "",
         "unitWeight": null,
         "unitCalories": null
       },
@@ -374,7 +395,10 @@
         "protein": 4,
         "fat": 35,
         "carbs": 6,
-        "notes": ""
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "شبيه قشطة puck",
@@ -382,7 +406,10 @@
         "protein": 2.4,
         "fat": 23,
         "carbs": 4,
-        "notes": "السكر المضاف 0 جرام شبيه قشطة يعنى مش من دهن حليب الطبيعى بيتبدل بالزيت"
+        "addedSugar": 0,
+        "notes": "شبيه قشطة يعنى مش من دهن حليب الطبيعى بيتبدل بالزيت",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "جبنة شيدر لايت ريماس لاند",
@@ -468,7 +495,10 @@
         "protein": 17.5,
         "fat": 18.6,
         "carbs": 55.7,
-        "notes": "السكر المضاف1.1 جرام و الحصة الواحدة كوب 200 مل = 111 سعرة"
+        "addedSugar": 1.1,
+        "notes": "الحصة الواحدة كوب 200 مل = 111 سعرة",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "للبن افانتى المجفف",
@@ -476,7 +506,10 @@
         "protein": 24,
         "fat": 28,
         "carbs": 38,
-        "notes": "السكر المضاف 0 جرام و الحصة الواحدة 30 جرام لعمل كوب 200 مل = 150 سعرة"
+        "addedSugar": 0,
+        "notes": "الحصة الواحدة 30 جرام لعمل كوب 200 مل = 150 سعرة",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "بيض",
@@ -510,7 +543,10 @@
         "protein": 0,
         "fat": 0,
         "carbs": 60,
-        "notes": "السكريات المضافة 50 جرام"
+        "addedSugar": 50,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "مربى فيتراك لايت",
@@ -518,7 +554,10 @@
         "protein": 0,
         "fat": 0,
         "carbs": 40,
-        "notes": "السكر المضاف 30 جرام"
+        "addedSugar": 30,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "حلاوة طحينية الرشيدي الميزان",
@@ -526,7 +565,8 @@
         "protein": 15,
         "fat": 25,
         "carbs": 55,
-        "notes": "السكر المضاف 40 جرام",
+        "addedSugar": 40,
+        "notes": "",
         "unitWeight": null,
         "unitCalories": null
       },
@@ -546,7 +586,10 @@
         "protein": 6.7,
         "fat": 20,
         "carbs": 20,
-        "notes": "السكر المضاف 0 جرام"
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "عسل اسود البوادى",
@@ -588,7 +631,10 @@
         "protein": 12,
         "fat": 15,
         "carbs": 10,
-        "notes": "السكر المضاف 0 جرام"
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "لانشون بقري بالفلفل الأسود Taste Pure",
@@ -596,7 +642,10 @@
         "protein": 12,
         "fat": 15,
         "carbs": 10,
-        "notes": "السكر المضاف 0 جرام"
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "لانشون دجاج سادة Taste Pure",
@@ -604,7 +653,10 @@
         "protein": 12,
         "fat": 15,
         "carbs": 10,
-        "notes": "السكر المضاف 0 جرام"
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "بسطرمة أرماني (Armani Basturma) — Taste Pure",
@@ -612,7 +664,10 @@
         "protein": 21,
         "fat": 3,
         "carbs": 4.5,
-        "notes": "السكر المضاف 0 جرام"
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "هوت دوج / سوسيس (Hot Dog) — Taste Pure",
@@ -620,23 +675,32 @@
         "protein": 12,
         "fat": 15,
         "carbs": 10,
-        "notes": "السكر المضاف 0 جرام"
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
-        "name": "صوص كاتشب هاينز ",
+        "name": "صوص كاتشب هاينز",
         "calories": 97,
         "protein": 1.1,
         "fat": 0.1,
         "carbs": 23,
-        "notes": "السكريات المضافة 18 جرام"
+        "addedSugar": 18,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
-        "name": "صوص مايونيز لايت هاينز ",
+        "name": "صوص مايونيز لايت هاينز",
         "calories": 213,
         "protein": 0.2,
         "fat": 20,
         "carbs": 8,
-        "notes": "السكر المضاف ٤ جرام"
+        "addedSugar": 4,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "صوص مايونيز هاينز",
@@ -644,7 +708,10 @@
         "protein": 0.3,
         "fat": 36,
         "carbs": 7,
-        "notes": "السكر المضاف ٤.٣ جرام"
+        "addedSugar": 4.3,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "صوص الرانش أدد مى",
@@ -652,7 +719,10 @@
         "protein": 0,
         "fat": 46.7,
         "carbs": 3.3,
-        "notes": "السكر المضاف ٣.٣ جرام"
+        "addedSugar": 3.3,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "صوص المستاردا أدد مى",
@@ -660,7 +730,10 @@
         "protein": 0,
         "fat": 0,
         "carbs": 0,
-        "notes": "السكر المضاف 0 جرام"
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "نوتيلا",
@@ -684,7 +757,10 @@
         "protein": 4.2,
         "fat": 33.5,
         "carbs": 58.9,
-        "notes": "السكر المضاف 50.5 جرام"
+        "addedSugar": 50.5,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "نوتيلا هيلثى سبريد ميلكاتو",
@@ -708,7 +784,10 @@
         "protein": 21.8,
         "fat": 37.5,
         "carbs": 43.75,
-        "notes": "السكر المضاف 12.5 جرام"
+        "addedSugar": 12.5,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       }
     ],
     "بقوليات": [
