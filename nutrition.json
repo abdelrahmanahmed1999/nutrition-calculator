@@ -13,13 +13,13 @@
       },
       {
         "name": "عيش بلدي فلورنتين بالمكسرات - كيتو",
-        "calories": 280,
-        "protein": 10,
-        "fat": 24,
-        "carbs": 2,
+        "calories": 400,
+        "protein": 13,
+        "fat": 34,
+        "carbs": 2.9,
         "notes": "السكر المضاف 0 جرام",
-        "unitWeight": null,
-        "unitCalories": null
+        "unitWeight": 70,
+        "unitCalories": 280
       },
       {
         "name": "عيش شامي",
@@ -1602,7 +1602,7 @@
         "notes": "وزن الواحده 3 جرام و السكريات المضافة 20.4 جرام",
         "unitWeight": 36,
         "unitCalories": 162.72
-      }, 
+      },
       {
         "name": "بسكوت نباتى أولكر ساده للشاى",
         "calories": 468,
