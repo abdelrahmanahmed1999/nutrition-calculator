@@ -1100,6 +1100,58 @@ function saveDailyHistory(history) {
     }
 }
 
+function loadDailyHistoryJson() {
+    return fetch('daily-history.json', { cache: 'no-store' })
+        .then(response => {
+            if (response.status === 404) {
+                return null;
+            }
+            if (!response.ok) {
+                throw new Error(`Cannot load daily-history.json: ${response.status}`);
+            }
+            return response.json();
+        })
+        .then(data => {
+            if (!data) {
+                return;
+            }
+
+            if (!data.days || typeof data.days !== 'object' || Array.isArray(data.days)) {
+                throw new Error('Invalid daily-history.json format');
+            }
+
+            const fileHistory = Object.entries(data.days).flatMap(([date, entries]) => {
+                if (!Array.isArray(entries) || entries.some(entry =>
+                    !entry ||
+                    entry.date !== date ||
+                    !entry.totals ||
+                    !['baseline', 'snapshot'].includes(entry.kind)
+                )) {
+                    throw new Error(`Invalid daily-history.json records for ${date}`);
+                }
+                return entries;
+            });
+
+            const history = loadDailyHistory();
+            const knownRecords = new Set(history.map(entry => JSON.stringify(entry)));
+            const mergedHistory = [...history];
+            fileHistory.forEach(entry => {
+                const serialized = JSON.stringify(entry);
+                if (!knownRecords.has(serialized)) {
+                    knownRecords.add(serialized);
+                    mergedHistory.push(entry);
+                }
+            });
+
+            if (mergedHistory.length !== history.length) {
+                saveDailyHistory(mergedHistory);
+            }
+        })
+        .catch(error => {
+            console.error('تعذر تحميل سجل daily-history.json', error);
+        });
+}
+
 function saveDailyRows() {
 
     const rows = [...dailyRows.querySelectorAll('tr')].map(row => {
@@ -2427,13 +2479,15 @@ fetch('nutrition.json')
 
         loadCategories();
         renderDailyRows();
-        renderDailyHistory();
         renderDietMeals();
 
         renderNutritionsTable();
         calculateDietExpectation();
 
-        return fetch('diet.json');
+        return loadDailyHistoryJson().then(() => {
+            renderDailyHistory();
+            return fetch('diet.json');
+        });
 
     })
 
