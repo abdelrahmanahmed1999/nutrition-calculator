@@ -79,6 +79,28 @@
         "unitCalories": 74
       },
       {
+        "name": "عيش الرييف خبز اسمر",
+        "calories": 185,
+        "protein": 6.5,
+        "fat": 3.2,
+        "carbs": 32.5,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 40,
+        "unitCalories": 74
+      },
+      {
+        "name": "عيش الريف ببذور الشيا",
+        "calories": 183,
+        "protein": 9.25,
+        "fat": 1.75,
+        "carbs": 32.75,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 40,
+        "unitCalories": 73.2
+      },
+      {
         "name": "عيش الريفي",
         "calories": 307,
         "protein": 11,
@@ -216,6 +238,17 @@
         "fat": 5.6,
         "carbs": 54.4,
         "addedSugar": 1,
+        "notes": "",
+        "unitWeight": 90,
+        "unitCalories": 250.02
+      },
+      {
+        "name": "تورتيلا نخالة القمح من ريتش بيك",
+        "calories": 277.8,
+        "protein": 7.8,
+        "fat": 1.1,
+        "carbs": 58.9,
+        "addedSugar": 2.2,
         "notes": "",
         "unitWeight": 90,
         "unitCalories": 250.02
@@ -520,12 +553,37 @@
         "notes": "100 جرام يعمل بضتين"
       },
       {
-        "name": "زبادى يونانى دانون hipro",
+        "name": "زبادى ساده يونانى دانون hipro",
         "calories": 59,
         "protein": 9,
         "fat": 0.41,
         "carbs": 4.83,
-        "notes": ""
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "زبادى يونانى بالتوت دانون hipro",
+        "calories": 63.6,
+        "protein": 8.96,
+        "fat": 0.44,
+        "carbs": 5.89,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 200,
+        "unitCalories": 127.2
+      },
+      {
+        "name": "زبادى يونانى بالفانيليا دانون hipro",
+        "calories": 63.6,
+        "protein": 8.96,
+        "fat": 0.44,
+        "carbs": 5.89,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 200,
+        "unitCalories": 127.2
       },
       {
         "name": "زبادى يونانى لايت مراعى",
