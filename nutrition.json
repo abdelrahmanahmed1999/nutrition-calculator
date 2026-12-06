@@ -303,6 +303,17 @@
         "notes": "",
         "unitWeight": null,
         "unitCalories": null
+      },
+      {
+        "name": "خبز الشعير - تنور الشام / بيت جدتي",
+        "calories": 281,
+        "protein": 9.7,
+        "fat": 3.1,
+        "carbs": 52.9,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 35,
+        "unitCalories": 98.35
       }
     ],
     "بقالة ألبان وجبن": [
@@ -383,6 +394,28 @@
         "unitCalories": null
       },
       {
+        "name": "جبنة إسطنبولي قتيلو",
+        "calories": 263,
+        "protein": 10,
+        "fat": 22.5,
+        "carbs": 5,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "جبنة رومي سايحة مطبوخ قتيلو",
+        "calories": 272,
+        "protein": 17.5,
+        "fat": 20.25,
+        "carbs": 5,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
         "name": "جبنة طبيعي لايت دمتي",
         "calories": 165,
         "protein": 11,
@@ -441,6 +474,50 @@
         "carbs": 4,
         "addedSugar": 0,
         "notes": "شبيه قشطة يعنى مش من دهن حليب الطبيعى بيتبدل بالزيت",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "جبنه شيدر المراعي",
+        "calories": 280,
+        "protein": 15,
+        "fat": 25,
+        "carbs": 5,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 20,
+        "unitCalories": 56
+      },
+      {
+        "name": "جبنه شيدر بالبرجر المراعى",
+        "calories": 280,
+        "protein": 15,
+        "fat": 25,
+        "carbs": 5,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 20,
+        "unitCalories": 56
+      },
+      {
+        "name": "جبنه شيدر لافاش كيرى",
+        "calories": 288,
+        "protein": 14.5,
+        "fat": 22.5,
+        "carbs": 6,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 16.6,
+        "unitCalories": 47.81
+      },
+      {
+        "name": "جبنه شيدر ريماس لاند",
+        "calories": 390,
+        "protein": 3,
+        "fat": 40,
+        "carbs": 4,
+        "addedSugar": 0,
+        "notes": "",
         "unitWeight": null,
         "unitCalories": null
       },
