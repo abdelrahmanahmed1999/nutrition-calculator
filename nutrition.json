@@ -794,6 +794,28 @@
         "unitCalories": null
       },
       {
+        "name": "علبة بولوبيف (كورنيد بيف)",
+        "calories": 211,
+        "protein": 21,
+        "fat": 13,
+        "carbs": 4.8,
+        "addedSugar": 0.1,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "علبة لانشون بيف  \"بوردن\" (Bordon)",
+        "calories": 177.5,
+        "protein": 10,
+        "fat": 12.25,
+        "carbs": 7,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
         "name": "بسطرمة أرماني (Armani Basturma) — Taste Pure",
         "calories": 129,
         "protein": 21,
