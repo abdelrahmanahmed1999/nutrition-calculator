@@ -2189,11 +2189,14 @@
       },
       {
         "name": "بسكويت ويفر محشى بكريمة البندق بدون سكر مضاف - Verde",
-        "calories": 467,
-        "protein": 0,
-        "fat": 26.7,
-        "carbs": 53,
-        "notes": "وزن الواحده 7.5جرام"
+        "calories": 485,
+        "protein": 7.2,
+        "fat": 28,
+        "carbs": 57,
+        "addedSugar": 0,
+        "notes": "وزن الواحده 8 جرام",
+        "unitWeight": 63,
+        "unitCalories": 305.55
       },
       {
         "name": "بسكوت شاتو بالشكولاته",
