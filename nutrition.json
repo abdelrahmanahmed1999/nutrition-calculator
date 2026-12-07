@@ -2718,9 +2718,10 @@
       {
         "name": "شوكولاتة Snickers",
         "calories": 482,
-        "protein": null,
+        "protein": 8.5,
         "fat": 22.6,
-        "carbs": null,
+        "carbs": 59,
+        "addedSugar": 51,
         "notes": "",
         "unitWeight": 50,
         "unitCalories": 241
@@ -2770,6 +2771,17 @@
         "unitCalories": 31.98
       },
       {
+        "name": "شكولاته كادبورى دايرى ميلك  بالبندق",
+        "calories": 548,
+        "protein": 9.2,
+        "fat": 33.2,
+        "carbs": 56,
+        "addedSugar": 39.2,
+        "notes": "",
+        "unitWeight": 25,
+        "unitCalories": 137
+      },
+      {
         "name": "شكولاته جالاكسى كرسبى",
         "calories": 531,
         "protein": 6.5,
@@ -2778,6 +2790,28 @@
         "notes": "",
         "unitWeight": 14,
         "unitCalories": 74.34
+      },
+      {
+        "name": "شكولاته مورو",
+        "calories": 455,
+        "protein": 5,
+        "fat": 18.3,
+        "carbs": 68.6,
+        "addedSugar": 51.4,
+        "notes": "",
+        "unitWeight": 35,
+        "unitCalories": 159.25
+      },
+      {
+        "name": "شكولاته مارس",
+        "calories": 445,
+        "protein": 4,
+        "fat": 16,
+        "carbs": 71,
+        "addedSugar": 65,
+        "notes": "",
+        "unitWeight": 40,
+        "unitCalories": 178
       }
     ],
     "كرواسون حادق": [],
