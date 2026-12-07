@@ -1269,6 +1269,39 @@
         "fat": 26,
         "carbs": 0,
         "notes": ""
+      },
+      {
+        "name": "برجر بيف فيت فوود (FIT FOOD Beef Burger)",
+        "calories": 155,
+        "protein": 18,
+        "fat": 7.5,
+        "carbs": 4,
+        "addedSugar": 0,
+        "notes": "نوع البروتين: لحم بقري صافي 100% (بدون أي بروتين صويا نباتي).الإضافات: استبدلوا الصويا بكمية بسيطة جداً من البرغل ودهن بقري لربط القطعة وإعطائها قوام وطعم",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "برجر بيف جامبو اللحيمي (ELLEHEIM Beef Burger Jumbo)",
+        "calories": 195,
+        "protein": 12,
+        "fat": 15,
+        "carbs": 5,
+        "addedSugar": 0,
+        "notes": "نوع البروتين: خليط من اللحم البقري + بروتين الصويا النباتي.الإضافات: يحتوي على نشا بطاطس وبروتين صويا",
+        "unitWeight": 100,
+        "unitCalories": 195
+      },
+      {
+        "name": "برجر بيف حلواني إخوان",
+        "calories": 167,
+        "protein": 13,
+        "fat": 8.5,
+        "carbs": 9.7,
+        "addedSugar": 0,
+        "notes": "نوع البروتين: خليط من اللحم البقري + بروتين الصويا النباتي ومواد لبنية.",
+        "unitWeight": 50,
+        "unitCalories": 83.5
       }
     ],
     "خضار": [
