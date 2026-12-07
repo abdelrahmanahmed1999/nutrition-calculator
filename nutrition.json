@@ -1278,8 +1278,8 @@
         "carbs": 4,
         "addedSugar": 0,
         "notes": "نوع البروتين: لحم بقري صافي 100% (بدون أي بروتين صويا نباتي).الإضافات: استبدلوا الصويا بكمية بسيطة جداً من البرغل ودهن بقري لربط القطعة وإعطائها قوام وطعم",
-        "unitWeight": null,
-        "unitCalories": null
+        "unitWeight": 100,
+        "unitCalories": 155
       },
       {
         "name": "برجر بيف جامبو اللحيمي (ELLEHEIM Beef Burger Jumbo)",
