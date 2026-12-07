@@ -314,6 +314,17 @@
         "notes": "",
         "unitWeight": 35,
         "unitCalories": 98.35
+      },
+      {
+        "name": "جيلي بالفراولة دريم",
+        "calories": 403,
+        "protein": 10.4,
+        "fat": 1.6,
+        "carbs": 86.8,
+        "addedSugar": 85,
+        "notes": "",
+        "unitWeight": 70,
+        "unitCalories": 282.1
       }
     ],
     "بقالة ألبان وجبن": [
@@ -943,6 +954,61 @@
         "carbs": 43.75,
         "addedSugar": 12.5,
         "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "كاكاو خام كورونا",
+        "calories": 303,
+        "protein": 22,
+        "fat": 11,
+        "carbs": 10,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "كاكاو خام دريم",
+        "calories": 387,
+        "protein": 20,
+        "fat": 11,
+        "carbs": 56.3,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "جيلي بوبس بيك شوجر فري",
+        "calories": 313,
+        "protein": 78.3,
+        "fat": 0,
+        "carbs": 0,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 23,
+        "unitCalories": 71.99
+      },
+      {
+        "name": "كيري ديبي (Kiri Dippi - جبن كريمي مع أصابع المقرمشات)",
+        "calories": 287,
+        "protein": 8,
+        "fat": 18,
+        "carbs": 22,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 35,
+        "unitCalories": 100.45
+      },
+      {
+        "name": "م علي سادة حلو الشام",
+        "calories": 478,
+        "protein": 18.2,
+        "fat": 25.2,
+        "carbs": 44.6,
+        "addedSugar": 1,
+        "notes": "هذه الأرقام خاصة بـ 100 جرام من رقائق العجين الجافة فقط قبل إضافة الحليب والسكر والمكسرات/القشطة التي تُضاف عند خبزها",
         "unitWeight": null,
         "unitCalories": null
       }
