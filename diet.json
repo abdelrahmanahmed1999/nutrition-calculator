@@ -1253,16 +1253,6 @@
               "category": "بقوليات",
               "nutritionName": "فاصوليا بيضاء",
               "grams": "50"
-            },
-            {
-              "category": "خضار",
-              "nutritionName": "خيار",
-              "grams": "100"
-            },
-            {
-              "category": "خضار",
-              "nutritionName": "جزر",
-              "grams": "50"
             }
           ]
         },
@@ -1278,6 +1268,16 @@
               "category": "لحوم",
               "nutritionName": "تونه دايت",
               "grams": "60"
+            },
+            {
+              "category": "خضار",
+              "nutritionName": "خيار",
+              "grams": "100"
+            },
+            {
+              "category": "خضار",
+              "nutritionName": "جزر",
+              "grams": "50"
             }
           ]
         }
