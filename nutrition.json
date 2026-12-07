@@ -1159,6 +1159,28 @@
         "notes": "",
         "unitWeight": null,
         "unitCalories": null
+      },
+      {
+        "name": "لسوداني مشكلت بالشكولاته العبد",
+        "calories": 530,
+        "protein": 13.5,
+        "fat": 31.7,
+        "carbs": 47.8,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 50,
+        "unitCalories": 265
+      },
+      {
+        "name": "مكفيتيز نيبيلز بالشوكولاتة الداكنة",
+        "calories": 515,
+        "protein": 6.4,
+        "fat": 28.4,
+        "carbs": 55.6,
+        "addedSugar": 31.3,
+        "notes": "",
+        "unitWeight": 110,
+        "unitCalories": 566.5
       }
     ],
     "لحوم": [
@@ -2914,6 +2936,17 @@
         "notes": "",
         "unitWeight": 60,
         "unitCalories": 76.2
+      },
+      {
+        "name": "دانيت بودينج شوكولاتة بندق",
+        "calories": 107,
+        "protein": null,
+        "fat": null,
+        "carbs": null,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 85,
+        "unitCalories": 90.95
       },
       {
         "name": "بونبونى سكتش منت",
