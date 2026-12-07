@@ -1055,46 +1055,6 @@
         "notes": ""
       },
       {
-        "name": "لوز",
-        "calories": 579,
-        "protein": 21,
-        "fat": 50,
-        "carbs": 21,
-        "notes": ""
-      },
-      {
-        "name": "كاجو",
-        "calories": 553,
-        "protein": 18,
-        "fat": 44,
-        "carbs": 30,
-        "notes": ""
-      },
-      {
-        "name": "فستق",
-        "calories": 560,
-        "protein": 20,
-        "fat": 45,
-        "carbs": 27,
-        "notes": ""
-      },
-      {
-        "name": "بندق",
-        "calories": 628,
-        "protein": 15,
-        "fat": 61,
-        "carbs": 17,
-        "notes": ""
-      },
-      {
-        "name": "جوز",
-        "calories": 654,
-        "protein": 15,
-        "fat": 65,
-        "carbs": 14,
-        "notes": ""
-      },
-      {
         "name": "فول",
         "calories": 110,
         "protein": 8,
@@ -1159,6 +1119,48 @@
         "notes": "",
         "unitWeight": null,
         "unitCalories": null
+      }
+    ],
+    "مكسرات": [
+      {
+        "name": "لوز",
+        "calories": 579,
+        "protein": 21,
+        "fat": 50,
+        "carbs": 21,
+        "notes": ""
+      },
+      {
+        "name": "كاجو",
+        "calories": 553,
+        "protein": 18,
+        "fat": 44,
+        "carbs": 30,
+        "notes": ""
+      },
+      {
+        "name": "فستق",
+        "calories": 560,
+        "protein": 20,
+        "fat": 45,
+        "carbs": 27,
+        "notes": ""
+      },
+      {
+        "name": "بندق",
+        "calories": 628,
+        "protein": 15,
+        "fat": 61,
+        "carbs": 17,
+        "notes": ""
+      },
+      {
+        "name": "جوز",
+        "calories": 654,
+        "protein": 15,
+        "fat": 65,
+        "carbs": 14,
+        "notes": ""
       },
       {
         "name": "لسوداني مشكلت بالشكولاته العبد",
