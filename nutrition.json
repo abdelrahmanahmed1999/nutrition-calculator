@@ -2141,6 +2141,17 @@
         "unitCalories": 477.29
       },
       {
+        "name": "بسكوت بلوكس سادة للشاى",
+        "calories": 433,
+        "protein": 7.8,
+        "fat": 11.3,
+        "carbs": 75,
+        "addedSugar": 19,
+        "notes": "وزن الواحده 4 جرام",
+        "unitWeight": 98,
+        "unitCalories": 424.34
+      },
+      {
         "name": "بسكوت نوفى ساده للشاى",
         "calories": 460,
         "protein": 9,
@@ -2581,6 +2592,17 @@
         "unitCalories": 167.96
       },
       {
+        "name": "ساندويتش تيبو بالشكولاته",
+        "calories": 508,
+        "protein": 6.6,
+        "fat": 26,
+        "carbs": 62,
+        "addedSugar": 27,
+        "notes": "وزن الواحده 18 جرام",
+        "unitWeight": 35,
+        "unitCalories": 177.8
+      },
+      {
         "name": "ساندويتش أونيرو بالشكولاته ",
         "calories": 546,
         "protein": 5,
@@ -2600,6 +2622,17 @@
         "notes": "",
         "unitWeight": 45,
         "unitCalories": 211.5
+      },
+      {
+        "name": "ساندويتش هيرو بالشكولاته",
+        "calories": 538,
+        "protein": 8.4,
+        "fat": 30,
+        "carbs": 59,
+        "addedSugar": 21,
+        "notes": "وزن الواحده 20 جرام",
+        "unitWeight": 40,
+        "unitCalories": 215.2
       }
     ],
     "كيكات": [
@@ -2760,6 +2793,17 @@
         "notes": "وزن الواحده 15 جرام",
         "unitWeight": 30,
         "unitCalories": 124.5
+      },
+      {
+        "name": "كوكيز big cookies",
+        "calories": 365,
+        "protein": 4.75,
+        "fat": 14,
+        "carbs": 57,
+        "addedSugar": 9,
+        "notes": "",
+        "unitWeight": 35,
+        "unitCalories": 127.75
       },
       {
         "name": "كوكيز بالشكولاته بلبن",
