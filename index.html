@@ -448,6 +448,7 @@
                         <thead class="table-light">
                             <tr>
                                 <th>التاريخ</th>
+                                <th>ترتيب النظام الغذائي</th>
                                 <th>الحالة</th>
                                 <th>السعرات الحالية</th>
                                 <th>البروتين الحالي</th>
@@ -1111,7 +1112,13 @@ function loadDailyHistory() {
             throw new Error('Invalid daily history data');
         }
 
-        return history;
+        return history.map(entry => {
+            const { dietPlan, ...record } = entry;
+            const dietPlanOrder = record.dietPlanOrder ?? dietPlan?.order;
+            return dietPlanOrder === undefined
+                ? record
+                : { ...record, dietPlanOrder };
+        });
     } catch (error) {
         console.error('تعذر تحميل سجل إجمالي اليوم', error);
         return [];
@@ -1130,7 +1137,7 @@ function saveDailyHistory(history) {
 }
 
 function getDailyHistoryRecordKey(entry) {
-    return JSON.stringify([entry.date, entry.kind, entry.totals]);
+    return JSON.stringify([entry.date, entry.kind, entry.totals, entry.dietPlanOrder ?? entry.dietPlan?.order ?? null]);
 }
 
 function loadDailyHistoryJson() {
@@ -2012,12 +2019,13 @@ function renderDailyHistory() {
     dailyHistoryRows.innerHTML = history.length ? history.map(entry => `
         <tr>
             <td>${escapeHtml(entry.date)}</td>
+            <td>${escapeHtml(entry.dietPlanOrder ?? entry.dietPlan?.order ?? '-')}</td>
             <td>${entry.kind === 'baseline' ? 'قبل الإضافات' : 'بعد الإضافات'}</td>
             ${nutrients.map(key => `<td>${formatNumber(entry.totals?.[key])}</td>`).join('')}
             ${nutrients.map(key => `<td>${formatNeed(entry.targets, key)}</td>`).join('')}
             ${nutrients.map(key => `<td>${entry.differences ? formatChange(entry.differences[key]) : '-'}</td>`).join('')}
         </tr>
-    `).join('') : '<tr><td colspan="14" class="text-center text-muted">لا توجد سجلات لهذا اليوم</td></tr>';
+    `).join('') : '<tr><td colspan="15" class="text-center text-muted">لا توجد سجلات لهذا اليوم</td></tr>';
 }
 
 function calculateDailyNeedDifferences(totals, targets) {
@@ -2092,13 +2100,14 @@ function downloadDailyHistoryJson() {
     setTimeout(() => URL.revokeObjectURL(link.href), 1000);
 }
 
-function saveDailyHistoryBaseline(totals) {
+function saveDailyHistoryBaseline(totals, dietPlanOrder) {
     const date = getTodayDate();
     const targets = getDailyNeedTargets();
     const history = loadDailyHistory();
     history.push({
         date,
         kind: 'baseline',
+        dietPlanOrder,
         totals,
         targets,
         differences: calculateDailyNeedDifferences(totals, targets)
@@ -2117,6 +2126,7 @@ function importLastDietToDailyRows() {
 
     saveActiveDietPlan();
     const lastPlan = dietPlans[dietPlans.length - 1];
+    const dietPlanOrder = dietPlans.length;
     const foods = (Array.isArray(lastPlan.meals) ? lastPlan.meals : [])
         .flatMap(meal => Array.isArray(meal.foods) ? meal.foods : [])
         .filter(food => food && (food.category || food.nutritionName));
@@ -2153,7 +2163,7 @@ function importLastDietToDailyRows() {
 
     const baselineTotals = updateDailyRows();
     saveDailyRows();
-    saveDailyHistoryBaseline(baselineTotals);
+    saveDailyHistoryBaseline(baselineTotals, dietPlanOrder);
 }
 
 function recordDailyStats() {
@@ -2176,6 +2186,7 @@ function recordDailyStats() {
     const entry = {
         date,
         kind: 'snapshot',
+        dietPlanOrder: baseline.dietPlanOrder ?? baseline.dietPlan?.order,
         totals,
         targets,
         differences: calculateDailyNeedDifferences(totals, targets)
