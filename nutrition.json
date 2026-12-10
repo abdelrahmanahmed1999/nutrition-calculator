@@ -604,11 +604,14 @@
       },
       {
         "name": "لبن خالي الدسم - كوب",
-        "calories": 70,
-        "protein": 6,
-        "fat": 1,
-        "carbs": 9,
-        "notes": "القيمة ل200 مل وليس لكل 100 جرام"
+        "quantityUnit": "ml",
+        "calories": 35,
+        "protein": 3,
+        "fat": 0.5,
+        "carbs": 4.5,
+        "notes": "القيم لكل 100 مل؛ الكوب 200 مل = 70 سعرة",
+        "unitWeight": 200,
+        "unitCalories": 70
       },
       {
         "name": "للبن نيدو المجفف",
