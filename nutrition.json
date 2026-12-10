@@ -603,7 +603,7 @@
         "notes": ""
       },
       {
-        "name": "لبن خالي الدسم - كوب",
+        "name": "لبن جهينه خالي الدسم - كوب",
         "quantityUnit": "ml",
         "calories": 34.5,
         "protein": 3,
@@ -613,6 +613,18 @@
         "notes": "القيم لكل 100 مل؛ الكوب 200 مل = 70 سعرة",
         "unitWeight": 200,
         "unitCalories": 69
+      },
+      {
+        "name": "لبن  جهينه كامل الدسم - كوب",
+        "quantityUnit": "ml",
+        "calories": 57,
+        "protein": 3,
+        "fat": 3,
+        "carbs": 4.5,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 200,
+        "unitCalories": 114
       },
       {
         "name": "للبن نيدو المجفف",
@@ -960,18 +972,6 @@
         "notes": "هذه الأرقام خاصة بـ 100 جرام من رقائق العجين الجافة فقط قبل إضافة الحليب والسكر والمكسرات/القشطة التي تُضاف عند خبزها",
         "unitWeight": null,
         "unitCalories": null
-      },
-      {
-        "name": "لبن  جهينه كامل الدسم - كوب",
-        "quantityUnit": "ml",
-        "calories": 57,
-        "protein": 3,
-        "fat": 3,
-        "carbs": 4.5,
-        "addedSugar": 0,
-        "notes": "",
-        "unitWeight": 200,
-        "unitCalories": 114
       }
     ],
     "صوصات": [
