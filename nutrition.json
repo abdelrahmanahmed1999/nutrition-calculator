@@ -849,61 +849,6 @@
         "unitCalories": null
       },
       {
-        "name": "صوص كاتشب هاينز",
-        "calories": 97,
-        "protein": 1.1,
-        "fat": 0.1,
-        "carbs": 23,
-        "addedSugar": 18,
-        "notes": "",
-        "unitWeight": null,
-        "unitCalories": null
-      },
-      {
-        "name": "صوص مايونيز لايت هاينز",
-        "calories": 213,
-        "protein": 0.2,
-        "fat": 20,
-        "carbs": 8,
-        "addedSugar": 4,
-        "notes": "",
-        "unitWeight": null,
-        "unitCalories": null
-      },
-      {
-        "name": "صوص مايونيز هاينز",
-        "calories": 353,
-        "protein": 0.3,
-        "fat": 36,
-        "carbs": 7,
-        "addedSugar": 4.3,
-        "notes": "",
-        "unitWeight": null,
-        "unitCalories": null
-      },
-      {
-        "name": "صوص الرانش أدد مى",
-        "calories": 433,
-        "protein": 0,
-        "fat": 46.7,
-        "carbs": 3.3,
-        "addedSugar": 3.3,
-        "notes": "",
-        "unitWeight": null,
-        "unitCalories": null
-      },
-      {
-        "name": "صوص المستاردا أدد مى",
-        "calories": 20,
-        "protein": 0,
-        "fat": 0,
-        "carbs": 0,
-        "addedSugar": 0,
-        "notes": "",
-        "unitWeight": null,
-        "unitCalories": null
-      },
-      {
         "name": "نوتيلا",
         "calories": 539,
         "protein": 6.3,
@@ -1011,6 +956,173 @@
         "notes": "هذه الأرقام خاصة بـ 100 جرام من رقائق العجين الجافة فقط قبل إضافة الحليب والسكر والمكسرات/القشطة التي تُضاف عند خبزها",
         "unitWeight": null,
         "unitCalories": null
+      }
+    ],
+    "صوصات": [
+      {
+        "name": "صوص كاتشب هيلثى & تيستى",
+        "calories": 36,
+        "protein": 1.25,
+        "fat": 0.13,
+        "carbs": 7.4,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص بيج تيستي هيلثى & تيستى",
+        "calories": 162,
+        "protein": 0.83,
+        "fat": 16.3,
+        "carbs": 2.9,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص سيرشا هيلثى & تيستى",
+        "calories": 65,
+        "protein": 4,
+        "fat": 0,
+        "carbs": 12.2,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص قيصر هيلثى & تيستى",
+        "calories": 195,
+        "protein": 0.5,
+        "fat": 20,
+        "carbs": 3.3,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص رانش هيلثى & تيستى",
+        "calories": 666,
+        "protein": 1,
+        "fat": 71.5,
+        "carbs": 4.8,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص مايونيز هيلثى & تيستى",
+        "calories": 226,
+        "protein": 0.4,
+        "fat": 23.6,
+        "carbs": 3.8,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص بافلو هيلثى & تيستى",
+        "calories": 133,
+        "protein": 0.06,
+        "fat": 10.5,
+        "carbs": 9.6,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص باربيكيو هيلثى & تيستى",
+        "calories": 16,
+        "protein": 0,
+        "fat": 0,
+        "carbs": 4,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص ثاوزند آيلاند هيلثى & تيستى",
+        "calories": 648,
+        "protein": 13.9,
+        "fat": 36.7,
+        "carbs": 65.9,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص مستردة هيلثى & تيستى",
+        "calories": 36,
+        "protein": 1.2,
+        "fat": 0,
+        "carbs": 7.6,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص سويت شيلي هيلثى & تيستى",
+        "calories": 14,
+        "protein": 0.4,
+        "fat": 0,
+        "carbs": 2.8,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص سبايسي مايونيز هيلثى & تيستى",
+        "calories": 226,
+        "protein": 0.4,
+        "fat": 23.6,
+        "carbs": 3.8,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص كاتشب هاينز",
+        "calories": 97,
+        "protein": 1.1,
+        "fat": 0.1,
+        "carbs": 23,
+        "addedSugar": 18,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص مايونيز لايت هاينز",
+        "calories": 213,
+        "protein": 0.2,
+        "fat": 20,
+        "carbs": 8,
+        "addedSugar": 4,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص مايونيز هاينز",
+        "calories": 353,
+        "protein": 0.3,
+        "fat": 36,
+        "carbs": 7,
+        "addedSugar": 4.3,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "صوص لباربكيو هاينز",
@@ -1019,6 +1131,28 @@
         "fat": 0.4,
         "carbs": 20,
         "addedSugar": 14,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص الرانش أدد مى",
+        "calories": 433,
+        "protein": 0,
+        "fat": 46.7,
+        "carbs": 3.3,
+        "addedSugar": 3.3,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص المستاردا أدد مى",
+        "calories": 20,
+        "protein": 0,
+        "fat": 0,
+        "carbs": 0,
+        "addedSugar": 0,
         "notes": "",
         "unitWeight": null,
         "unitCalories": null
