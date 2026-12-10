@@ -16,22 +16,22 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش شامي",
-              "grams": "40"
+              "quantity": "40"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "بيض",
-              "grams": "99.9"
+              "quantity": "99.9"
             },
             {
               "category": "بقوليات",
               "nutritionName": "شوفان",
-              "grams": "25"
+              "quantity": "25"
             },
             {
               "category": "فواكه",
               "nutritionName": "موز",
-              "grams": "100"
+              "quantity": "100"
             }
           ]
         },
@@ -41,7 +41,7 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش فينو سن",
-              "grams": "25"
+              "quantity": "25"
             }
           ]
         },
@@ -51,7 +51,7 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش فينو سن",
-              "grams": "25"
+              "quantity": "25"
             }
           ]
         },
@@ -61,12 +61,12 @@
             {
               "category": "بقوليات",
               "nutritionName": "رز",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "لحوم",
               "nutritionName": "ورك",
-              "grams": "140"
+              "quantity": "140"
             }
           ]
         },
@@ -76,17 +76,17 @@
             {
               "category": "لحوم",
               "nutritionName": "تونه دايت",
-              "grams": "42.5"
+              "quantity": "42.5"
             },
             {
               "category": "بقوليات",
               "nutritionName": "شوفان",
-              "grams": "25"
+              "quantity": "25"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "لبن خالي الدسم - كوب",
-              "grams": "100"
+              "quantity": "200"
             }
           ]
         }
@@ -130,22 +130,22 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش شامي",
-              "grams": "40"
+              "quantity": "40"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "بيض",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "بقوليات",
               "nutritionName": "شوفان",
-              "grams": "25"
+              "quantity": "25"
             },
             {
               "category": "فواكه",
               "nutritionName": "موز",
-              "grams": "100"
+              "quantity": "100"
             }
           ]
         },
@@ -155,7 +155,7 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش فينو سن",
-              "grams": "50"
+              "quantity": "50"
             }
           ]
         },
@@ -165,7 +165,7 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش فينو سن",
-              "grams": "50"
+              "quantity": "50"
             }
           ]
         },
@@ -175,12 +175,12 @@
             {
               "category": "بقوليات",
               "nutritionName": "رز",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "لحوم",
               "nutritionName": "ورك",
-              "grams": "140"
+              "quantity": "140"
             }
           ]
         },
@@ -190,17 +190,17 @@
             {
               "category": "لحوم",
               "nutritionName": "تونه دايت",
-              "grams": "42.5"
+              "quantity": "42.5"
             },
             {
               "category": "بقوليات",
               "nutritionName": "شوفان",
-              "grams": "25"
+              "quantity": "25"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "لبن خالي الدسم - كوب",
-              "grams": "100"
+              "quantity": "200"
             }
           ]
         }
@@ -244,27 +244,27 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش بلدي",
-              "grams": "35"
+              "quantity": "35"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "بيض",
-              "grams": "150"
+              "quantity": "150"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "جبنة قريش",
-              "grams": "75"
+              "quantity": "75"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "لبن خالي الدسم - كوب",
-              "grams": "100"
+              "quantity": "200"
             },
             {
               "category": "فواكه",
               "nutritionName": "موز",
-              "grams": "100"
+              "quantity": "100"
             }
           ]
         },
@@ -274,12 +274,12 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش فينو سن",
-              "grams": "50"
+              "quantity": "50"
             },
             {
               "category": "لحوم",
               "nutritionName": "تونه دايت",
-              "grams": "85"
+              "quantity": "85"
             }
           ]
         },
@@ -289,12 +289,12 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش بلدي",
-              "grams": "17"
+              "quantity": "17"
             },
             {
               "category": "لحوم",
               "nutritionName": "صدور",
-              "grams": "50"
+              "quantity": "50"
             }
           ]
         },
@@ -304,12 +304,12 @@
             {
               "category": "بقوليات",
               "nutritionName": "رز",
-              "grams": "200"
+              "quantity": "200"
             },
             {
               "category": "لحوم",
               "nutritionName": "ورك",
-              "grams": "140"
+              "quantity": "140"
             }
           ]
         },
@@ -319,7 +319,7 @@
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "زبادى ساده يونانى دانون hipro",
-              "grams": "100"
+              "quantity": "100"
             }
           ]
         }
@@ -363,27 +363,27 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش بلدي",
-              "grams": "30"
+              "quantity": "30"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "بيض",
-              "grams": "150"
+              "quantity": "150"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "جبنة قريش",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "لبن خالي الدسم - كوب",
-              "grams": "100"
+              "quantity": "200"
             },
             {
               "category": "فواكه",
               "nutritionName": "موز",
-              "grams": "100"
+              "quantity": "100"
             }
           ]
         },
@@ -393,12 +393,12 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش فينو سن",
-              "grams": "50"
+              "quantity": "50"
             },
             {
               "category": "لحوم",
               "nutritionName": "تونه دايت",
-              "grams": "84.6"
+              "quantity": "84.6"
             }
           ]
         },
@@ -408,12 +408,12 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش بلدي",
-              "grams": "15"
+              "quantity": "15"
             },
             {
               "category": "لحوم",
               "nutritionName": "صدور",
-              "grams": "50"
+              "quantity": "50"
             }
           ]
         },
@@ -423,17 +423,17 @@
             {
               "category": "بقوليات",
               "nutritionName": "رز",
-              "grams": "200"
+              "quantity": "200"
             },
             {
               "category": "لحوم",
               "nutritionName": "ورك",
-              "grams": "140"
+              "quantity": "140"
             },
             {
               "category": "فواكه",
               "nutritionName": "تمر",
-              "grams": "33"
+              "quantity": "33"
             }
           ]
         },
@@ -443,7 +443,7 @@
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "زبادى ساده يونانى دانون hipro",
-              "grams": "100"
+              "quantity": "100"
             }
           ]
         }
@@ -487,32 +487,32 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش بلدي",
-              "grams": "40"
+              "quantity": "40"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "بيض",
-              "grams": "150"
+              "quantity": "150"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "جبنة قريش",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "لبن خالي الدسم - كوب",
-              "grams": "100"
+              "quantity": "200"
             },
             {
               "category": "فواكه",
               "nutritionName": "تفاح",
-              "grams": "150"
+              "quantity": "150"
             },
             {
               "category": "خضار",
               "nutritionName": "طماطم",
-              "grams": "80"
+              "quantity": "80"
             }
           ]
         },
@@ -522,12 +522,12 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش فينو سن",
-              "grams": "50"
+              "quantity": "50"
             },
             {
               "category": "لحوم",
               "nutritionName": "تونه دايت",
-              "grams": "85"
+              "quantity": "85"
             }
           ]
         },
@@ -537,17 +537,17 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش بلدي",
-              "grams": "20"
+              "quantity": "20"
             },
             {
               "category": "لحوم",
               "nutritionName": "صدور",
-              "grams": "80"
+              "quantity": "80"
             },
             {
               "category": "فواكه",
               "nutritionName": "تمر",
-              "grams": "15"
+              "quantity": "15"
             }
           ]
         },
@@ -557,12 +557,12 @@
             {
               "category": "بقوليات",
               "nutritionName": "رز",
-              "grams": "200"
+              "quantity": "200"
             },
             {
               "category": "لحوم",
               "nutritionName": "ورك",
-              "grams": "145"
+              "quantity": "145"
             }
           ]
         },
@@ -572,12 +572,12 @@
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "زبادى ساده يونانى دانون hipro",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "فواكه",
               "nutritionName": "تفاح",
-              "grams": "150"
+              "quantity": "150"
             }
           ]
         }
@@ -621,32 +621,32 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش بلدي",
-              "grams": "60"
+              "quantity": "60"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "بيض",
-              "grams": "150"
+              "quantity": "150"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "جبنة قريش",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "لبن خالي الدسم - كوب",
-              "grams": "100"
+              "quantity": "200"
             },
             {
               "category": "فواكه",
               "nutritionName": "تفاح",
-              "grams": "150"
+              "quantity": "150"
             },
             {
               "category": "خضار",
               "nutritionName": "طماطم",
-              "grams": "80"
+              "quantity": "80"
             }
           ]
         },
@@ -656,12 +656,12 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش فينو سن",
-              "grams": "50"
+              "quantity": "50"
             },
             {
               "category": "لحوم",
               "nutritionName": "تونه دايت",
-              "grams": "85"
+              "quantity": "85"
             }
           ]
         },
@@ -671,17 +671,17 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش بلدي",
-              "grams": "30"
+              "quantity": "30"
             },
             {
               "category": "لحوم",
               "nutritionName": "صدور",
-              "grams": "80"
+              "quantity": "80"
             },
             {
               "category": "فواكه",
               "nutritionName": "تمر",
-              "grams": "35"
+              "quantity": "35"
             }
           ]
         },
@@ -691,12 +691,12 @@
             {
               "category": "بقوليات",
               "nutritionName": "رز",
-              "grams": "200"
+              "quantity": "200"
             },
             {
               "category": "لحوم",
               "nutritionName": "ورك",
-              "grams": "145"
+              "quantity": "145"
             }
           ]
         },
@@ -706,12 +706,12 @@
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "زبادى ساده يونانى دانون hipro",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "فواكه",
               "nutritionName": "تفاح",
-              "grams": "150"
+              "quantity": "150"
             }
           ]
         }
@@ -755,32 +755,32 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش بلدي",
-              "grams": "60"
+              "quantity": "60"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "بيض",
-              "grams": "150"
+              "quantity": "150"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "جبنة قريش",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "لبن خالي الدسم - كوب",
-              "grams": "100"
+              "quantity": "200"
             },
             {
               "category": "فواكه",
               "nutritionName": "تفاح",
-              "grams": "150"
+              "quantity": "150"
             },
             {
               "category": "خضار",
               "nutritionName": "طماطم",
-              "grams": "80"
+              "quantity": "80"
             }
           ]
         },
@@ -790,12 +790,12 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش فينو سن",
-              "grams": "50"
+              "quantity": "50"
             },
             {
               "category": "لحوم",
               "nutritionName": "تونه دايت",
-              "grams": "85"
+              "quantity": "85"
             }
           ]
         },
@@ -805,17 +805,17 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش بلدي",
-              "grams": "30"
+              "quantity": "30"
             },
             {
               "category": "لحوم",
               "nutritionName": "صدور",
-              "grams": "80"
+              "quantity": "80"
             },
             {
               "category": "فواكه",
               "nutritionName": "تمر",
-              "grams": "35"
+              "quantity": "35"
             }
           ]
         },
@@ -825,12 +825,12 @@
             {
               "category": "بقوليات",
               "nutritionName": "رز",
-              "grams": "200"
+              "quantity": "200"
             },
             {
               "category": "لحوم",
               "nutritionName": "ورك",
-              "grams": "145"
+              "quantity": "145"
             }
           ]
         },
@@ -840,12 +840,12 @@
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "زبادى ساده يونانى دانون hipro",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "فواكه",
               "nutritionName": "تفاح",
-              "grams": "150"
+              "quantity": "150"
             }
           ]
         }
@@ -889,32 +889,32 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش الرييف",
-              "grams": "40"
+              "quantity": "40"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "بيض",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "رومى تركى مدخن اللحيمى",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "لبن خالي الدسم - كوب",
-              "grams": "100"
+              "quantity": "200"
             },
             {
               "category": "فواكه",
               "nutritionName": "تفاح",
-              "grams": "150"
+              "quantity": "150"
             },
             {
               "category": "خضار",
               "nutritionName": "طماطم",
-              "grams": "80"
+              "quantity": "80"
             }
           ]
         },
@@ -924,12 +924,12 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش الرييف",
-              "grams": "20"
+              "quantity": "20"
             },
             {
               "category": "لحوم",
               "nutritionName": "تونه دايت",
-              "grams": "85"
+              "quantity": "85"
             }
           ]
         },
@@ -939,17 +939,17 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش الرييف",
-              "grams": "20"
+              "quantity": "20"
             },
             {
               "category": "لحوم",
               "nutritionName": "صدور",
-              "grams": "80"
+              "quantity": "80"
             },
             {
               "category": "فواكه",
               "nutritionName": "تمر",
-              "grams": "25"
+              "quantity": "25"
             }
           ]
         },
@@ -959,12 +959,12 @@
             {
               "category": "بقوليات",
               "nutritionName": "رز",
-              "grams": "200"
+              "quantity": "200"
             },
             {
               "category": "لحوم",
               "nutritionName": "ورك",
-              "grams": "145"
+              "quantity": "145"
             }
           ]
         },
@@ -974,12 +974,12 @@
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "زبادى ساده يونانى دانون hipro",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "فواكه",
               "nutritionName": "تفاح",
-              "grams": "150"
+              "quantity": "150"
             }
           ]
         }
@@ -1023,32 +1023,32 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش الرييف",
-              "grams": "40"
+              "quantity": "40"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "بيض",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "لبن خالي الدسم - كوب",
-              "grams": "50"
+              "quantity": "100"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "رومى تركى مدخن اللحيمى",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "فواكه",
               "nutritionName": "تفاح",
-              "grams": "150"
+              "quantity": "150"
             },
             {
               "category": "خضار",
               "nutritionName": "طماطم",
-              "grams": "80"
+              "quantity": "80"
             }
           ]
         },
@@ -1058,12 +1058,12 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش الرييف",
-              "grams": "20"
+              "quantity": "20"
             },
             {
               "category": "لحوم",
               "nutritionName": "تونه دايت",
-              "grams": "60"
+              "quantity": "60"
             }
           ]
         },
@@ -1073,17 +1073,17 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش الرييف",
-              "grams": "20"
+              "quantity": "20"
             },
             {
               "category": "لحوم",
               "nutritionName": "صدور",
-              "grams": "80"
+              "quantity": "80"
             },
             {
               "category": "فواكه",
               "nutritionName": "تمر",
-              "grams": "25"
+              "quantity": "25"
             }
           ]
         },
@@ -1093,12 +1093,12 @@
             {
               "category": "بقوليات",
               "nutritionName": "رز",
-              "grams": "200"
+              "quantity": "200"
             },
             {
               "category": "لحوم",
               "nutritionName": "ورك",
-              "grams": "145"
+              "quantity": "145"
             }
           ]
         },
@@ -1108,17 +1108,17 @@
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "زبادى ساده يونانى دانون hipro",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "فواكه",
               "nutritionName": "بلح احمر",
-              "grams": "80"
+              "quantity": "80"
             },
             {
               "category": "فواكه",
               "nutritionName": "بلح اصفر",
-              "grams": "30"
+              "quantity": "30"
             }
           ]
         }
@@ -1162,32 +1162,32 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش الرييف",
-              "grams": "40"
+              "quantity": "40"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "بيض",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "لبن خالي الدسم - كوب",
-              "grams": "50"
+              "quantity": "100"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "جبنة قريش أفانتي",
-              "grams": "50"
+              "quantity": "50"
             },
             {
               "category": "خضار",
               "nutritionName": "طماطم",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "فواكه",
               "nutritionName": "تفاح",
-              "grams": "150"
+              "quantity": "150"
             }
           ]
         },
@@ -1197,32 +1197,32 @@
             {
               "category": "نشويات",
               "nutritionName": "عيش الرييف",
-              "grams": "40"
+              "quantity": "40"
             },
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "جبنة قريش أفانتي",
-              "grams": "50"
+              "quantity": "50"
             },
             {
               "category": "لحوم",
               "nutritionName": "صدور",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "خضار",
               "nutritionName": "فلفل أخضر رومى",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "فواكه",
               "nutritionName": "بلح احمر",
-              "grams": "80"
+              "quantity": "80"
             },
             {
               "category": "فواكه",
               "nutritionName": "بلح اصفر",
-              "grams": "30"
+              "quantity": "30"
             }
           ]
         },
@@ -1232,7 +1232,7 @@
             {
               "category": "فواكه",
               "nutritionName": "تمر",
-              "grams": "25"
+              "quantity": "25"
             }
           ]
         },
@@ -1242,17 +1242,17 @@
             {
               "category": "بقوليات",
               "nutritionName": "رز",
-              "grams": "200"
+              "quantity": "200"
             },
             {
               "category": "لحوم",
               "nutritionName": "ورك",
-              "grams": "145"
+              "quantity": "145"
             },
             {
               "category": "بقوليات",
               "nutritionName": "فاصوليا بيضاء",
-              "grams": "50"
+              "quantity": "50"
             }
           ]
         },
@@ -1262,22 +1262,22 @@
             {
               "category": "بقالة ألبان وجبن",
               "nutritionName": "زبادى يونانى بالفانيليا دانون hipro",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "لحوم",
               "nutritionName": "تونه دايت",
-              "grams": "60"
+              "quantity": "60"
             },
             {
               "category": "خضار",
               "nutritionName": "خيار",
-              "grams": "100"
+              "quantity": "100"
             },
             {
               "category": "خضار",
               "nutritionName": "جزر",
-              "grams": "50"
+              "quantity": "50"
             }
           ]
         }
