@@ -1011,6 +1011,17 @@
         "notes": "هذه الأرقام خاصة بـ 100 جرام من رقائق العجين الجافة فقط قبل إضافة الحليب والسكر والمكسرات/القشطة التي تُضاف عند خبزها",
         "unitWeight": null,
         "unitCalories": null
+      },
+      {
+        "name": "صوص لباربكيو هاينز",
+        "calories": 87,
+        "protein": 0.9,
+        "fat": 0.4,
+        "carbs": 20,
+        "addedSugar": 14,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       }
     ],
     "بقوليات": [
@@ -1302,6 +1313,39 @@
         "notes": "نوع البروتين: خليط من اللحم البقري + بروتين الصويا النباتي ومواد لبنية.",
         "unitWeight": 50,
         "unitCalories": 83.5
+      },
+      {
+        "name": "برجر بييف أطياب",
+        "calories": 168,
+        "protein": 14,
+        "fat": 8,
+        "carbs": 10,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 50,
+        "unitCalories": 84
+      },
+      {
+        "name": "برجر بيف كوكي",
+        "calories": 280,
+        "protein": 15,
+        "fat": 20,
+        "carbs": 10,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 50,
+        "unitCalories": 140
+      },
+      {
+        "name": "برجر بيف فريش فارم",
+        "calories": 266,
+        "protein": 17,
+        "fat": 18,
+        "carbs": 9,
+        "addedSugar": 0.5,
+        "notes": "",
+        "unitWeight": 50,
+        "unitCalories": 133
       }
     ],
     "خضار": [
