@@ -605,13 +605,14 @@
       {
         "name": "لبن خالي الدسم - كوب",
         "quantityUnit": "ml",
-        "calories": 35,
+        "calories": 57,
         "protein": 3,
-        "fat": 0.5,
+        "fat": 3,
         "carbs": 4.5,
+        "addedSugar": 0,
         "notes": "القيم لكل 100 مل؛ الكوب 200 مل = 70 سعرة",
         "unitWeight": 200,
-        "unitCalories": 70
+        "unitCalories": 114
       },
       {
         "name": "للبن نيدو المجفف",
@@ -1867,37 +1868,40 @@
     ],
     "icecreams": [
       {
-        "name": "wonderfit icecream",
-        "calories": 80,
-        "protein": 6,
-        "fat": 2.4,
-        "carbs": 8.24,
+        "name": "wonderfit vanilla icecream",
+        "quantityUnit": "ml",
+        "calories": 44.4,
+        "protein": 3.33,
+        "fat": 1.34,
+        "carbs": 4.58,
         "addedSugar": 0,
-        "notes": "القيم ل 180 مل العبوة",
-        "unitWeight": null,
-        "unitCalories": null
+        "notes": "",
+        "unitWeight": 180,
+        "unitCalories": 79.92
       },
       {
         "name": "kimo cono icecream",
-        "calories": 187,
-        "protein": 2.4,
-        "fat": 8.5,
-        "carbs": 25.2,
-        "addedSugar": 13.65,
-        "notes": "القيم ل 105 مل العبوة",
-        "unitWeight": null,
-        "unitCalories": null
+        "quantityUnit": "ml",
+        "calories": 178,
+        "protein": 2.9,
+        "fat": 8.1,
+        "carbs": 24,
+        "addedSugar": 13,
+        "notes": "",
+        "unitWeight": 105,
+        "unitCalories": 186.9
       },
       {
         "name": "icecream mega",
+        "quantityUnit": "ml",
         "calories": 244,
         "protein": 2.3,
         "fat": 15.8,
         "carbs": 23.2,
-        "addedSugar": null,
-        "notes": "القيم ل 95 مل العبوة",
-        "unitWeight": null,
-        "unitCalories": null
+        "addedSugar": 16.8,
+        "notes": "",
+        "unitWeight": 95,
+        "unitCalories": 231.8
       }
     ],
     "شباسى": [
