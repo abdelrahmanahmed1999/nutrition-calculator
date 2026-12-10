@@ -971,6 +971,28 @@
         "unitCalories": null
       },
       {
+        "name": "صوص مايونيز هيلثى & تيستى",
+        "calories": 226,
+        "protein": 0.4,
+        "fat": 23.6,
+        "carbs": 3.8,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص باربيكيو هيلثى & تيستى",
+        "calories": 16,
+        "protein": 0,
+        "fat": 0,
+        "carbs": 4,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
         "name": "صوص بيج تيستي هيلثى & تيستى",
         "calories": 162,
         "protein": 0.83,
@@ -1015,33 +1037,11 @@
         "unitCalories": null
       },
       {
-        "name": "صوص مايونيز هيلثى & تيستى",
-        "calories": 226,
-        "protein": 0.4,
-        "fat": 23.6,
-        "carbs": 3.8,
-        "addedSugar": 0,
-        "notes": "",
-        "unitWeight": null,
-        "unitCalories": null
-      },
-      {
         "name": "صوص بافلو هيلثى & تيستى",
         "calories": 133,
         "protein": 0.06,
         "fat": 10.5,
         "carbs": 9.6,
-        "addedSugar": 0,
-        "notes": "",
-        "unitWeight": null,
-        "unitCalories": null
-      },
-      {
-        "name": "صوص باربيكيو هيلثى & تيستى",
-        "calories": 16,
-        "protein": 0,
-        "fat": 0,
-        "carbs": 4,
         "addedSugar": 0,
         "notes": "",
         "unitWeight": null,
