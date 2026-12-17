@@ -1344,6 +1344,18 @@
         "notes": "",
         "unitWeight": 110,
         "unitCalories": 566.5
+      },
+      {
+        "name": "سودانى بالشكولاته بلبن",
+        "quantityUnit": "g",
+        "calories": 520,
+        "protein": 7.6,
+        "fat": 29.5,
+        "carbs": 59,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 20,
+        "unitCalories": 104
       }
     ],
     "لحوم": [
@@ -2381,6 +2393,30 @@
         "unitCalories": 160.64
       },
       {
+        "name": "بسكوت AbuAuf بالعجوة",
+        "quantityUnit": "g",
+        "calories": 398,
+        "protein": 4.1,
+        "fat": 11.6,
+        "carbs": 69,
+        "addedSugar": null,
+        "notes": "وزن الواحده 9 جرام",
+        "unitWeight": 36,
+        "unitCalories": 143.28
+      },
+      {
+        "name": "بسكوت byluck بالعجوة",
+        "quantityUnit": "g",
+        "calories": 414,
+        "protein": 3.65,
+        "fat": 10.3,
+        "carbs": 76.7,
+        "addedSugar": null,
+        "notes": "وزن الواحده 9 جرام",
+        "unitWeight": 36,
+        "unitCalories": 149.04
+      },
+      {
         "name": "بسكوت بادتو بالتمر",
         "calories": 406,
         "protein": 3.8,
@@ -3022,6 +3058,18 @@
         "notes": "وزن الواحده ٢٠ جرام",
         "unitWeight": 40,
         "unitCalories": 190.8
+      },
+      {
+        "name": "كوكيز شانكس (Tiffany)",
+        "quantityUnit": "g",
+        "calories": 482.5,
+        "protein": 5.75,
+        "fat": 19.75,
+        "carbs": 70.5,
+        "addedSugar": 20.25,
+        "notes": "وزن الواحده 4 جرام",
+        "unitWeight": 40,
+        "unitCalories": 193
       }
     ],
     "شكولاتات": [
@@ -3176,6 +3224,18 @@
         "notes": "",
         "unitWeight": 40,
         "unitCalories": 178
+      },
+      {
+        "name": "شكولاته Cadbury Choco Rolls",
+        "quantityUnit": "g",
+        "calories": 514,
+        "protein": 4.5,
+        "fat": 25.5,
+        "carbs": 68.2,
+        "addedSugar": 40,
+        "notes": "وزن الواحده 11 جرام",
+        "unitWeight": 22,
+        "unitCalories": 113.08
       }
     ],
     "كرواسون حادق": [],
