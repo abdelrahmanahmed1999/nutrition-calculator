@@ -2866,6 +2866,18 @@
         "notes": "وزن الواحده 20 جرام",
         "unitWeight": 40,
         "unitCalories": 215.2
+      },
+      {
+        "name": "ساندويتش جولد دوبلين بالشكولاته",
+        "quantityUnit": "g",
+        "calories": 460,
+        "protein": 6.4,
+        "fat": null,
+        "carbs": 56,
+        "addedSugar": null,
+        "notes": "مش دقيق",
+        "unitWeight": 32,
+        "unitCalories": 147.2
       }
     ],
     "كيكات": [
