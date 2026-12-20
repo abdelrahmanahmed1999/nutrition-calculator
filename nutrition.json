@@ -325,6 +325,54 @@
         "notes": "",
         "unitWeight": 70,
         "unitCalories": 282.1
+      },
+      {
+        "name": "عيش فينو بريدواى",
+        "quantityUnit": "g",
+        "calories": 300,
+        "protein": 10,
+        "fat": 3.75,
+        "carbs": 55,
+        "addedSugar": 10,
+        "notes": "",
+        "unitWeight": 40,
+        "unitCalories": 120
+      },
+      {
+        "name": "خبز التنور بالردة (أسمر) - دومتي",
+        "quantityUnit": "g",
+        "calories": 264,
+        "protein": 9.4,
+        "fat": 3.4,
+        "carbs": 48.6,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 35,
+        "unitCalories": 92.4
+      },
+      {
+        "name": "خبز التنور بالشيا - دومتي",
+        "quantityUnit": "g",
+        "calories": 311,
+        "protein": 10.7,
+        "fat": 4.3,
+        "carbs": 57,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 35,
+        "unitCalories": 108.85
+      },
+      {
+        "name": "رايس كيك ريتش باك",
+        "quantityUnit": "g",
+        "calories": 384,
+        "protein": 7.7,
+        "fat": 0,
+        "carbs": 83,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 7,
+        "unitCalories": 26.88
       }
     ],
     "بقالة ألبان وجبن": [
@@ -972,6 +1020,42 @@
         "notes": "هذه الأرقام خاصة بـ 100 جرام من رقائق العجين الجافة فقط قبل إضافة الحليب والسكر والمكسرات/القشطة التي تُضاف عند خبزها",
         "unitWeight": null,
         "unitCalories": null
+      },
+      {
+        "name": "جبنه مش طبيعى قتيلو",
+        "quantityUnit": "g",
+        "calories": 176,
+        "protein": 10,
+        "fat": 12,
+        "carbs": 7,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "لبنة كريمى كامل الدسم المراعي",
+        "quantityUnit": "g",
+        "calories": 198,
+        "protein": 6.2,
+        "fat": 18.2,
+        "carbs": 4.5,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "لبنة تركية كيري",
+        "quantityUnit": "g",
+        "calories": 166,
+        "protein": 5.5,
+        "fat": 14,
+        "carbs": 4.5,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       }
     ],
     "صوصات": [
@@ -1141,7 +1225,8 @@
         "unitCalories": null
       },
       {
-        "name": "صوص لباربكيو هاينز",
+        "name": "صوص باربيكيو هاينز",
+        "quantityUnit": "g",
         "calories": 87,
         "protein": 0.9,
         "fat": 0.4,
@@ -1169,6 +1254,78 @@
         "fat": 0,
         "carbs": 0,
         "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص جبنة جود فرانس",
+        "quantityUnit": "g",
+        "calories": 280,
+        "protein": 3,
+        "fat": null,
+        "carbs": 14,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص شيدار جود فرانس",
+        "quantityUnit": "g",
+        "calories": 221,
+        "protein": 2,
+        "fat": 20,
+        "carbs": 7,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص جبنه جاردينو",
+        "quantityUnit": "g",
+        "calories": 273,
+        "protein": 2.3,
+        "fat": 26.4,
+        "carbs": 6.6,
+        "addedSugar": 3.3,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص بيتزا لافيدا",
+        "quantityUnit": "g",
+        "calories": 55,
+        "protein": 1.3,
+        "fat": 0.16,
+        "carbs": 12,
+        "addedSugar": 4.4,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص ريزو لافيدا",
+        "quantityUnit": "g",
+        "calories": 133,
+        "protein": 0.3,
+        "fat": 0,
+        "carbs": 33,
+        "addedSugar": 27,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص باربيكيو لافيدا",
+        "quantityUnit": "g",
+        "calories": 113,
+        "protein": 0.5,
+        "fat": 0.45,
+        "carbs": 26.7,
+        "addedSugar": 21.2,
         "notes": "",
         "unitWeight": null,
         "unitCalories": null
@@ -3015,6 +3172,18 @@
         "notes": "",
         "unitWeight": 53,
         "unitCalories": 253.87
+      },
+      {
+        "name": "فانكيز بالشكولاته",
+        "quantityUnit": "g",
+        "calories": 175,
+        "protein": 2,
+        "fat": 4.95,
+        "carbs": 28.8,
+        "addedSugar": null,
+        "notes": "لقطعة الواحده مش ل 100",
+        "unitWeight": null,
+        "unitCalories": null
       }
     ],
     "كوكيز": [
