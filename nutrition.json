@@ -170,6 +170,18 @@
         "unitCalories": 189.1
       },
       {
+        "name": "عيش فينو بريدواى",
+        "quantityUnit": "g",
+        "calories": 300,
+        "protein": 10,
+        "fat": 3.75,
+        "carbs": 55,
+        "addedSugar": 10,
+        "notes": "",
+        "unitWeight": 40,
+        "unitCalories": 120
+      },
+      {
         "name": "ريتش باك بلدى",
         "calories": 270,
         "protein": 9,
@@ -325,18 +337,6 @@
         "notes": "",
         "unitWeight": 70,
         "unitCalories": 282.1
-      },
-      {
-        "name": "عيش فينو بريدواى",
-        "quantityUnit": "g",
-        "calories": 300,
-        "protein": 10,
-        "fat": 3.75,
-        "carbs": 55,
-        "addedSugar": 10,
-        "notes": "",
-        "unitWeight": 40,
-        "unitCalories": 120
       },
       {
         "name": "خبز التنور بالردة (أسمر) - دومتي",
