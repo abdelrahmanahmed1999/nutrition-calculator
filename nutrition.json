@@ -2331,6 +2331,90 @@
         "notes": "",
         "unitWeight": 100,
         "unitCalories": 442
+      },
+      {
+        "name": "بريتزو بالملح",
+        "quantityUnit": "g",
+        "calories": 397,
+        "protein": 12,
+        "fat": 4,
+        "carbs": 78.3,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 55,
+        "unitCalories": 218.35
+      },
+      {
+        "name": "بريتزو ستيكس بالشطة والليمون",
+        "quantityUnit": "g",
+        "calories": 397,
+        "protein": 12,
+        "fat": 4,
+        "carbs": 78.3,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 55,
+        "unitCalories": 218.35
+      },
+      {
+        "name": "ميكسي (Mixy - شطة وليمون)",
+        "quantityUnit": "g",
+        "calories": 397,
+        "protein": 12,
+        "fat": 4,
+        "carbs": 78.3,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 85,
+        "unitCalories": 337.45
+      },
+      {
+        "name": "ميكسي بالبهرات (Mixy - Baharatly)",
+        "quantityUnit": "g",
+        "calories": 397,
+        "protein": 12,
+        "fat": 4,
+        "carbs": 78.3,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 85,
+        "unitCalories": 337.45
+      },
+      {
+        "name": "كرومبز بريتزلو بالباربيكيو والعسل",
+        "quantityUnit": "g",
+        "calories": 400,
+        "protein": 12,
+        "fat": 5,
+        "carbs": 79,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 60,
+        "unitCalories": 240
+      },
+      {
+        "name": "كرومبز بريتزلو بالجبنة السويسرية",
+        "quantityUnit": "g",
+        "calories": 400,
+        "protein": 12,
+        "fat": 5,
+        "carbs": 79,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 60,
+        "unitCalories": 240
+      },
+      {
+        "name": "كرومبز بريتزلو بالملح البحرى",
+        "quantityUnit": "g",
+        "calories": 400,
+        "protein": 12,
+        "fat": 5,
+        "carbs": 79,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 60,
+        "unitCalories": 240
       }
     ],
     "بسكوت": [
