@@ -1056,6 +1056,30 @@
         "notes": "",
         "unitWeight": null,
         "unitCalories": null
+      },
+      {
+        "name": "الزبدة الطبيعية",
+        "quantityUnit": "g",
+        "calories": 717,
+        "protein": 0.9,
+        "fat": 81,
+        "carbs": 0.1,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "السمنة / السمن البلدي",
+        "quantityUnit": "g",
+        "calories": 900,
+        "protein": 0,
+        "fat": 62,
+        "carbs": 0,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       }
     ],
     "صوصات": [
