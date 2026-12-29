@@ -1344,9 +1344,9 @@
               "quantity": "150"
             },
             {
-              "category": "مشروبات",
-              "nutritionName": "نسكافيه 2×1 (Nescafé 2 in 1)",
-              "quantity": "10"
+              "category": "بقالة ألبان وجبن",
+              "nutritionName": "للبن افانتى المجفف",
+              "quantity": "8"
             }
           ]
         },
@@ -1370,13 +1370,8 @@
             },
             {
               "category": "فواكه",
-              "nutritionName": "بلح احمر",
-              "quantity": "80"
-            },
-            {
-              "category": "فواكه",
-              "nutritionName": "بلح اصفر",
-              "quantity": "30"
+              "nutritionName": "فراولة",
+              "quantity": "75"
             },
             {
               "category": "صوصات",
