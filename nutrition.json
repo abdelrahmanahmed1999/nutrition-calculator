@@ -23,6 +23,14 @@
         "unitCalories": 280
       },
       {
+        "name": "ريتش باك بلدى",
+        "calories": 270,
+        "protein": 9,
+        "fat": 1.5,
+        "carbs": 55,
+        "notes": ""
+      },
+      {
         "name": "عيش شامي",
         "calories": 275,
         "protein": 9,
@@ -33,12 +41,45 @@
         "unitCalories": 220
       },
       {
+        "name": "ريتش باك شامى",
+        "calories": 270,
+        "protein": 6,
+        "fat": 0.5,
+        "carbs": 60,
+        "addedSugar": 4,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
         "name": "عيش فينو",
         "calories": 285,
         "protein": 9,
         "fat": 4,
         "carbs": 54,
         "notes": ""
+      },
+      {
+        "name": "عيش فينو دمتى",
+        "calories": 310,
+        "protein": 11,
+        "fat": 5,
+        "carbs": 55,
+        "notes": "",
+        "unitWeight": 61,
+        "unitCalories": 189.1
+      },
+      {
+        "name": "عيش فينو بريدواى",
+        "quantityUnit": "g",
+        "calories": 300,
+        "protein": 10,
+        "fat": 3.75,
+        "carbs": 55,
+        "addedSugar": 10,
+        "notes": "",
+        "unitWeight": 40,
+        "unitCalories": 120
       },
       {
         "name": "عيش فينو سن",
@@ -51,6 +92,52 @@
         "unitCalories": 125
       },
       {
+        "name": "عيش فينو سن بريد واى",
+        "quantityUnit": "g",
+        "calories": 250,
+        "protein": 11.7,
+        "fat": 2.5,
+        "carbs": 50,
+        "addedSugar": 1.7,
+        "notes": "",
+        "unitWeight": 60,
+        "unitCalories": 150
+      },
+      {
+        "name": "عيش فينو سن دولاند",
+        "quantityUnit": "g",
+        "calories": 200,
+        "protein": 6.2,
+        "fat": 2,
+        "carbs": 39,
+        "addedSugar": null,
+        "notes": "القيم للـ قطعة الواحدة",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "ريتش بيك فينو بالقمح الكامل",
+        "calories": 250,
+        "protein": 8,
+        "fat": 1.5,
+        "carbs": 57,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "ريتش بيك فينو بالرده",
+        "calories": 283,
+        "protein": 10,
+        "fat": 4.2,
+        "carbs": 53,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 60,
+        "unitCalories": 169.8
+      },
+      {
         "name": "عيش كيزر",
         "calories": 295,
         "protein": 9,
@@ -59,6 +146,42 @@
         "notes": "وزن الواحده من 50 ل 60 جرام",
         "unitWeight": 55,
         "unitCalories": 162.25
+      },
+      {
+        "name": "عيش كيزر ساده ريتش باك",
+        "quantityUnit": "g",
+        "calories": 290,
+        "protein": 12,
+        "fat": 3,
+        "carbs": 53,
+        "addedSugar": 6,
+        "notes": "",
+        "unitWeight": 70,
+        "unitCalories": 203
+      },
+      {
+        "name": "كيزر بالسمسم ريتش باك",
+        "quantityUnit": "g",
+        "calories": 306,
+        "protein": 11,
+        "fat": 6,
+        "carbs": 52,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 70,
+        "unitCalories": 214.2
+      },
+      {
+        "name": "عيش كيزر بالسمسم بريد واي",
+        "quantityUnit": "g",
+        "calories": 300,
+        "protein": 10,
+        "fat": 5.8,
+        "carbs": null,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 60,
+        "unitCalories": 180
       },
       {
         "name": "بقسماط",
@@ -139,15 +262,28 @@
         "notes": ""
       },
       {
-        "name": "توست ريتش بيك Low Carb",
-        "calories": 233,
+        "name": "عيش توست ريتش بيك Low Carb",
+        "quantityUnit": "g",
+        "calories": 233.33,
         "protein": 16.7,
         "fat": 6.7,
         "carbs": 26.7,
         "addedSugar": 0,
         "notes": "",
         "unitWeight": 30,
-        "unitCalories": 69.9
+        "unitCalories": 70
+      },
+      {
+        "name": "عيش توست عالي البروتين ريتش بيك",
+        "quantityUnit": "g",
+        "calories": 233.33,
+        "protein": 20,
+        "fat": 6.7,
+        "carbs": 30,
+        "addedSugar": 3.3,
+        "notes": "",
+        "unitWeight": 30,
+        "unitCalories": 70
       },
       {
         "name": "عيش توست الحبة الكاملة بريدواى",
@@ -160,88 +296,28 @@
         "unitCalories": 60
       },
       {
-        "name": "عيش فينو دمتى",
-        "calories": 310,
-        "protein": 11,
-        "fat": 5,
-        "carbs": 55,
-        "notes": "",
-        "unitWeight": 61,
-        "unitCalories": 189.1
-      },
-      {
-        "name": "عيش فينو بريدواى",
+        "name": "عيش توست الردة بدون سكر  بيكي بيكر",
         "quantityUnit": "g",
-        "calories": 300,
-        "protein": 10,
-        "fat": 3.75,
-        "carbs": 55,
-        "addedSugar": 10,
-        "notes": "",
-        "unitWeight": 40,
-        "unitCalories": 120
-      },
-      {
-        "name": "ريتش باك بلدى",
-        "calories": 270,
-        "protein": 9,
+        "calories": 246,
+        "protein": 11.2,
         "fat": 1.5,
-        "carbs": 55,
-        "notes": ""
-      },
-      {
-        "name": "ريتش باك شامى",
-        "calories": 270,
-        "protein": 6,
-        "fat": 0.5,
-        "carbs": 60,
-        "addedSugar": 4,
-        "notes": "",
-        "unitWeight": null,
-        "unitCalories": null
-      },
-      {
-        "name": "ريتش باك كيزر ساده",
-        "calories": 290,
-        "protein": 12,
-        "fat": 3,
-        "carbs": 53,
-        "addedSugar": 6,
-        "notes": "",
-        "unitWeight": 70,
-        "unitCalories": 203
-      },
-      {
-        "name": "ريتش باك كيزر بالسمسم",
-        "calories": 306,
-        "protein": 11,
-        "fat": 6,
-        "carbs": 52,
-        "notes": "",
-        "unitWeight": 70,
-        "unitCalories": 214.2
-      },
-      {
-        "name": "ريتش بيك فينو بالقمح الكامل",
-        "calories": 250,
-        "protein": 8,
-        "fat": 1.5,
-        "carbs": 57,
+        "carbs": 48,
         "addedSugar": 0,
         "notes": "",
         "unitWeight": null,
         "unitCalories": null
       },
       {
-        "name": "ريتش بيك فينو بالرده",
-        "calories": 283,
-        "protein": 10,
-        "fat": 4.2,
-        "carbs": 53,
+        "name": "عيش توست الردة بدون سكر ريتش بيك",
+        "quantityUnit": "g",
+        "calories": 217,
+        "protein": 12.4,
+        "fat": 0.9,
+        "carbs": 46.5,
         "addedSugar": 0,
         "notes": "",
-        "unitWeight": 60,
-        "unitCalories": 169.8
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "تورتيلا بريد واي",
