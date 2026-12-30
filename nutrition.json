@@ -751,6 +751,18 @@
         "notes": ""
       },
       {
+        "name": "موتزاريلا أنالوج الحمد",
+        "quantityUnit": "g",
+        "calories": 297,
+        "protein": 18,
+        "fat": 25,
+        "carbs": null,
+        "addedSugar": null,
+        "notes": "المنتج من نوع Analogue أي بديل جبن/نباتي الدهن",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
         "name": "لبن جهينه خالي الدسم - كوب",
         "quantityUnit": "ml",
         "calories": 34.5,
@@ -1842,6 +1854,18 @@
         "notes": "",
         "unitWeight": 20,
         "unitCalories": 104
+      },
+      {
+        "name": "سودانى بشوكولاتة بالحليب مالتيزرز",
+        "quantityUnit": "g",
+        "calories": 502.7,
+        "protein": 8.4,
+        "fat": 24.6,
+        "carbs": 62.2,
+        "addedSugar": 37.8,
+        "notes": "",
+        "unitWeight": 37,
+        "unitCalories": 186
       }
     ],
     "لحوم": [
@@ -3412,6 +3436,18 @@
         "notes": "",
         "unitWeight": 23.5,
         "unitCalories": 85
+      },
+      {
+        "name": "جي جي ستيك فراولة",
+        "quantityUnit": "g",
+        "calories": 329.1,
+        "protein": 0,
+        "fat": 0,
+        "carbs": 81.9,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 16,
+        "unitCalories": 52.66
       }
     ],
     "صوابع": [
@@ -3424,6 +3460,18 @@
         "notes": "",
         "unitWeight": 20,
         "unitCalories": 94.2
+      },
+      {
+        "name": "ويفر رول تريليتشي — ديدوز ابو عوف",
+        "quantityUnit": "g",
+        "calories": 476.9,
+        "protein": 6.1,
+        "fat": 17.5,
+        "carbs": 62.9,
+        "addedSugar": 43.9,
+        "notes": "",
+        "unitWeight": 28,
+        "unitCalories": 133.53
       },
       {
         "name": "بسكوت ٥&٥ صوابع",
@@ -3756,6 +3804,18 @@
         "notes": "",
         "unitWeight": null,
         "unitCalories": null
+      },
+      {
+        "name": "كيكة ريحانا بالفراولة",
+        "quantityUnit": "g",
+        "calories": 368.3,
+        "protein": 4,
+        "fat": 10.8,
+        "carbs": null,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       }
     ],
     "كوكيز": [
@@ -4025,6 +4085,18 @@
         "notes": "",
         "unitWeight": null,
         "unitCalories": null
+      },
+      {
+        "name": "كرواسون محشو بالكراميل المملح — فانكيز ماكس",
+        "quantityUnit": "g",
+        "calories": 410,
+        "protein": 7.1,
+        "fat": 23,
+        "carbs": 49,
+        "addedSugar": null,
+        "notes": "المعطيات الظاهرة على العبوة هي للقطعة الواحدة",
+        "unitWeight": null,
+        "unitCalories": null
       }
     ],
     "مشروبات": [
@@ -4109,6 +4181,55 @@
         "unitCalories": 6.16
       }
     ],
-    "التتبيلات": []
+    "التتبيلات": [
+      {
+        "name": "تتبيلة الشاورما السوري ويلز فود",
+        "quantityUnit": "g",
+        "calories": 240,
+        "protein": 3,
+        "fat": 1.2,
+        "carbs": 54,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 50,
+        "unitCalories": 120
+      },
+      {
+        "name": "تتبيلة لسبع بهارات ويلز فود",
+        "quantityUnit": "g",
+        "calories": 370,
+        "protein": 38,
+        "fat": 4.5,
+        "carbs": 99.5,
+        "addedSugar": null,
+        "notes": "وجود خلل في طباعة الجدول؛",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "تتبيلة الشاورما شيف ميكس",
+        "quantityUnit": "g",
+        "calories": 255,
+        "protein": 13,
+        "fat": 2.5,
+        "carbs": 50,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 30,
+        "unitCalories": 76.5
+      },
+      {
+        "name": "تتبيلة الكبدة شيف ميكس",
+        "quantityUnit": "g",
+        "calories": 350,
+        "protein": 9.5,
+        "fat": 14,
+        "carbs": 57,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 50,
+        "unitCalories": 175
+      }
+    ]
   }
 }
