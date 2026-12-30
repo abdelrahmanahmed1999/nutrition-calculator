@@ -677,6 +677,30 @@
         "unitCalories": 47
       },
       {
+        "name": "جبنة شيدر شرائح برجر فالي",
+        "quantityUnit": "g",
+        "calories": 282.4,
+        "protein": 11.8,
+        "fat": 23.5,
+        "carbs": 11.8,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 17,
+        "unitCalories": 48.01
+      },
+      {
+        "name": "جبنة شيدر مدخن بلو ريفر",
+        "quantityUnit": "g",
+        "calories": 311.8,
+        "protein": 17.6,
+        "fat": 23.5,
+        "carbs": 5.9,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 17,
+        "unitCalories": 53.01
+      },
+      {
         "name": "جبنة رومي بيور قتيلو",
         "calories": 374,
         "protein": 25,
@@ -1002,17 +1026,6 @@
         "unitCalories": null
       },
       {
-        "name": "هوت دوج / سوسيس (Hot Dog) — Taste Pure",
-        "calories": 223,
-        "protein": 12,
-        "fat": 15,
-        "carbs": 10,
-        "addedSugar": 0,
-        "notes": "",
-        "unitWeight": null,
-        "unitCalories": null
-      },
-      {
         "name": "نوتيلا",
         "calories": 539,
         "protein": 6.3,
@@ -1216,6 +1229,90 @@
         "notes": "وزن الslice",
         "unitWeight": 40,
         "unitCalories": 184
+      },
+      {
+        "name": "جولاش الزهار",
+        "quantityUnit": "g",
+        "calories": 280,
+        "protein": 10,
+        "fat": 1.5,
+        "carbs": 54,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "جولاش السلام",
+        "quantityUnit": "g",
+        "calories": 73,
+        "protein": 1.9,
+        "fat": 0.5,
+        "carbs": 15,
+        "addedSugar": null,
+        "notes": "فيه خطأ مطبعي",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "جلاش السنبلة",
+        "quantityUnit": "g",
+        "calories": 280,
+        "protein": 10,
+        "fat": 1.5,
+        "carbs": 54,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "رقائق رقاق طري فورني",
+        "quantityUnit": "g",
+        "calories": 280,
+        "protein": 1,
+        "fat": 1.5,
+        "carbs": 54,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "رقاق مستدير السلام",
+        "quantityUnit": "g",
+        "calories": 153.3,
+        "protein": 6,
+        "fat": 0,
+        "carbs": 27.3,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "رقائق السبرينج رول المجمدة السنبلة",
+        "quantityUnit": "g",
+        "calories": 180,
+        "protein": 4,
+        "fat": 1,
+        "carbs": 36,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 8,
+        "unitCalories": 14.4
+      },
+      {
+        "name": "رقائق السمبوسك السنبلة",
+        "quantityUnit": "g",
+        "calories": 270,
+        "protein": 8,
+        "fat": 4.2,
+        "carbs": 49,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 10,
+        "unitCalories": 27
       }
     ],
     "صوصات": [
@@ -1397,6 +1494,30 @@
         "unitCalories": null
       },
       {
+        "name": "صوص مستردة هاينز",
+        "quantityUnit": "g",
+        "calories": 45,
+        "protein": 1.9,
+        "fat": 1.9,
+        "carbs": 5.2,
+        "addedSugar": 2.6,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص البرجر هاينز",
+        "quantityUnit": "g",
+        "calories": 304,
+        "protein": 0.1,
+        "fat": 30,
+        "carbs": 8.4,
+        "addedSugar": 3.9,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
         "name": "صوص الرانش أدد مى",
         "calories": 433,
         "protein": 0,
@@ -1414,6 +1535,30 @@
         "fat": 0,
         "carbs": 0,
         "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص مايونيز لايت آدد مي",
+        "quantityUnit": "g",
+        "calories": 293,
+        "protein": 0,
+        "fat": 26.7,
+        "carbs": 13.3,
+        "addedSugar": 6.7,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص البرجر آدد مي",
+        "quantityUnit": "g",
+        "calories": 446.7,
+        "protein": 0.3,
+        "fat": 46.7,
+        "carbs": 6.7,
+        "addedSugar": 3.3,
         "notes": "",
         "unitWeight": null,
         "unitCalories": null
@@ -1443,13 +1588,37 @@
         "unitCalories": null
       },
       {
-        "name": "صوص جبنه جاردينو",
+        "name": "صوص مستردة جود فرانس",
+        "quantityUnit": "g",
+        "calories": 71,
+        "protein": 1,
+        "fat": 2,
+        "carbs": 12,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص جبنه جياردينو",
         "quantityUnit": "g",
         "calories": 273,
         "protein": 2.3,
         "fat": 26.4,
         "carbs": 6.6,
         "addedSugar": 3.3,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "صوص مايونيز جياردينو",
+        "quantityUnit": "g",
+        "calories": 82,
+        "protein": 4,
+        "fat": 0,
+        "carbs": 19,
+        "addedSugar": null,
         "notes": "",
         "unitWeight": null,
         "unitCalories": null
@@ -1841,6 +2010,53 @@
         "notes": "",
         "unitWeight": 50,
         "unitCalories": 133
+      },
+      {
+        "name": "سلامي مطبوخ سويس تشويس",
+        "quantityUnit": "g",
+        "calories": 230,
+        "protein": 15,
+        "fat": 20,
+        "carbs": 10,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "سجق شرقي أطياب",
+        "quantityUnit": "g",
+        "calories": 178,
+        "protein": 13,
+        "fat": 10,
+        "carbs": 9,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "سوسيس هوت دوج بقري أطياب",
+        "quantityUnit": "g",
+        "calories": 138,
+        "protein": 13,
+        "fat": 6,
+        "carbs": 8,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
+        "name": "هوت دوج / سوسيس (Hot Dog) — Taste Pure",
+        "calories": 223,
+        "protein": 12,
+        "fat": 15,
+        "carbs": 10,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       }
     ],
     "خضار": [
