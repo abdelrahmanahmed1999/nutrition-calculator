@@ -1231,6 +1231,18 @@
         "unitCalories": null
       },
       {
+        "name": "سيريلاك قمح مع اللبن نستله",
+        "quantityUnit": "g",
+        "calories": 420,
+        "protein": 14.5,
+        "fat": 10,
+        "carbs": 68,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 500,
+        "unitCalories": 2100
+      },
+      {
         "name": "رقائق بف بيستري السنبلة (Sunbulah Puff Pastry Sheets)",
         "quantityUnit": "g",
         "calories": 460,
@@ -1325,6 +1337,18 @@
         "notes": "",
         "unitWeight": 10,
         "unitCalories": 27
+      },
+      {
+        "name": "نشا ذرة غذائي ريحانة",
+        "quantityUnit": "g",
+        "calories": 366,
+        "protein": 0.3,
+        "fat": 0.1,
+        "carbs": 91,
+        "addedSugar": 0,
+        "notes": "",
+        "unitWeight": 250,
+        "unitCalories": 915
       }
     ],
     "صوصات": [
