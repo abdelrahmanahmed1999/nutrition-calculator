@@ -2313,6 +2313,18 @@
         "fat": 0.3,
         "carbs": 8,
         "notes": ""
+      },
+      {
+        "name": "الثوم",
+        "quantityUnit": "g",
+        "calories": 149,
+        "protein": 6.4,
+        "fat": 0.5,
+        "carbs": 33.1,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 3,
+        "unitCalories": 4.47
       }
     ],
     "فواكه": [
@@ -3526,11 +3538,13 @@
         "unitCalories": 133.53
       },
       {
-        "name": "بسكوت ٥&٥ صوابع",
+        "name": "بسكوت ٥&٥ صوابع ابو عوف",
+        "quantityUnit": "g",
         "calories": 382,
         "protein": 8,
         "fat": 26.3,
         "carbs": 54.9,
+        "addedSugar": null,
         "notes": "وزن الواحده ٧ جرام",
         "unitWeight": 37,
         "unitCalories": 141.34
