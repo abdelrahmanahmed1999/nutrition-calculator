@@ -1802,6 +1802,18 @@
         "notes": "",
         "unitWeight": null,
         "unitCalories": null
+      },
+      {
+        "name": "دقيق ابيض",
+        "quantityUnit": "g",
+        "calories": 364,
+        "protein": 10.3,
+        "fat": 1,
+        "carbs": 76.3,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       }
     ],
     "مكسرات": [
@@ -1930,12 +1942,16 @@
         "notes": ""
       },
       {
-        "name": "كبدة",
+        "name": "كبدة فراخ",
+        "quantityUnit": "g",
         "calories": 170,
         "protein": 25,
         "fat": 4.7,
         "carbs": 5.2,
-        "notes": ""
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
       },
       {
         "name": "قوانص",
