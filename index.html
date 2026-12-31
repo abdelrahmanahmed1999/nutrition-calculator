@@ -300,7 +300,7 @@
                             placeholder="مثال: 65"
                             disabled
                         >
-                        <small id="quantityUnitNote" class="text-muted">الكمية الغذائية لكل 100 جم</small>
+                        <small id="quantityUnitNote" class="text-muted">القيم الغذائية لكل 100 جم</small>
 
                     </div>
 
@@ -356,7 +356,7 @@
 
                     <div class="col-6 col-lg-2">
                         <div class="card result-card p-3 text-center">
-                            <div class="result-label" id="unitWeightLabel">كمية الوحدة</div>
+                            <div class="result-label" id="unitWeightLabel">وزن الوحدة</div>
                             <div id="unitWeightResult" class="result-number">0</div>
                             <small id="unitWeightUnit">جم</small>
                         </div>
@@ -1227,20 +1227,52 @@ function saveDailyRows() {
 }
 
 function getNutritionQuantityUnit(nutrition) {
+    if (nutrition && nutrition.quantityUnit === 'unit') {
+        return 'unit';
+    }
+
     return nutrition && nutrition.quantityUnit === 'ml' ? 'ml' : 'g';
 }
 
 function getNutritionQuantityUnitLabel(nutrition) {
+    const quantityUnit = getNutritionQuantityUnit(nutrition);
+    return quantityUnit === 'ml' ? 'مل' : quantityUnit === 'unit' ? 'وحدة' : 'جم';
+}
+
+function getNutritionWeightUnitLabel(nutrition) {
     return getNutritionQuantityUnit(nutrition) === 'ml' ? 'مل' : 'جم';
 }
 
-function calculateUnitCalories(calories, unitWeight) {
+function calculateNutritionValue(value, nutrition, quantity) {
+    if (!nutrition || value === null || value === undefined || !(quantity > 0)) {
+        return null;
+    }
 
-    if (calories === null || unitWeight === null) {
+    const multiplier = getNutritionQuantityUnit(nutrition) === 'unit' ? quantity : quantity / 100;
+    return value * multiplier;
+}
+
+function calculateUnitCalories(calories, unitWeight, quantityUnit = 'g') {
+    if (calories === null || calories === undefined) {
+        return null;
+    }
+
+    if (quantityUnit === 'unit') {
+        return Number(calories.toFixed(2));
+    }
+
+    if (unitWeight === null || unitWeight === undefined) {
         return null;
     }
 
     return Number((calories * unitWeight / 100).toFixed(2));
+}
+
+function getNutritionBasisLabel(nutrition) {
+    const quantityUnit = getNutritionQuantityUnit(nutrition);
+    return quantityUnit === 'unit'
+        ? 'لكل وحدة'
+        : `لكل 100 ${quantityUnit === 'ml' ? 'مل' : 'جم'}`;
 }
 
 /*
@@ -1353,8 +1385,7 @@ function updateDietFoodRow(row) {
     row.querySelector('.diet-quantity-unit').textContent = quantityUnit;
     const values = {};
     ['calories', 'protein', 'fat', 'carbs'].forEach(key => {
-        values[key] = nutrition && quantity > 0 && nutrition[key] !== null && nutrition[key] !== undefined
-            ? nutrition[key] * quantity / 100 : null;
+        values[key] = calculateNutritionValue(nutrition && nutrition[key], nutrition, quantity);
         row.querySelector(`.diet-${key}`).innerHTML = values[key] === null ? '-' : formatNumber(values[key]);
     });
     return values;
@@ -1640,7 +1671,7 @@ function readFoodRow(row) {
     };
 
     food.unitWeight = readNumber('.food-unit-weight');
-    food.unitCalories = calculateUnitCalories(food.calories, food.unitWeight);
+    food.unitCalories = calculateUnitCalories(food.calories, food.unitWeight, food.quantityUnit);
 
     return food;
 }
@@ -1664,13 +1695,13 @@ function renderFoodRow(category, nutrition, index, editing = false) {
     const row = document.createElement('tr');
     row.dataset.category = category;
     row.dataset.index = index;
-    const unitColumns = `<td><input class="form-control food-unit-weight" type="number" min="0" step="0.01" value="${nutrition.unitWeight ?? ''}" placeholder="كمية الوحدة"></td>
-        <td><input class="form-control food-unit-calories" type="number" value="${calculateUnitCalories(nutrition.calories ?? null, nutrition.unitWeight ?? null) ?? ''}" readonly></td>`;
+    const unitColumns = `<td><input class="form-control food-unit-weight" type="number" min="0" step="0.01" value="${nutrition.unitWeight ?? ''}" placeholder="وزن/حجم الوحدة"></td>
+        <td><input class="form-control food-unit-calories" type="number" value="${calculateUnitCalories(nutrition.calories ?? null, nutrition.unitWeight ?? null, getNutritionQuantityUnit(nutrition)) ?? ''}" readonly></td>`;
 
     if (editing) {
         row.innerHTML = `
             <td><input class="form-control food-name" value="${escapeHtml(nutrition.name)}" placeholder="اسم المنتج"></td>
-            <td><select class="form-select food-quantity-unit"><option value="g" ${getNutritionQuantityUnit(nutrition) === 'g' ? 'selected' : ''}>جم</option><option value="ml" ${getNutritionQuantityUnit(nutrition) === 'ml' ? 'selected' : ''}>مل</option></select></td>
+            <td><select class="form-select food-quantity-unit"><option value="g" ${getNutritionQuantityUnit(nutrition) === 'g' ? 'selected' : ''}>جم (لكل 100 جم)</option><option value="ml" ${getNutritionQuantityUnit(nutrition) === 'ml' ? 'selected' : ''}>مل (لكل 100 مل)</option><option value="unit" ${getNutritionQuantityUnit(nutrition) === 'unit' ? 'selected' : ''}>وحدة (لكل وحدة)</option></select></td>
             <td><input class="form-control food-calories" type="number" min="0" step="0.01" value="${nutrition.calories ?? ''}" placeholder="السعرات"></td>
             <td><input class="form-control food-protein" type="number" min="0" step="0.01" value="${nutrition.protein ?? ''}" placeholder="البروتين"></td>
             <td><input class="form-control food-fat" type="number" min="0" step="0.01" value="${nutrition.fat ?? ''}" placeholder="الدهون"></td>
@@ -1689,14 +1720,14 @@ function renderFoodRow(category, nutrition, index, editing = false) {
 
     row.innerHTML = `
         <td class="fw-bold">${escapeHtml(nutrition.name)}</td>
-        <td>${getNutritionQuantityUnitLabel(nutrition)}</td>
+        <td>${getNutritionBasisLabel(nutrition)}</td>
         <td>${formatNumber(nutrition.calories)}</td>
         <td>${formatNumber(nutrition.protein)}</td>
         <td>${formatNumber(nutrition.fat)}</td>
         <td>${formatNumber(nutrition.carbs)}</td>
         <td>${formatNumber(getAddedSugar(nutrition))}</td>
-        <td>${formatNumber(nutrition.unitWeight)} ${getNutritionQuantityUnitLabel(nutrition)}</td>
-        <td>${formatNumber(calculateUnitCalories(nutrition.calories ?? null, nutrition.unitWeight ?? null))}</td>
+        <td>${formatNumber(nutrition.unitWeight)} ${getNutritionWeightUnitLabel(nutrition)}</td>
+        <td>${formatNumber(calculateUnitCalories(nutrition.calories ?? null, nutrition.unitWeight ?? null, getNutritionQuantityUnit(nutrition)))}</td>
         <td>${nutrition.notes ? `<span class="note">${escapeHtml(nutrition.notes)}</span>` : '-'}</td>
         <td class="text-nowrap">
             <button type="button" class="btn btn-sm btn-outline-primary edit-food">تعديل</button>
@@ -1725,7 +1756,7 @@ function resetResults() {
     unitCaloriesResult.innerHTML = '0';
     quantityLabel.textContent = 'الكمية (جم)';
     quantityUnitNote.textContent = 'القيم الغذائية لكل 100 جم';
-    unitWeightLabel.textContent = 'كمية الوحدة (جم)';
+    unitWeightLabel.textContent = 'وزن الوحدة (جم)';
     unitWeightUnit.textContent = 'جم';
 
     nutritionNote.classList.add('d-none');
@@ -1843,14 +1874,18 @@ function calculate() {
 
     unitWeightResult.innerHTML = formatNumber(nutrition.unitWeight);
     unitCaloriesResult.innerHTML = formatNumber(
-        calculateUnitCalories(nutrition.calories ?? null, nutrition.unitWeight ?? null)
+        calculateUnitCalories(nutrition.calories ?? null, nutrition.unitWeight ?? null, getNutritionQuantityUnit(nutrition))
     );
 
     const unitLabel = getNutritionQuantityUnitLabel(nutrition);
     quantityLabel.textContent = `الكمية (${unitLabel})`;
-    quantityUnitNote.textContent = `القيم الغذائية لكل 100 ${unitLabel}`;
-    unitWeightLabel.textContent = `كمية الوحدة (${unitLabel})`;
-    unitWeightUnit.textContent = unitLabel;
+    quantityUnitNote.textContent = getNutritionQuantityUnit(nutrition) === 'unit'
+        ? 'القيم الغذائية لكل وحدة واحدة'
+        : `القيم الغذائية لكل 100 ${unitLabel}`;
+    unitWeightLabel.textContent = getNutritionQuantityUnit(nutrition) === 'ml'
+        ? 'حجم الوحدة (مل)'
+        : 'وزن الوحدة (جم)';
+    unitWeightUnit.textContent = getNutritionWeightUnitLabel(nutrition);
 
     if (!quantity || quantity <= 0) {
         return;
@@ -1862,7 +1897,7 @@ function calculate() {
             return null;
         }
 
-        return value * quantity / 100;
+        return calculateNutritionValue(value, nutrition, quantity);
     }
 
     const calories = calculateValue(nutrition.calories);
@@ -1999,9 +2034,7 @@ function updateDailyRows() {
         row.querySelector('.daily-quantity-unit').textContent = getNutritionQuantityUnitLabel(nutrition);
         const values = {};
         ['calories', 'protein', 'fat', 'carbs'].forEach(key => {
-            const value = nutrition && nutrition[key] !== null && nutrition[key] !== undefined && quantity > 0
-                ? nutrition[key] * quantity / 100
-                : null;
+            const value = calculateNutritionValue(nutrition && nutrition[key], nutrition, quantity);
             values[key] = value;
             row.querySelector(`.daily-${key}`).innerHTML = value === null ? '-' : formatNumber(value);
             if (value !== null) {
@@ -2386,19 +2419,19 @@ function renderNutritionsTable(search = '') {
 
                             <th>المنتج</th>
 
-                            <th>الوحدة</th>
+                            <th>أساس الحساب</th>
 
-                            <th>السعرات / 100 وحدة</th>
+                            <th>السعرات</th>
 
-                            <th>البروتين / 100 وحدة</th>
+                            <th>البروتين</th>
 
-                            <th>الدهون / 100 وحدة</th>
+                            <th>الدهون</th>
 
-                            <th>الكارب / 100 وحدة</th>
+                            <th>الكارب</th>
 
                             <th>السكر المضاف</th>
 
-                            <th>كمية الوحدة</th><th>سعرات الوحدة</th>
+                            <th>وزن/حجم الوحدة</th><th>سعرات الوحدة</th>
 
                             <th>ملاحظات</th>
 
@@ -2532,8 +2565,9 @@ nutritionsTables.addEventListener('input', event => {
     const unitWeight = Number(row.querySelector('.food-unit-weight').value);
     const hasCalories = row.querySelector('.food-calories').value.trim() !== '';
     const hasUnitWeight = row.querySelector('.food-unit-weight').value.trim() !== '';
-    const unitCalories = hasCalories && hasUnitWeight
-        ? calculateUnitCalories(calories, unitWeight)
+    const quantityUnit = row.querySelector('.food-quantity-unit').value;
+    const unitCalories = hasCalories && (hasUnitWeight || quantityUnit === 'unit')
+        ? calculateUnitCalories(calories, unitWeight, quantityUnit)
         : null;
 
     unitCaloriesInput.value = unitCalories === null ? '' : unitCalories;
@@ -2546,7 +2580,10 @@ nutritionsTables.addEventListener('change', event => {
 
     const row = event.target.closest('tr');
     row.querySelector('.food-unit-weight').value = '';
-    row.querySelector('.food-unit-calories').value = '';
+    const caloriesValue = row.querySelector('.food-calories').value.trim();
+    const calories = caloriesValue === '' ? null : Number(caloriesValue);
+    row.querySelector('.food-unit-calories').value =
+        calculateUnitCalories(calories, null, event.target.value) ?? '';
 });
 
 async function saveNutritionJson() {

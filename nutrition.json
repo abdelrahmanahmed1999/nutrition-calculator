@@ -4296,6 +4296,44 @@
         "unitWeight": 50,
         "unitCalories": 175
       }
+    ],
+    "أخرى": [
+      {
+        "name": "فطيرة ساده",
+        "quantityUnit": "unit",
+        "calories": 400,
+        "protein": null,
+        "fat": null,
+        "carbs": null,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 100,
+        "unitCalories": 400
+      },
+      {
+        "name": "فطيرة بالسجق",
+        "quantityUnit": "unit",
+        "calories": 500,
+        "protein": null,
+        "fat": null,
+        "carbs": null,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": 140,
+        "unitCalories": 500
+      },
+      {
+        "name": "طبق عدس بعد الطبخ",
+        "quantityUnit": "unit",
+        "calories": 140,
+        "protein": null,
+        "fat": null,
+        "carbs": null,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": 140
+      }
     ]
   }
 }
