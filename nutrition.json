@@ -1942,6 +1942,18 @@
         "notes": ""
       },
       {
+        "name": "كبد البقري",
+        "quantityUnit": "g",
+        "calories": 191,
+        "protein": 29,
+        "fat": 5.3,
+        "carbs": 5,
+        "addedSugar": null,
+        "notes": "",
+        "unitWeight": null,
+        "unitCalories": null
+      },
+      {
         "name": "كبدة فراخ",
         "quantityUnit": "g",
         "calories": 170,
